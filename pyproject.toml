@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sarcopenia-qaoa"
+version = "1.0.0"
+description = "QAOA-based sarcopenia gene-discovery pipeline (mRMR QUBO + QAOA/RQAOA with classical baselines)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Oscar" }]
+license = { text = "MIT" }
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+]
+
+[project.optional-dependencies]
+# Better MI estimation, LASSO baseline, CV AUC scoring.
+ml = ["scikit-learn>=1.0"]
+# Testing.
+dev = ["pytest>=7.0"]
+# Real-data loaders (GEO download + parsing, GTEx/GWAS tables).
+bio = ["GEOparse>=2.0", "pandas>=1.3"]
+# GPU / accelerated quantum simulation (DGX B200 stack). Install per NVIDIA docs;
+# these names are indicative and may require the NVIDIA package index.
+gpu = ["cudaq", "cuquantum-python"]
+
+[project.scripts]
+sarcopenia-qaoa-demo = "sarcopenia_qaoa.pipeline:run_pipeline"
+
+[tool.setuptools.packages.find]
+where = ["src"]

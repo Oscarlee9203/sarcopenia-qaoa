@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+env/
+geo_cache/
+*.gz
+*.gct
+*.docx
+*.pdf
+*.log
+.DS_Store

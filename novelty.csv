@@ -1,0 +1,7 @@
+gene,gene_hits,disease_hits,novel
+FZD1,246,0,True
+FZD2,235,0,True
+GADD45G,217,0,True
+MLF1,114,0,True
+WNT11,679,1,True
+HOXB2,176,2,True

@@ -1,0 +1,15 @@
+# Core (required) — the pipeline runs on CPU with just these two.
+numpy>=1.21
+scipy>=1.7
+
+# Recommended — enables the k-NN mutual-information estimator, the LASSO
+# baseline, and cross-validated AUC scoring.
+scikit-learn>=1.0
+
+# Optional (testing)
+pytest>=7.0
+
+# Optional (GPU / DGX B200 accelerated quantum simulation) — install separately
+# following NVIDIA's instructions; not required to run the CPU pipeline:
+#   cuda-quantum   (CUDA-Q)
+#   cuquantum-python (cuStateVec / cuTensorNet)

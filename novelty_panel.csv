@@ -1,0 +1,8 @@
+gene,gene_hits,disease_hits,novel
+NDN,436,0,True
+FZD1,246,0,True
+FXYD2,118,0,True
+CLEC1B,60,0,True
+TMEM11,11,0,True
+CYP27A1,1004,1,True
+HOXB2,176,2,True

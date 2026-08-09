@@ -1,0 +1,16 @@
+name: sarcopenia-qaoa
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.9
+  - numpy>=1.21
+  - scipy>=1.7
+  - scikit-learn>=1.0
+  - pytest>=7.0
+  - pip
+  # For the real pipeline (proposal software stack), add as needed:
+  #   - pandas
+  #   - scanpy
+  #   - gseapy
+  # GPU quantum stack (CUDA-Q / cuQuantum) is installed via pip / NVIDIA
+  # channels on the DGX B200 — see README.
