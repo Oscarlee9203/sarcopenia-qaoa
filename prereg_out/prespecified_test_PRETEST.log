@@ -1,0 +1,241 @@
+====================================================================================================
+Pre-specified test, plan v1.3   mode: PRETEST   2026-12-02 20:51 UTC
+commit c19f0bed33380bcdc142d626d576631e1876a722   tags at HEAD: none   tracked files modified: 0
+*** PRETEST: the age labels of every new cohort are SHUFFLED (balanced against the true labels). Nothing below is a result. ***
+====================================================================================================
+
+### 1. Label maps (sample annotation only)
+
+GSE8479  (GPL2700, 65 arrays, 24354 probes)
+  young 26 (expected 26), old 25 (expected 25), excluded 14 (expected 14), not recognised 0   -> OK
+  pool genes with a probe in this file: 21 of 24; missing: FAM69A, H3F3AP4, HMGXB4   (annotation lists 16743 symbols)
+    relevance only  8 of 8 genes
+    QUBO optimum    4 of 6 genes (missing FAM69A, H3F3AP4)
+    greedy mRMR     7 of 8 genes (missing FAM69A)
+    LASSO           6 of 8 genes (missing FAM69A, H3F3AP4)
+
+GSE362  (GPL96, 15 arrays, 22215 probes)
+  young 7 (expected 7), old 8 (expected 8), excluded 0 (expected 0), not recognised 0   -> OK
+  pool genes with a probe in this file: 24 of 24   (annotation lists 13102 symbols)
+    relevance only  8 of 8 genes
+    QUBO optimum    6 of 6 genes
+    greedy mRMR     8 of 8 genes
+    LASSO           8 of 8 genes
+
+GSE674  (GPL96, 15 arrays, 22215 probes)
+  young 7 (expected 7), old 8 (expected 8), excluded 0 (expected 0), not recognised 0   -> OK
+  pool genes with a probe in this file: 24 of 24   (annotation lists 13102 symbols)
+    relevance only  8 of 8 genes
+    QUBO optimum    6 of 6 genes
+    greedy mRMR     8 of 8 genes
+    LASSO           8 of 8 genes
+
+GSE25941  (GPL570, 36 arrays, 54675 probes)
+  young 15 (expected 15), old 21 (expected 21), excluded 0 (expected 0), not recognised 0   -> OK
+  pool genes with a probe in this file: 24 of 24   (annotation lists 21755 symbols)
+    relevance only  8 of 8 genes
+    QUBO optimum    6 of 6 genes
+    greedy mRMR     8 of 8 genes
+    LASSO           8 of 8 genes
+
+GSE5086  (GPL570, 81 arrays, 54675 probes)
+  n 81 (expected 81), old 26 (expected 26), young 21 (expected 21), rectus 62 (expected 62), rectus_old 21 (expected 21), rectus_young 13 (expected 13)   -> OK
+  age range 16 to 89 y
+  pool genes with a probe in this file: 24 of 24   (annotation lists 21755 symbols)
+    relevance only  8 of 8 genes
+    QUBO optimum    6 of 6 genes
+    greedy mRMR     8 of 8 genes
+    LASSO           8 of 8 genes
+
+### 2. Discovery cohort and frozen objects
+  GSE1428: per-sample normalisation = quantile
+  GSE1428: 22 samples x 13101 genes (12 case / 10 control)
+  GSE9103: per-sample normalisation = quantile
+  GSE9103: 20 samples x 21754 genes (10 case / 10 control)
+  GSE28422: per-sample normalisation = quantile
+  GSE28422: 54 samples x 21754 genes (24 case / 30 control)
+  pool and four panels regenerated from the normalised discovery cohort: identical to the frozen lists
+  relevance only  ATP5C1, CHCHD3, FEZ2, HOXB2, MRPS33, SLC38A1, SUCLG1, TBC1D1
+  QUBO optimum    ATG5, FAM69A, FEZ2, H3F3AP4, HOXB2, TBC1D1
+  greedy mRMR     ATP5C1, CHCHD3, FAM69A, FEZ2, HOXB2, SLC38A1, SUCLG1, TBC1D1
+  LASSO           ATP5C1, CHCHD3, DAAM2, FAM69A, FEZ2, H3F3AP4, HOXB2, SUCLG1
+
+### 3. GSE25941 against GSE28422: are the same biopsies or the same people in both records?
+  fingerprint: 300 genes most reproducible within a person in GSE28422 (ICC 0.74 to 0.98; 152 genes above 0.8); first 15: EIF1AY, KDM5D, TTTY14, RPS4Y1, SEPT7P2, XIST, LINC00202-1, WDR41, MAOA, UTY, MIR1306, USP9Y, CCDC163, TSIX, POMZP3
+  calibration inside GSE28422, each participant left out in turn: two biopsies of one person (26 pairs), median r 0.75, lowest 0.53; best match with a different person, median r 0.35, 99th percentile 0.47 (threshold); 100% of same-person pairs reach the threshold
+  GSE25941: 0 of 36 arrays have a match in GSE28422 at or above the threshold (0 with r > 0.9); best-match r: median 0.24, range 0.13 to 0.34
+  flagged: 0 old, 0 young; not flagged: 21 old, 15 young
+
+### 4. Offset diagnostic of the new cohorts, values as deposited (H5)
+  GSE8479   genes lower in old muscle 43.5% (log2 scale 38.2%); AUC of the array median 0.545; not flagged
+  GSE362    genes lower in old muscle 43.8% (log2 scale 45.2%); AUC of the array median 0.750; not flagged
+  GSE674    genes lower in old muscle 51.9% (log2 scale 50.5%); AUC of the array median 0.500; not flagged
+  GSE25941  genes lower in old muscle 43.7% (log2 scale 46.0%); AUC of the array median 0.638; not flagged
+  GSE5086   genes lower in old muscle 50.3% (log2 scale 52.4%); AUC of the array median 0.432; not flagged
+
+####################################################################################################
+### 5. ARM: normalised  (decision rules apply to this arm)
+
+ PRIMARY COHORTS
+
+  P1  GSE8479: 25 old / 26 young; 11608 genes shared with the discovery cohort; pool genes measured 21 of 24
+    relevance only  AUC 0.495 [0.333, 0.667]  permutation p 0.5281
+    QUBO optimum    NOT EVALUABLE (4 of 6 genes measured)
+                    descriptive only, the 4 measured genes: AUC 0.457 [0.293, 0.625]
+    greedy mRMR     AUC 0.486 [0.323, 0.658]  permutation p 0.5749  (7 of 8 genes)
+    LASSO           AUC 0.463 [0.301, 0.635]  permutation p 0.6827  (6 of 8 genes)
+    6-gene random panels: genome 0.497 (5-95% 0.372-0.615), pool 0.476 (0.423-0.532); pool minus genome -0.021 [-0.136, +0.104]
+    7-gene random panels: genome 0.498 (5-95% 0.375-0.614), pool 0.476 (0.426-0.526); pool minus genome -0.022 [-0.137, +0.103]
+    8-gene random panels: genome 0.497 (5-95% 0.369-0.618), pool 0.476 (0.431-0.523); pool minus genome -0.021 [-0.135, +0.103]
+    percentile among random panels of the same size (genome / pool): relevance only 50 / 75; greedy mRMR 43 / 65; LASSO 32 / 37
+
+  P2  GSE362 (men) + GSE674 (women), standardised within series: 16 old / 14 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.504 [0.292, 0.723]  permutation p 0.4964  by stratum: 0.464, 0.536
+    QUBO optimum    AUC 0.438 [0.228, 0.667]  permutation p 0.7218  by stratum: 0.482, 0.411
+    greedy mRMR     AUC 0.491 [0.282, 0.716]  permutation p 0.5422  by stratum: 0.446, 0.464
+    LASSO           AUC 0.491 [0.273, 0.718]  permutation p 0.5454  by stratum: 0.518, 0.482
+    QUBO optimum minus relevance only: -0.067 [-0.213, +0.076]
+    6-gene random panels: genome 0.498 (5-95% 0.330-0.665), pool 0.464 (0.379-0.540); pool minus genome -0.034 [-0.178, +0.113]
+    8-gene random panels: genome 0.497 (5-95% 0.326-0.665), pool 0.463 (0.397-0.531); pool minus genome -0.034 [-0.176, +0.113]
+    percentile among random panels of the same size (genome / pool): relevance only 52 / 86; QUBO optimum 28 / 30; greedy mRMR 47 / 77; LASSO 47 / 77
+
+ SECONDARY COHORTS (supporting evidence, no decision rule)
+
+  S1  GSE25941, all arrays (same laboratory and article as GSE28422; not independent): 21 old / 15 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.476 [0.279, 0.672]  permutation p 0.6048
+    QUBO optimum    AUC 0.463 [0.266, 0.656]  permutation p 0.6521
+    greedy mRMR     AUC 0.457 [0.271, 0.651]  permutation p 0.6735
+    LASSO           AUC 0.492 [0.302, 0.688]  permutation p 0.5352
+    QUBO optimum minus relevance only: -0.013 [-0.146, +0.122]
+    6-gene random panels: genome 0.501 (5-95% 0.368-0.641), pool 0.488 (0.419-0.549); pool minus genome -0.013 [-0.135, +0.112]
+    8-gene random panels: genome 0.501 (5-95% 0.365-0.635), pool 0.489 (0.429-0.546); pool minus genome -0.012 [-0.137, +0.116]
+    percentile among random panels of the same size (genome / pool): relevance only 40 / 36; QUBO optimum 33 / 28; greedy mRMR 31 / 19; LASSO 47 / 53
+
+  S1  GSE25941, arrays not flagged by the identity check: 21 old / 15 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.476 [0.279, 0.672]  permutation p 0.6048
+    QUBO optimum    AUC 0.463 [0.266, 0.656]  permutation p 0.6521
+    greedy mRMR     AUC 0.457 [0.271, 0.651]  permutation p 0.6735
+    LASSO           AUC 0.492 [0.302, 0.688]  permutation p 0.5352
+    QUBO optimum minus relevance only: -0.013 [-0.146, +0.122]
+    6-gene random panels: genome 0.501 (5-95% 0.368-0.641), pool 0.488 (0.419-0.549); pool minus genome -0.013 [-0.135, +0.112]
+    8-gene random panels: genome 0.501 (5-95% 0.365-0.635), pool 0.489 (0.429-0.546); pool minus genome -0.012 [-0.137, +0.116]
+    percentile among random panels of the same size (genome / pool): relevance only 40 / 36; QUBO optimum 33 / 28; greedy mRMR 31 / 19; LASSO 47 / 53
+
+  S2  GSE5086, all sites: 65 y and older against 40 y and younger: 26 old / 21 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.520 [0.355, 0.689]  permutation p 0.4122
+    QUBO optimum    AUC 0.548 [0.376, 0.707]  permutation p 0.3019
+    greedy mRMR     AUC 0.505 [0.343, 0.675]  permutation p 0.4816
+    LASSO           AUC 0.549 [0.382, 0.718]  permutation p 0.2887
+    QUBO optimum minus relevance only: +0.027 [-0.127, +0.196]
+    6-gene random panels: genome 0.523 (5-95% 0.302-0.727), pool 0.536 (0.396-0.668); pool minus genome +0.012 [-0.092, +0.117]
+    8-gene random panels: genome 0.528 (5-95% 0.311-0.731), pool 0.540 (0.412-0.654); pool minus genome +0.012 [-0.097, +0.124]
+    percentile among random panels of the same size (genome / pool): relevance only 47 / 40; QUBO optimum 54 / 54; greedy mRMR 44 / 33; LASSO 54 / 54
+    Spearman(score, age), n = 81: relevance only  +0.029 [-0.201, +0.246]  permutation p 0.3966
+    Spearman(score, age), n = 81: QUBO optimum    -0.010 [-0.246, +0.231]  permutation p 0.5382
+    Spearman(score, age), n = 81: greedy mRMR     +0.009 [-0.216, +0.231]  permutation p 0.4627
+    Spearman(score, age), n = 81: LASSO           +0.028 [-0.206, +0.259]  permutation p 0.4005
+
+  S2  GSE5086, rectus abdominis only: 65 y and older against 40 y and younger: 24 old / 13 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.532 [0.322, 0.727]  permutation p 0.3826
+    QUBO optimum    AUC 0.612 [0.401, 0.804]  permutation p 0.1287
+    greedy mRMR     AUC 0.574 [0.372, 0.767]  permutation p 0.2426
+    LASSO           AUC 0.599 [0.389, 0.790]  permutation p 0.1654
+    QUBO optimum minus relevance only: +0.080 [-0.167, +0.319]
+    Spearman(score, age), n = 62: relevance only  +0.028 [-0.229, +0.278]  permutation p 0.4197
+    Spearman(score, age), n = 62: QUBO optimum    +0.044 [-0.221, +0.317]  permutation p 0.3682
+    Spearman(score, age), n = 62: greedy mRMR     +0.052 [-0.210, +0.306]  permutation p 0.3450
+    Spearman(score, age), n = 62: LASSO           +0.077 [-0.197, +0.354]  permutation p 0.2736
+
+####################################################################################################
+### 5. ARM: as deposited  (new cohorts not normalised per array; same frozen classifier; reported in full, no decision rule)
+
+ PRIMARY COHORTS
+
+  P1  GSE8479: 25 old / 26 young; 11608 genes shared with the discovery cohort; pool genes measured 21 of 24
+    relevance only  AUC 0.454 [0.295, 0.625]  permutation p 0.7236
+    QUBO optimum    NOT EVALUABLE (4 of 6 genes measured)
+                    descriptive only, the 4 measured genes: AUC 0.471 [0.311, 0.640]
+    greedy mRMR     AUC 0.458 [0.302, 0.629]  permutation p 0.7049  (7 of 8 genes)
+    LASSO           AUC 0.451 [0.287, 0.623]  permutation p 0.7379  (6 of 8 genes)
+    6-gene random panels: genome 0.495 (5-95% 0.394-0.600), pool 0.473 (0.405-0.546); pool minus genome -0.022 [-0.139, +0.105]
+    7-gene random panels: genome 0.496 (5-95% 0.397-0.600), pool 0.474 (0.409-0.543); pool minus genome -0.022 [-0.138, +0.103]
+    8-gene random panels: genome 0.495 (5-95% 0.394-0.600), pool 0.474 (0.412-0.542); pool minus genome -0.021 [-0.137, +0.104]
+    percentile among random panels of the same size (genome / pool): relevance only 26 / 33; greedy mRMR 28 / 38; LASSO 24 / 34
+
+  P2  GSE362 (men) + GSE674 (women), standardised within series: 16 old / 14 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.513 [0.299, 0.738]  permutation p 0.4663  by stratum: 0.518, 0.464
+    QUBO optimum    AUC 0.446 [0.240, 0.665]  permutation p 0.6937  by stratum: 0.500, 0.411
+    greedy mRMR     AUC 0.509 [0.299, 0.730]  permutation p 0.4840  by stratum: 0.500, 0.482
+    LASSO           AUC 0.527 [0.308, 0.741]  permutation p 0.4202  by stratum: 0.589, 0.500
+    QUBO optimum minus relevance only: -0.067 [-0.199, +0.068]
+    6-gene random panels: genome 0.501 (5-95% 0.335-0.665), pool 0.480 (0.388-0.562); pool minus genome -0.021 [-0.163, +0.126]
+    8-gene random panels: genome 0.499 (5-95% 0.326-0.665), pool 0.478 (0.415-0.545); pool minus genome -0.021 [-0.161, +0.126]
+    percentile among random panels of the same size (genome / pool): relevance only 55 / 81; QUBO optimum 30 / 25; greedy mRMR 54 / 78; LASSO 61 / 88
+
+ SECONDARY COHORTS (supporting evidence, no decision rule)
+
+  S1  GSE25941, all arrays (same laboratory and article as GSE28422; not independent): 21 old / 15 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.463 [0.272, 0.659]  permutation p 0.6497
+    QUBO optimum    AUC 0.410 [0.229, 0.597]  permutation p 0.8269
+    greedy mRMR     AUC 0.460 [0.269, 0.662]  permutation p 0.6631
+    LASSO           AUC 0.498 [0.308, 0.691]  permutation p 0.5114
+    QUBO optimum minus relevance only: -0.054 [-0.241, +0.143]
+    6-gene random panels: genome 0.502 (5-95% 0.365-0.641), pool 0.498 (0.432-0.562); pool minus genome -0.005 [-0.126, +0.121]
+    8-gene random panels: genome 0.501 (5-95% 0.365-0.638), pool 0.499 (0.444-0.552); pool minus genome -0.003 [-0.128, +0.124]
+    percentile among random panels of the same size (genome / pool): relevance only 33 / 15; QUBO optimum 14 / 1; greedy mRMR 32 / 13; LASSO 50 / 51
+
+  S1  GSE25941, arrays not flagged by the identity check: 21 old / 15 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.463 [0.272, 0.659]  permutation p 0.6497
+    QUBO optimum    AUC 0.410 [0.229, 0.597]  permutation p 0.8269
+    greedy mRMR     AUC 0.460 [0.269, 0.662]  permutation p 0.6631
+    LASSO           AUC 0.498 [0.308, 0.691]  permutation p 0.5114
+    QUBO optimum minus relevance only: -0.054 [-0.241, +0.143]
+    6-gene random panels: genome 0.502 (5-95% 0.365-0.641), pool 0.498 (0.432-0.562); pool minus genome -0.005 [-0.126, +0.121]
+    8-gene random panels: genome 0.501 (5-95% 0.365-0.638), pool 0.499 (0.444-0.552); pool minus genome -0.003 [-0.128, +0.124]
+    percentile among random panels of the same size (genome / pool): relevance only 33 / 15; QUBO optimum 14 / 1; greedy mRMR 32 / 13; LASSO 50 / 51
+
+  S2  GSE5086, all sites: 65 y and older against 40 y and younger: 26 old / 21 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.454 [0.289, 0.628]  permutation p 0.7077
+    QUBO optimum    AUC 0.502 [0.342, 0.663]  permutation p 0.4986
+    greedy mRMR     AUC 0.467 [0.305, 0.639]  permutation p 0.6592
+    LASSO           AUC 0.518 [0.353, 0.686]  permutation p 0.4316
+    QUBO optimum minus relevance only: +0.048 [-0.113, +0.210]
+    6-gene random panels: genome 0.516 (5-95% 0.302-0.727), pool 0.510 (0.364-0.650); pool minus genome -0.006 [-0.108, +0.097]
+    8-gene random panels: genome 0.520 (5-95% 0.302-0.722), pool 0.513 (0.383-0.636); pool minus genome -0.007 [-0.116, +0.103]
+    percentile among random panels of the same size (genome / pool): relevance only 33 / 24; QUBO optimum 45 / 46; greedy mRMR 36 / 29; LASSO 49 / 51
+    Spearman(score, age), n = 81: relevance only  -0.065 [-0.304, +0.169]  permutation p 0.7126
+    Spearman(score, age), n = 81: QUBO optimum    -0.076 [-0.308, +0.170]  permutation p 0.7504
+    Spearman(score, age), n = 81: greedy mRMR     -0.050 [-0.281, +0.188]  permutation p 0.6665
+    Spearman(score, age), n = 81: LASSO           -0.011 [-0.242, +0.225]  permutation p 0.5365
+
+  S2  GSE5086, rectus abdominis only: 65 y and older against 40 y and younger: 24 old / 13 young; 13101 genes shared with the discovery cohort; pool genes measured 24 of 24
+    relevance only  AUC 0.503 [0.307, 0.685]  permutation p 0.4938
+    QUBO optimum    AUC 0.558 [0.354, 0.753]  permutation p 0.2899
+    greedy mRMR     AUC 0.554 [0.351, 0.737]  permutation p 0.3024
+    LASSO           AUC 0.596 [0.397, 0.776]  permutation p 0.1760
+    QUBO optimum minus relevance only: +0.054 [-0.165, +0.262]
+    Spearman(score, age), n = 62: relevance only  -0.017 [-0.279, +0.237]  permutation p 0.5574
+    Spearman(score, age), n = 62: QUBO optimum    -0.026 [-0.293, +0.249]  permutation p 0.5804
+    Spearman(score, age), n = 62: greedy mRMR     +0.016 [-0.227, +0.269]  permutation p 0.4571
+    Spearman(score, age), n = 62: LASSO           +0.073 [-0.192, +0.342]  permutation p 0.2890
+
+====================================================================================================
+### 6. Decision rules of the plan, normalised arm   *** PRETEST: labels shuffled, these lines only show that the rules execute ***
+  H1  P1 GSE8479: AUC 0.495, one-sided p 0.5281 -> fail (p < 0.025)
+  H1  P2 GSE362+GSE674: AUC 0.504, one-sided p 0.4964 -> fail (p < 0.025)
+  H2  P1 GSE8479: pool minus genome -0.021 [-0.135, +0.103] -> fail (at least 0.10, interval above 0)
+  H2  P2 GSE362+GSE674: pool minus genome -0.034 [-0.176, +0.113] -> fail (at least 0.10, interval above 0)
+  H3  relevance only  percentile among pool panels: P1 GSE8479 75, P2 GSE362+GSE674 86
+  H3  QUBO optimum    percentile among pool panels: P1 GSE8479 n/a, P2 GSE362+GSE674 30
+  H3  greedy mRMR     percentile among pool panels: P1 GSE8479 65, P2 GSE362+GSE674 77
+  H3  LASSO           percentile among pool panels: P1 GSE8479 37, P2 GSE362+GSE674 77
+  H4  P1 GSE8479: not evaluable
+  H4  P2 GSE362+GSE674: QUBO optimum minus relevance only -0.067 [-0.213, +0.076]
+
+  H1: not supported
+  H2: not supported
+  H3: not contradicted; every panel inside the 5th-95th band
+  H4: not contradicted (evaluable in 1 of 2 primary cohorts)
+  H5: flagged: none
+
+*** PRETEST finished: labels were shuffled. AUCs scatter around 0.5 and any 'pass' above is chance (about 1 in 40 per cohort for H1). ***
