@@ -1,0 +1,2608 @@
+{
+ "plan_version": "1.3",
+ "mode": "CONFIRMATORY",
+ "labels_shuffled": false,
+ "git": {
+  "commit": "b5fe51407b9de13d6fb8678f31146cda0dfab189",
+  "tags_at_head": [
+   "prereg-v1"
+  ],
+  "dirty_tracked_files": []
+ },
+ "rerun_reason": "",
+ "settings": {
+  "n_boot": 2000,
+  "n_perm": 10000,
+  "n_null": 2000,
+  "frozen": true,
+  "genemap": true
+ },
+ "files": {
+  "GSE8479": {
+   "file": "GSE8479_series_matrix.txt.gz",
+   "sha256": "0e2f53e39fb290163c49304bef82e65cf22822df883e01f144bddb05a8bd9b02",
+   "platform": "GPL2700",
+   "arrays": 65,
+   "probes": 24354
+  },
+  "GSE362": {
+   "file": "GSE362-GPL96_series_matrix.txt.gz",
+   "sha256": "86e83af65b654d2b9610339463d82d6b4ffddf6dfbb5e18f83d7fc02f5d24918",
+   "platform": "GPL96",
+   "arrays": 15,
+   "probes": 22215
+  },
+  "GSE674": {
+   "file": "GSE674-GPL96_series_matrix.txt.gz",
+   "sha256": "673bb3344747dfeee70e0a22ee42b47a90c9d78240d716aadf7cf0ca4761767a",
+   "platform": "GPL96",
+   "arrays": 15,
+   "probes": 22215
+  },
+  "GSE25941": {
+   "file": "GSE25941_series_matrix.txt.gz",
+   "sha256": "b91d9c467cb86e391e03db158347e2d8a527aea02cb1e7311fff9f4af1d177ec",
+   "platform": "GPL570",
+   "arrays": 36,
+   "probes": 54675
+  },
+  "GSE5086": {
+   "file": "GSE5086_series_matrix.txt.gz",
+   "sha256": "2b2d82b8a3839e8516edc1b55bca87ee84093762741ee5ed215d7838f7c1f016",
+   "platform": "GPL570",
+   "arrays": 81,
+   "probes": 54675
+  },
+  "GSE1428": {
+   "file": "GSE1428_series_matrix.txt.gz",
+   "sha256": "a197f5764e08d9a4cfa93b4b1744eba23482d4b146e5ef3e6f0c79192b8bede5"
+  },
+  "GSE9103": {
+   "file": "GSE9103_series_matrix.txt.gz",
+   "sha256": "d2d980d692a86f30cfdd869621d71d8868fceec6435856725f7a538d51056861"
+  },
+  "GSE28422": {
+   "file": "GSE28422_series_matrix.txt.gz",
+   "sha256": "3c90ab6ba806e4d54f963b54330d6d508f87b2bdc037fa8c9d91f5d84926a7f5"
+  },
+  "GPL2700": {
+   "file": "GPL2700.annot.gz",
+   "sha256": "0091c2537aa213370e331a2c7cdfbdb720e80a3451045b417b12d66eb7336f78"
+  },
+  "GPL570": {
+   "file": "GPL570.annot.gz",
+   "sha256": "d7cd44352127b1e34f3a720ebea86093ef255a38f1612a85a2962b71bde8f394"
+  },
+  "GPL96": {
+   "file": "GPL96.annot.gz",
+   "sha256": "88e0b22362bac779eb220b3b185c80faa6510a92b9358eaad159a561ab4351c4"
+  }
+ },
+ "labels": {
+  "GSE8479": {
+   "counts": {
+    "young": 26,
+    "old": 25,
+    "excluded": 14
+   },
+   "unrecognised": 0,
+   "ok": true,
+   "map": {
+    "GSM210289": "young",
+    "GSM210290": "young",
+    "GSM210291": "young",
+    "GSM210292": "young",
+    "GSM210293": "young",
+    "GSM210294": "young",
+    "GSM210295": "young",
+    "GSM210296": "young",
+    "GSM210297": "young",
+    "GSM210298": "young",
+    "GSM210299": "young",
+    "GSM210300": "young",
+    "GSM210301": "young",
+    "GSM210302": "young",
+    "GSM210303": "young",
+    "GSM210304": "young",
+    "GSM210305": "young",
+    "GSM210306": "young",
+    "GSM210307": "young",
+    "GSM210308": "young",
+    "GSM210309": "young",
+    "GSM210310": "young",
+    "GSM210311": "young",
+    "GSM210312": "young",
+    "GSM210313": "young",
+    "GSM210314": "young",
+    "GSM210315": "old",
+    "GSM210316": "old",
+    "GSM210317": "old",
+    "GSM210318": "old",
+    "GSM210319": "old",
+    "GSM210320": "old",
+    "GSM210321": "old",
+    "GSM210322": "old",
+    "GSM210323": "old",
+    "GSM210324": "old",
+    "GSM210325": "old",
+    "GSM210326": "old",
+    "GSM210327": "old",
+    "GSM210328": "old",
+    "GSM210329": "old",
+    "GSM210330": "old",
+    "GSM210331": "old",
+    "GSM210332": "old",
+    "GSM210333": "old",
+    "GSM210334": "old",
+    "GSM210335": "old",
+    "GSM210336": "old",
+    "GSM210337": "old",
+    "GSM210338": "old",
+    "GSM210339": "old",
+    "GSM210340": "excluded",
+    "GSM210341": "excluded",
+    "GSM210342": "excluded",
+    "GSM210343": "excluded",
+    "GSM210344": "excluded",
+    "GSM210345": "excluded",
+    "GSM210346": "excluded",
+    "GSM210347": "excluded",
+    "GSM210348": "excluded",
+    "GSM210349": "excluded",
+    "GSM210350": "excluded",
+    "GSM210351": "excluded",
+    "GSM210352": "excluded",
+    "GSM210353": "excluded"
+   },
+   "pool_genes_missing": [
+    "FAM69A",
+    "H3F3AP4",
+    "HMGXB4"
+   ]
+  },
+  "GSE362": {
+   "counts": {
+    "young": 7,
+    "old": 8,
+    "excluded": 0
+   },
+   "unrecognised": 0,
+   "ok": true,
+   "map": {
+    "GSM5254": "young",
+    "GSM5255": "young",
+    "GSM5256": "young",
+    "GSM5257": "young",
+    "GSM5259": "young",
+    "GSM5260": "young",
+    "GSM5261": "young",
+    "GSM5262": "old",
+    "GSM5263": "old",
+    "GSM5264": "old",
+    "GSM5265": "old",
+    "GSM5266": "old",
+    "GSM5268": "old",
+    "GSM5270": "old",
+    "GSM5271": "old"
+   },
+   "pool_genes_missing": []
+  },
+  "GSE674": {
+   "counts": {
+    "young": 7,
+    "old": 8,
+    "excluded": 0
+   },
+   "unrecognised": 0,
+   "ok": true,
+   "map": {
+    "GSM10374": "young",
+    "GSM10375": "young",
+    "GSM10376": "young",
+    "GSM10377": "young",
+    "GSM10378": "young",
+    "GSM10379": "young",
+    "GSM10380": "young",
+    "GSM10381": "old",
+    "GSM10382": "old",
+    "GSM10383": "old",
+    "GSM10384": "old",
+    "GSM10385": "old",
+    "GSM10386": "old",
+    "GSM10387": "old",
+    "GSM10388": "old"
+   },
+   "pool_genes_missing": []
+  },
+  "GSE25941": {
+   "counts": {
+    "young": 15,
+    "old": 21,
+    "excluded": 0
+   },
+   "unrecognised": 0,
+   "ok": true,
+   "map": {
+    "GSM637513": "young",
+    "GSM637514": "young",
+    "GSM637515": "young",
+    "GSM637516": "young",
+    "GSM637517": "young",
+    "GSM637518": "young",
+    "GSM637519": "young",
+    "GSM637520": "young",
+    "GSM637521": "old",
+    "GSM637522": "old",
+    "GSM637523": "old",
+    "GSM637524": "old",
+    "GSM637525": "old",
+    "GSM637526": "old",
+    "GSM637527": "old",
+    "GSM637528": "old",
+    "GSM637529": "old",
+    "GSM637530": "old",
+    "GSM637531": "old",
+    "GSM637532": "young",
+    "GSM637533": "young",
+    "GSM637534": "young",
+    "GSM637535": "young",
+    "GSM637536": "young",
+    "GSM637537": "young",
+    "GSM637538": "young",
+    "GSM637539": "old",
+    "GSM637540": "old",
+    "GSM637541": "old",
+    "GSM637542": "old",
+    "GSM637543": "old",
+    "GSM637544": "old",
+    "GSM637545": "old",
+    "GSM637546": "old",
+    "GSM637547": "old",
+    "GSM637548": "old"
+   },
+   "pool_genes_missing": []
+  },
+  "GSE5086": {
+   "counts": {
+    "n": 81,
+    "old": 26,
+    "young": 21,
+    "rectus": 62,
+    "rectus_old": 21,
+    "rectus_young": 13
+   },
+   "ok": true,
+   "map": {
+    "GSM114642": [
+     34,
+     true
+    ],
+    "GSM114643": [
+     65,
+     true
+    ],
+    "GSM114644": [
+     71,
+     true
+    ],
+    "GSM114645": [
+     83,
+     true
+    ],
+    "GSM114646": [
+     47,
+     true
+    ],
+    "GSM114647": [
+     46,
+     true
+    ],
+    "GSM114648": [
+     29,
+     true
+    ],
+    "GSM114649": [
+     55,
+     true
+    ],
+    "GSM114650": [
+     39,
+     true
+    ],
+    "GSM114651": [
+     73,
+     true
+    ],
+    "GSM114652": [
+     39,
+     true
+    ],
+    "GSM114653": [
+     44,
+     true
+    ],
+    "GSM114654": [
+     56,
+     true
+    ],
+    "GSM114655": [
+     54,
+     true
+    ],
+    "GSM114656": [
+     62,
+     true
+    ],
+    "GSM114657": [
+     46,
+     true
+    ],
+    "GSM114658": [
+     49,
+     true
+    ],
+    "GSM114659": [
+     43,
+     true
+    ],
+    "GSM114660": [
+     48,
+     true
+    ],
+    "GSM114661": [
+     43,
+     true
+    ],
+    "GSM114662": [
+     48,
+     true
+    ],
+    "GSM114663": [
+     39,
+     true
+    ],
+    "GSM114664": [
+     29,
+     true
+    ],
+    "GSM114665": [
+     29,
+     true
+    ],
+    "GSM114666": [
+     37,
+     true
+    ],
+    "GSM114667": [
+     27,
+     true
+    ],
+    "GSM114668": [
+     24,
+     true
+    ],
+    "GSM114669": [
+     55,
+     true
+    ],
+    "GSM114670": [
+     65,
+     true
+    ],
+    "GSM114671": [
+     53,
+     true
+    ],
+    "GSM114672": [
+     36,
+     true
+    ],
+    "GSM114673": [
+     70,
+     true
+    ],
+    "GSM114674": [
+     55,
+     true
+    ],
+    "GSM114675": [
+     54,
+     true
+    ],
+    "GSM114676": [
+     54,
+     true
+    ],
+    "GSM114677": [
+     80,
+     true
+    ],
+    "GSM114678": [
+     63,
+     true
+    ],
+    "GSM114679": [
+     75,
+     true
+    ],
+    "GSM114680": [
+     77,
+     true
+    ],
+    "GSM114681": [
+     76,
+     true
+    ],
+    "GSM114682": [
+     77,
+     true
+    ],
+    "GSM114683": [
+     54,
+     true
+    ],
+    "GSM114684": [
+     81,
+     true
+    ],
+    "GSM114685": [
+     76,
+     true
+    ],
+    "GSM114686": [
+     67,
+     true
+    ],
+    "GSM114687": [
+     78,
+     true
+    ],
+    "GSM114688": [
+     76,
+     true
+    ],
+    "GSM114689": [
+     63,
+     true
+    ],
+    "GSM114690": [
+     81,
+     true
+    ],
+    "GSM114691": [
+     68,
+     true
+    ],
+    "GSM114692": [
+     51,
+     true
+    ],
+    "GSM114693": [
+     49,
+     true
+    ],
+    "GSM114694": [
+     40,
+     true
+    ],
+    "GSM114695": [
+     38,
+     true
+    ],
+    "GSM114696": [
+     57,
+     true
+    ],
+    "GSM114697": [
+     64,
+     true
+    ],
+    "GSM114698": [
+     41,
+     true
+    ],
+    "GSM114699": [
+     54,
+     true
+    ],
+    "GSM114700": [
+     51,
+     true
+    ],
+    "GSM114701": [
+     72,
+     true
+    ],
+    "GSM114702": [
+     75,
+     true
+    ],
+    "GSM114703": [
+     74,
+     true
+    ],
+    "GSM114704": [
+     32,
+     false
+    ],
+    "GSM114705": [
+     89,
+     false
+    ],
+    "GSM114706": [
+     76,
+     false
+    ],
+    "GSM114707": [
+     48,
+     false
+    ],
+    "GSM114708": [
+     54,
+     false
+    ],
+    "GSM114709": [
+     27,
+     false
+    ],
+    "GSM114710": [
+     76,
+     false
+    ],
+    "GSM114711": [
+     40,
+     false
+    ],
+    "GSM114712": [
+     22,
+     false
+    ],
+    "GSM114713": [
+     81,
+     false
+    ],
+    "GSM114714": [
+     37,
+     false
+    ],
+    "GSM114715": [
+     88,
+     false
+    ],
+    "GSM114716": [
+     41,
+     false
+    ],
+    "GSM114717": [
+     28,
+     false
+    ],
+    "GSM114718": [
+     55,
+     false
+    ],
+    "GSM114719": [
+     47,
+     false
+    ],
+    "GSM114720": [
+     32,
+     false
+    ],
+    "GSM114721": [
+     16,
+     false
+    ],
+    "GSM114722": [
+     52,
+     false
+    ]
+   },
+   "pool_genes_missing": []
+  }
+ },
+ "cohorts": {
+  "normalised": {
+   "P1 GSE8479": {
+    "n_old": 25,
+    "n_young": 26,
+    "genes_in_universe": 11608,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9953846153846154,
+      "ci": [
+       0.9825238878446115,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 65.0,
+      "pct_genome": 100.0
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FEZ2",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [
+       "FAM69A",
+       "H3F3AP4"
+      ],
+      "evaluable": false,
+      "reduced_panel_descriptive": {
+       "n_genes": 4,
+       "auc": 0.9861538461538462,
+       "ci": [
+        0.9584583333333333,
+        1.0
+       ]
+      }
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [
+       "FAM69A"
+      ],
+      "evaluable": true,
+      "auc": 0.9938461538461538,
+      "ci": [
+       0.9769230769230769,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 65.75,
+      "pct_genome": 100.0
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FEZ2",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [
+       "FAM69A",
+       "H3F3AP4"
+      ],
+      "evaluable": true,
+      "auc": 0.9969230769230769,
+      "ci": [
+       0.9861111111111112,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 84.65,
+      "pct_genome": 100.0
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.6210961538461538,
+      "genome_5_95": [
+       0.3384615384615385,
+       0.8830769230769231
+      ],
+      "pool_mean": 0.982543846153846,
+      "pool_5_95": [
+       0.9507692307692308,
+       1.0
+      ],
+      "gap": 0.36144769230769225,
+      "gap_ci": [
+       0.34868705357142854,
+       0.3728550789337475
+      ]
+     },
+     "7": {
+      "genome_mean": 0.6285684615384615,
+      "genome_5_95": [
+       0.3446153846153846,
+       0.8831538461538461
+      ],
+      "pool_mean": 0.9866369230769232,
+      "pool_5_95": [
+       0.96,
+       1.0
+      ],
+      "gap": 0.3580684615384617,
+      "gap_ci": [
+       0.34508616120105523,
+       0.37125279347826085
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6357869230769231,
+      "genome_5_95": [
+       0.3630769230769231,
+       0.8723076923076923
+      ],
+      "pool_mean": 0.9899638461538461,
+      "pool_5_95": [
+       0.9692307692307692,
+       1.0
+      ],
+      "gap": 0.35417692307692306,
+      "gap_ci": [
+       0.34055565028936585,
+       0.36854147903726703
+      ]
+     }
+    }
+   },
+   "P2 GSE362+GSE674": {
+    "n_old": 16,
+    "n_young": 14,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9553571428571429,
+      "ci": [
+       0.875,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       0.9821428571428571,
+       0.9285714285714286
+      ],
+      "pct_pool": 52.349999999999994,
+      "pct_genome": 99.6
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9598214285714286,
+      "ci": [
+       0.8755416666666667,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       0.9642857142857143,
+       0.9642857142857143
+      ],
+      "pct_pool": 70.35,
+      "pct_genome": 99.65
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9642857142857143,
+      "ci": [
+       0.8888888888888888,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       1.0,
+       0.9285714285714286
+      ],
+      "pct_pool": 63.449999999999996,
+      "pct_genome": 99.7
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9866071428571429,
+      "ci": [
+       0.9457013574660633,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       1.0,
+       0.9821428571428571
+      ],
+      "pct_pool": 90.2,
+      "pct_genome": 100.0
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.6248258928571429,
+      "genome_5_95": [
+       0.37924107142857144,
+       0.8616071428571429
+      ],
+      "pool_mean": 0.9363415178571429,
+      "pool_5_95": [
+       0.8482142857142857,
+       0.9910714285714286
+      ],
+      "gap": 0.3115156250000001,
+      "gap_ci": [
+       0.260929249929637,
+       0.35312505277230516
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6485535714285714,
+      "genome_5_95": [
+       0.41517857142857145,
+       0.8660714285714286
+      ],
+      "pool_mean": 0.9524799107142857,
+      "pool_5_95": [
+       0.8973214285714286,
+       0.9955357142857143
+      ],
+      "gap": 0.30392633928571433,
+      "gap_ci": [
+       0.2574835379464286,
+       0.3408722850678733
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.004464285714285698,
+     "ci": [
+      -0.06878306878306872,
+      0.07655502392344504
+     ]
+    }
+   },
+   "S1 GSE25941, all arrays": {
+    "n_old": 21,
+    "n_young": 15,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9111111111111111,
+      "ci": [
+       0.7684082409344778,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 47.099999999999994,
+      "pct_genome": 99.45
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9841269841269841,
+      "ci": [
+       0.94375,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 94.19999999999999,
+      "pct_genome": 100.0
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9555555555555556,
+      "ci": [
+       0.8595278532608696,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 78.45,
+      "pct_genome": 99.9
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9111111111111111,
+      "ci": [
+       0.7714153029632906,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 47.099999999999994,
+      "pct_genome": 99.45
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.6011730158730159,
+      "genome_5_95": [
+       0.35873015873015873,
+       0.8160317460317459
+      ],
+      "pool_mean": 0.8996301587301588,
+      "pool_5_95": [
+       0.8061904761904762,
+       0.9873015873015873
+      ],
+      "gap": 0.298457142857143,
+      "gap_ci": [
+       0.22983571174749173,
+       0.3490046266233768
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6139571428571428,
+      "genome_5_95": [
+       0.36507936507936506,
+       0.8317460317460318
+      ],
+      "pool_mean": 0.9147539682539684,
+      "pool_5_95": [
+       0.8347619047619048,
+       0.9904761904761905
+      ],
+      "gap": 0.3007968253968256,
+      "gap_ci": [
+       0.23450385551948041,
+       0.34853859577922086
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.07301587301587298,
+     "ci": [
+      0.0,
+      0.2032167658730157
+     ]
+    }
+   },
+   "S1 GSE25941, arrays not flagged": {
+    "n_old": 21,
+    "n_young": 15,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9111111111111111,
+      "ci": [
+       0.7684082409344778,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 47.099999999999994,
+      "pct_genome": 99.45
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9841269841269841,
+      "ci": [
+       0.94375,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 94.19999999999999,
+      "pct_genome": 100.0
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9555555555555556,
+      "ci": [
+       0.8595278532608696,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 78.45,
+      "pct_genome": 99.9
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9111111111111111,
+      "ci": [
+       0.7714153029632906,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 47.099999999999994,
+      "pct_genome": 99.45
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.6011730158730159,
+      "genome_5_95": [
+       0.35873015873015873,
+       0.8160317460317459
+      ],
+      "pool_mean": 0.8996301587301588,
+      "pool_5_95": [
+       0.8061904761904762,
+       0.9873015873015873
+      ],
+      "gap": 0.298457142857143,
+      "gap_ci": [
+       0.22983571174749173,
+       0.3490046266233768
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6139571428571428,
+      "genome_5_95": [
+       0.36507936507936506,
+       0.8317460317460318
+      ],
+      "pool_mean": 0.9147539682539684,
+      "pool_5_95": [
+       0.8347619047619048,
+       0.9904761904761905
+      ],
+      "gap": 0.3007968253968256,
+      "gap_ci": [
+       0.23450385551948041,
+       0.34853859577922086
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.07301587301587298,
+     "ci": [
+      0.0,
+      0.2032167658730157
+     ]
+    }
+   },
+   "S2 GSE5086, all sites": {
+    "n_old": 26,
+    "n_young": 21,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7490842490842491,
+      "ci": [
+       0.599624060150376,
+       0.8809598214285713
+      ],
+      "p_perm": 0.0010998900109989002,
+      "pct_pool": 59.050000000000004,
+      "pct_genome": 96.2
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7582417582417582,
+      "ci": [
+       0.6050318590704648,
+       0.894927536231884
+      ],
+      "p_perm": 0.0012998700129987,
+      "pct_pool": 74.5,
+      "pct_genome": 97.39999999999999
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7545787545787546,
+      "ci": [
+       0.6070958646616541,
+       0.8840579710144928
+      ],
+      "p_perm": 0.0011998800119988001,
+      "pct_pool": 63.65,
+      "pct_genome": 96.75
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.8223443223443223,
+      "ci": [
+       0.6909048821548822,
+       0.9348104793756966
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 97.65,
+      "pct_genome": 99.7
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.5560686813186813,
+      "genome_5_95": [
+       0.3626373626373626,
+       0.7362637362637363
+      ],
+      "pool_mean": 0.7191923076923076,
+      "pool_5_95": [
+       0.6134615384615385,
+       0.8021978021978022
+      ],
+      "gap": 0.16312362637362632,
+      "gap_ci": [
+       0.07439686003202445,
+       0.24671897915745244
+      ]
+     },
+     "8": {
+      "genome_mean": 0.5644304029304029,
+      "genome_5_95": [
+       0.37353479853479854,
+       0.7363553113553113
+      ],
+      "pool_mean": 0.7348855311355311,
+      "pool_5_95": [
+       0.6446886446886447,
+       0.8096153846153845
+      ],
+      "gap": 0.1704551282051282,
+      "gap_ci": [
+       0.07696908043345534,
+       0.2555186729127134
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.009157509157509125,
+     "ci": [
+      -0.13162280701754384,
+      0.14859601449275336
+     ]
+    },
+    "spearman_with_age": {
+     "relevance only": {
+      "rho": 0.3529671458686507,
+      "ci": [
+       0.15541877084193886,
+       0.5287538077787155
+      ],
+      "p_perm": 0.0006999300069993001,
+      "n": 81
+     },
+     "QUBO optimum": {
+      "rho": 0.3457591233648353,
+      "ci": [
+       0.15299637021348028,
+       0.5305164772396819
+      ],
+      "p_perm": 0.0011998800119988001,
+      "n": 81
+     },
+     "greedy mRMR": {
+      "rho": 0.370975904287274,
+      "ci": [
+       0.17037791450183318,
+       0.5415619097754867
+      ],
+      "p_perm": 0.00019998000199980003,
+      "n": 81
+     },
+     "LASSO": {
+      "rho": 0.4658099809283806,
+      "ci": [
+       0.28807542622703525,
+       0.6232158056402112
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "n": 81
+     }
+    }
+   },
+   "S2 GSE5086, rectus abdominis only": {
+    "n_old": 21,
+    "n_young": 13,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7326007326007326,
+      "ci": [
+       0.5466607142857143,
+       0.8912390350877193
+      ],
+      "p_perm": 0.012798720127987202
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7692307692307693,
+      "ci": [
+       0.5787500000000001,
+       0.9194285714285713
+      ],
+      "p_perm": 0.0036996300369963003
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7472527472527473,
+      "ci": [
+       0.5681818181818182,
+       0.9071428571428571
+      ],
+      "p_perm": 0.008399160083991601
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.8278388278388278,
+      "ci": [
+       0.6507738095238096,
+       0.9585274286417657
+      ],
+      "p_perm": 0.0007999200079992001
+     }
+    },
+    "nulls": {},
+    "h4": {
+     "diff": 0.03663003663003672,
+     "ci": [
+      -0.138430239742956,
+      0.21778316032295275
+     ]
+    },
+    "spearman_with_age": {
+     "relevance only": {
+      "rho": 0.30664185757935924,
+      "ci": [
+       0.07577572872523566,
+       0.5161434968825668
+      ],
+      "p_perm": 0.008599140085991401,
+      "n": 62
+     },
+     "QUBO optimum": {
+      "rho": 0.32639594273484135,
+      "ci": [
+       0.09830232585248137,
+       0.5250905936250962
+      ],
+      "p_perm": 0.0052994700529947,
+      "n": 62
+     },
+     "greedy mRMR": {
+      "rho": 0.34584766944406614,
+      "ci": [
+       0.12366782675236764,
+       0.5442515599697993
+      ],
+      "p_perm": 0.0032996700329967,
+      "n": 62
+     },
+     "LASSO": {
+      "rho": 0.4103760011828286,
+      "ci": [
+       0.19953019724317975,
+       0.5957818861439421
+      ],
+      "p_perm": 0.000999900009999,
+      "n": 62
+     }
+    }
+   }
+  },
+  "as deposited": {
+   "P1 GSE8479": {
+    "n_old": 25,
+    "n_young": 26,
+    "genes_in_universe": 11608,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9553846153846154,
+      "ci": [
+       0.8919753086419753,
+       0.9953846153846154
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 31.15,
+      "pct_genome": 99.9
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FEZ2",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [
+       "FAM69A",
+       "H3F3AP4"
+      ],
+      "evaluable": false,
+      "reduced_panel_descriptive": {
+       "n_genes": 4,
+       "auc": 0.9738461538461538,
+       "ci": [
+        0.9310278514588859,
+        1.0
+       ]
+      }
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [
+       "FAM69A"
+      ],
+      "evaluable": true,
+      "auc": 0.9646153846153847,
+      "ci": [
+       0.9095317560728745,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 45.45,
+      "pct_genome": 99.8
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FEZ2",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [
+       "FAM69A",
+       "H3F3AP4"
+      ],
+      "evaluable": true,
+      "auc": 0.9723076923076923,
+      "ci": [
+       0.9290123456790124,
+       0.9984999999999998
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 62.45,
+      "pct_genome": 100.0
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.6027676923076924,
+      "genome_5_95": [
+       0.38146153846153846,
+       0.8446153846153847
+      ],
+      "pool_mean": 0.9508215384615385,
+      "pool_5_95": [
+       0.8676923076923077,
+       0.9984615384615385
+      ],
+      "gap": 0.34805384615384605,
+      "gap_ci": [
+       0.31718690384615394,
+       0.3710664759615384
+      ]
+     },
+     "7": {
+      "genome_mean": 0.6080376923076924,
+      "genome_5_95": [
+       0.38153846153846155,
+       0.8416153846153845
+      ],
+      "pool_mean": 0.959553076923077,
+      "pool_5_95": [
+       0.8815384615384615,
+       1.0
+      ],
+      "gap": 0.35151538461538456,
+      "gap_ci": [
+       0.3254213653846154,
+       0.37232831780538295
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6120746153846153,
+      "genome_5_95": [
+       0.39992307692307694,
+       0.8338461538461538
+      ],
+      "pool_mean": 0.9646615384615383,
+      "pool_5_95": [
+       0.8923076923076924,
+       1.0
+      ],
+      "gap": 0.3525869230769231,
+      "gap_ci": [
+       0.3277197976532566,
+       0.37309228846153847
+      ]
+     }
+    }
+   },
+   "P2 GSE362+GSE674": {
+    "n_old": 16,
+    "n_young": 14,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9508928571428571,
+      "ci": [
+       0.8659843252722509,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       0.9642857142857143,
+       0.9464285714285714
+      ],
+      "pct_pool": 45.2,
+      "pct_genome": 99.55000000000001
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9821428571428571,
+      "ci": [
+       0.9366515837104072,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       1.0,
+       0.9821428571428571
+      ],
+      "pct_pool": 91.5,
+      "pct_genome": 99.9
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9732142857142857,
+      "ci": [
+       0.9095022624434389,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       1.0,
+       0.9642857142857143
+      ],
+      "pct_pool": 75.5,
+      "pct_genome": 99.95
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9910714285714286,
+      "ci": [
+       0.9598214285714286,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "auc_by_block": [
+       1.0,
+       0.9821428571428571
+      ],
+      "pct_pool": 94.95,
+      "pct_genome": 100.0
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.6228058035714286,
+      "genome_5_95": [
+       0.3794642857142857,
+       0.8571428571428571
+      ],
+      "pool_mean": 0.937609375,
+      "pool_5_95": [
+       0.8616071428571429,
+       0.9910714285714286
+      ],
+      "gap": 0.3148035714285714,
+      "gap_ci": [
+       0.26666160491071433,
+       0.35271702758026285
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6473348214285713,
+      "genome_5_95": [
+       0.40625,
+       0.8660714285714286
+      ],
+      "pool_mean": 0.9539330357142857,
+      "pool_5_95": [
+       0.9017857142857143,
+       0.9955357142857143
+      ],
+      "gap": 0.3065982142857143,
+      "gap_ci": [
+       0.2619263627450981,
+       0.34032661815523657
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.03125,
+     "ci": [
+      -0.017857142857142797,
+      0.10583664021164012
+     ]
+    }
+   },
+   "S1 GSE25941, all arrays": {
+    "n_old": 21,
+    "n_young": 15,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.926984126984127,
+      "ci": [
+       0.7987012987012987,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 53.849999999999994,
+      "pct_genome": 99.65
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9714285714285714,
+      "ci": [
+       0.9123176823176823,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 88.64999999999999,
+      "pct_genome": 99.95
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9650793650793651,
+      "ci": [
+       0.8857142857142857,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 82.8,
+      "pct_genome": 99.9
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9174603174603174,
+      "ci": [
+       0.7818911335578003,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 45.2,
+      "pct_genome": 99.65
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.5998904761904762,
+      "genome_5_95": [
+       0.3396825396825397,
+       0.8222222222222222
+      ],
+      "pool_mean": 0.9085539682539684,
+      "pool_5_95": [
+       0.8222222222222222,
+       0.9873015873015873
+      ],
+      "gap": 0.3086634920634922,
+      "gap_ci": [
+       0.24206520061728398,
+       0.3551111315789473
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6117333333333334,
+      "genome_5_95": [
+       0.37142857142857144,
+       0.834920634920635
+      ],
+      "pool_mean": 0.9229730158730161,
+      "pool_5_95": [
+       0.8507936507936508,
+       0.9904761904761905
+      ],
+      "gap": 0.3112396825396827,
+      "gap_ci": [
+       0.2466491747835496,
+       0.35471887256764983
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.0444444444444444,
+     "ci": [
+      -0.041269841269841234,
+      0.17210289710289695
+     ]
+    }
+   },
+   "S1 GSE25941, arrays not flagged": {
+    "n_old": 21,
+    "n_young": 15,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.926984126984127,
+      "ci": [
+       0.7987012987012987,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 53.849999999999994,
+      "pct_genome": 99.65
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9714285714285714,
+      "ci": [
+       0.9123176823176823,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 88.64999999999999,
+      "pct_genome": 99.95
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9650793650793651,
+      "ci": [
+       0.8857142857142857,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 82.8,
+      "pct_genome": 99.9
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.9174603174603174,
+      "ci": [
+       0.7818911335578003,
+       1.0
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 45.2,
+      "pct_genome": 99.65
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.5998904761904762,
+      "genome_5_95": [
+       0.3396825396825397,
+       0.8222222222222222
+      ],
+      "pool_mean": 0.9085539682539684,
+      "pool_5_95": [
+       0.8222222222222222,
+       0.9873015873015873
+      ],
+      "gap": 0.3086634920634922,
+      "gap_ci": [
+       0.24206520061728398,
+       0.3551111315789473
+      ]
+     },
+     "8": {
+      "genome_mean": 0.6117333333333334,
+      "genome_5_95": [
+       0.37142857142857144,
+       0.834920634920635
+      ],
+      "pool_mean": 0.9229730158730161,
+      "pool_5_95": [
+       0.8507936507936508,
+       0.9904761904761905
+      ],
+      "gap": 0.3112396825396827,
+      "gap_ci": [
+       0.2466491747835496,
+       0.35471887256764983
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.0444444444444444,
+     "ci": [
+      -0.041269841269841234,
+      0.17210289710289695
+     ]
+    }
+   },
+   "S2 GSE5086, all sites": {
+    "n_old": 26,
+    "n_young": 21,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7380952380952381,
+      "ci": [
+       0.58239417989418,
+       0.8722463768115941
+      ],
+      "p_perm": 0.0027997200279972004,
+      "pct_pool": 45.65,
+      "pct_genome": 95.45
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7564102564102564,
+      "ci": [
+       0.597702712664013,
+       0.8911290322580645
+      ],
+      "p_perm": 0.000999900009999,
+      "pct_pool": 69.89999999999999,
+      "pct_genome": 97.6
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.782051282051282,
+      "ci": [
+       0.6379141311697093,
+       0.9054570707070706
+      ],
+      "p_perm": 0.00029997000299970003,
+      "pct_pool": 76.9,
+      "pct_genome": 98.6
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.8498168498168498,
+      "ci": [
+       0.723766216690042,
+       0.9542207792207792
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "pct_pool": 99.25,
+      "pct_genome": 99.95
+     }
+    },
+    "nulls": {
+     "6": {
+      "genome_mean": 0.5517875457875459,
+      "genome_5_95": [
+       0.3663003663003663,
+       0.7307692307692307
+      ],
+      "pool_mean": 0.722242673992674,
+      "pool_5_95": [
+       0.6153846153846154,
+       0.8131868131868132
+      ],
+      "gap": 0.1704551282051281,
+      "gap_ci": [
+       0.08537129545454551,
+       0.25046587238134965
+      ]
+     },
+     "8": {
+      "genome_mean": 0.5593076923076924,
+      "genome_5_95": [
+       0.37536630036630036,
+       0.7327838827838826
+      ],
+      "pool_mean": 0.7408553113553115,
+      "pool_5_95": [
+       0.6465201465201466,
+       0.8241758241758241
+      ],
+      "gap": 0.18154761904761907,
+      "gap_ci": [
+       0.0915441579696394,
+       0.2630298764204546
+      ]
+     }
+    },
+    "h4": {
+     "diff": 0.01831501831501825,
+     "ci": [
+      -0.12408524904214563,
+      0.16118831168831158
+     ]
+    },
+    "spearman_with_age": {
+     "relevance only": {
+      "rho": 0.3256037751723485,
+      "ci": [
+       0.13071552686784085,
+       0.4931742159556119
+      ],
+      "p_perm": 0.0017998200179982,
+      "n": 81
+     },
+     "QUBO optimum": {
+      "rho": 0.32272282573900535,
+      "ci": [
+       0.12162598528455215,
+       0.5000106409601526
+      ],
+      "p_perm": 0.0021997800219978004,
+      "n": 81
+     },
+     "greedy mRMR": {
+      "rho": 0.39012574463831945,
+      "ci": [
+       0.20904608026326507,
+       0.5457448666849853
+      ],
+      "p_perm": 0.00019998000199980003,
+      "n": 81
+     },
+     "LASSO": {
+      "rho": 0.47435114866017436,
+      "ci": [
+       0.3106601052799484,
+       0.6128414804212683
+      ],
+      "p_perm": 9.999000099990002e-05,
+      "n": 81
+     }
+    }
+   },
+   "S2 GSE5086, rectus abdominis only": {
+    "n_old": 21,
+    "n_young": 13,
+    "genes_in_universe": 13101,
+    "panels": {
+     "relevance only": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FEZ2",
+       "HOXB2",
+       "MRPS33",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7472527472527473,
+      "ci": [
+       0.5733280632411067,
+       0.8977285353535354
+      ],
+      "p_perm": 0.007999200079992
+     },
+     "QUBO optimum": {
+      "genes_used": [
+       "ATG5",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.7362637362637363,
+      "ci": [
+       0.5494505494505495,
+       0.9011093073593073
+      ],
+      "p_perm": 0.0108989101089891
+     },
+     "greedy mRMR": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "FAM69A",
+       "FEZ2",
+       "HOXB2",
+       "SLC38A1",
+       "SUCLG1",
+       "TBC1D1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.8058608058608059,
+      "ci": [
+       0.6363636363636364,
+       0.9432133838383837
+      ],
+      "p_perm": 0.0016998300169983002
+     },
+     "LASSO": {
+      "genes_used": [
+       "ATP5C1",
+       "CHCHD3",
+       "DAAM2",
+       "FAM69A",
+       "FEZ2",
+       "H3F3AP4",
+       "HOXB2",
+       "SUCLG1"
+      ],
+      "genes_missing": [],
+      "evaluable": true,
+      "auc": 0.8498168498168498,
+      "ci": [
+       0.6785714285714286,
+       0.9722246251441753
+      ],
+      "p_perm": 0.00029997000299970003
+     }
+    },
+    "nulls": {},
+    "h4": {
+     "diff": -0.01098901098901095,
+     "ci": [
+      -0.18947368421052635,
+      0.1629139610389608
+     ]
+    },
+    "spearman_with_age": {
+     "relevance only": {
+      "rho": 0.32856284493301924,
+      "ci": [
+       0.10144000557947848,
+       0.5343524363415277
+      ],
+      "p_perm": 0.005099490050994901,
+      "n": 62
+     },
+     "QUBO optimum": {
+      "rho": 0.28106737233342255,
+      "ci": [
+       0.03042236744124556,
+       0.4946654991965033
+      ],
+      "p_perm": 0.0136986301369863,
+      "n": 62
+     },
+     "greedy mRMR": {
+      "rho": 0.40982167736469005,
+      "ci": [
+       0.19569295178406973,
+       0.6027359319504845
+      ],
+      "p_perm": 0.0006999300069993001,
+      "n": 62
+     },
+     "LASSO": {
+      "rho": 0.4607438790218705,
+      "ci": [
+       0.2603907406349714,
+       0.6319571393420864
+      ],
+      "p_perm": 0.00019998000199980003,
+      "n": 62
+     }
+    }
+   }
+  }
+ },
+ "frozen": {
+  "pool": [
+   "AIMP2",
+   "ATG5",
+   "ATP5C1",
+   "C1QA",
+   "CEBPB",
+   "CHCHD3",
+   "COX5A",
+   "DAAM2",
+   "FAM69A",
+   "FEZ2",
+   "H3F3AP4",
+   "HMGXB4",
+   "HOXB2",
+   "MDH2",
+   "MRPS33",
+   "MYL6B",
+   "PCDHGA1",
+   "PCNT",
+   "SLC38A1",
+   "SLIT2",
+   "SUCLG1",
+   "TBC1D1",
+   "TMX2",
+   "TPI1"
+  ],
+  "panels": {
+   "relevance only": [
+    "ATP5C1",
+    "CHCHD3",
+    "FEZ2",
+    "HOXB2",
+    "MRPS33",
+    "SLC38A1",
+    "SUCLG1",
+    "TBC1D1"
+   ],
+   "QUBO optimum": [
+    "ATG5",
+    "FAM69A",
+    "FEZ2",
+    "H3F3AP4",
+    "HOXB2",
+    "TBC1D1"
+   ],
+   "greedy mRMR": [
+    "ATP5C1",
+    "CHCHD3",
+    "FAM69A",
+    "FEZ2",
+    "HOXB2",
+    "SLC38A1",
+    "SUCLG1",
+    "TBC1D1"
+   ],
+   "LASSO": [
+    "ATP5C1",
+    "CHCHD3",
+    "DAAM2",
+    "FAM69A",
+    "FEZ2",
+    "H3F3AP4",
+    "HOXB2",
+    "SUCLG1"
+   ]
+  },
+  "discovery_genes": 13101,
+  "discovery_n": [
+   12,
+   10
+  ]
+ },
+ "identity_check": {
+  "participants_in_GSE28422_resolved": true,
+  "possible": true,
+  "genes": 300,
+  "same_person_pairs": 26,
+  "same_person_r_median": 0.7529547443415503,
+  "different_person_best_match_median": 0.35498330746854445,
+  "threshold": 0.4745534497789076,
+  "sensitivity": 1.0,
+  "flagged": 0,
+  "r_above_0_9": 0,
+  "best_match_r": [
+   0.24190447147911148,
+   0.20731203008538232,
+   0.26770958035314296,
+   0.2062071188640447,
+   0.2401270507986599,
+   0.252750886886488,
+   0.22884755805993695,
+   0.20072578074500474,
+   0.3228720288724226,
+   0.19983293441971062,
+   0.2350714735343747,
+   0.2634632537562985,
+   0.24571022622354288,
+   0.24579030889603112,
+   0.2450530312656469,
+   0.21835399203183387,
+   0.2352768253574283,
+   0.22765251146894683,
+   0.125600385713592,
+   0.27843140088061846,
+   0.2019188281519986,
+   0.3316860332961672,
+   0.22123797675491239,
+   0.16681275352326716,
+   0.3389833345883751,
+   0.22182445052231828,
+   0.19444962454251044,
+   0.27904999911824857,
+   0.3402827974518104,
+   0.2192200665493722,
+   0.17855310378677822,
+   0.3247468226416457,
+   0.18097240943201112,
+   0.2605943568640011,
+   0.29289560882725446,
+   0.19904818902305346
+  ],
+  "flag": [
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false,
+   false
+  ],
+  "fingerprint_top_genes": [
+   "EIF1AY",
+   "KDM5D",
+   "TTTY14",
+   "RPS4Y1",
+   "SEPT7P2",
+   "XIST",
+   "LINC00202-1",
+   "WDR41",
+   "MAOA",
+   "UTY",
+   "MIR1306",
+   "USP9Y",
+   "CCDC163",
+   "TSIX",
+   "POMZP3",
+   "KANSL1-AS1",
+   "DDX3Y",
+   "CCDC58",
+   "PAX8-AS1",
+   "LOC100506990",
+   "HLA-DQA1",
+   "NDUFAF1",
+   "HMBOX1",
+   "LOC105379499",
+   "FTCDNL1"
+  ],
+  "fingerprint_icc_min": 0.740056894328785,
+  "genes_icc_above_0_8": 152
+ },
+ "h5": {
+  "GSE8479": {
+   "share_lower_in_old": 61.109783777326484,
+   "share_lower_in_old_log2": 59.68820929399116,
+   "deposited_scale_linear": true,
+   "auc_array_median": 0.5153846153846153,
+   "flag": false
+  },
+  "GSE362": {
+   "share_lower_in_old": 58.506984199679415,
+   "share_lower_in_old_log2": 56.407907793298214,
+   "deposited_scale_linear": true,
+   "auc_array_median": 0.30357142857142855,
+   "flag": false
+  },
+  "GSE674": {
+   "share_lower_in_old": 45.85146172047935,
+   "share_lower_in_old_log2": 46.40867109380963,
+   "deposited_scale_linear": true,
+   "auc_array_median": 0.5,
+   "flag": false
+  },
+  "GSE25941": {
+   "share_lower_in_old": 44.84232784775214,
+   "share_lower_in_old_log2": 43.52303024731084,
+   "deposited_scale_linear": true,
+   "auc_array_median": 0.7206349206349206,
+   "flag": false
+  },
+  "GSE5086": {
+   "share_lower_in_old": 51.81575802151328,
+   "share_lower_in_old_log2": 51.05267996690264,
+   "deposited_scale_linear": true,
+   "auc_array_median": 0.5238095238095238,
+   "flag": false
+  }
+ },
+ "verdicts": {
+  "H1": "supported",
+  "H2": "supported",
+  "H3": "not contradicted; every panel inside the 5th-95th band",
+  "H4": "not contradicted (evaluable in 1 of 2 primary cohorts)",
+  "H5": "flagged: none"
+ },
+ "versions": {
+  "python": "3.12.3",
+  "numpy": "1.26.4",
+  "scipy": "1.15.2",
+  "scikit-learn": "1.6.1"
+ },
+ "minutes": 8.7,
+ "complete": true
+}
