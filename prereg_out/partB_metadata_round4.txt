@@ -1,0 +1,921 @@
+
+==========================================================================================
+breast cancer, response to neoadjuvant chemotherapy
+
+GSE20194_series_matrix.txt.gz: 278 samples; 22283 rows; platform ['GPL96']; PubMed ['20064235', '20676074']
+  title: MAQC-II Project: human breast cancer (BR) data set
+  contributors: 
+  relation: SubSeries of: GSE16716
+  processing: MAS5
+  title (6 distinct patterns)
+     228  BR_FNA_M#
+      30  BR_FNA_M#R#
+      10  BR_FNA_US#
+       7  BR_FNA_PERU#
+  source_name_ch1 (6 distinct patterns)
+     258  Sample ID -- #, fine-needle aspiration, breast cancer cells
+      10  Sample ID -- US#, fine-needle aspiration, breast cancer cells
+       4  Sample ID -- PERU-#, fine-needle aspiration, breast cancer cells
+       3  Sample ID -- PERU#, fine-needle aspiration, breast cancer cells
+       2  Sample ID -- PERU-#-#, fine-needle aspiration, breast cancer cells
+  characteristics_ch1 (175 distinct patterns)
+     278  tissue: breast cancer cells
+     277  age: #
+     277  nbefore: #
+     276  tbefore: #
+     267  bmngrd: #
+     261  er: #
+     229  her# fish: #
+     222  pcr_vs_rd: RD
+     219  her# status: N
+     216  histology: IDC
+     210  treatment code: TFAC
+     176  race: white
+     175  her# ihc: #
+     164  er_status: P
+
+GSE20271_series_matrix.txt.gz: 178 samples; 22283 rows; platform ['GPL96']; PubMed ['20829329', '23185353']
+  title: Expression data from breast cancer FNA biopsies from patients
+  contributors: Lajos,,Pusztai, Adel,,Tabchy, Yuan,,Qi
+  processing: The data were normalized using dChip version 1.3 followed by logrithm-base-10 transformation. The dChip versio
+  title (6 distinct patterns)
+      65  breast cancer #
+      44  breast cancer PERU#
+      41  breast cancer SPAIN#
+      14  breast cancer MEXICO#
+  source_name_ch1 (1 distinct patterns)
+     178  breast cancer FNA biopsy, pre-treatment
+  characteristics_ch1 (134 distinct patterns)
+     178  array qc: Pass
+     178  dlda# pred (#=pcr, #=rd): #
+     178  biopsy date mmddyy: #-#-#
+     178  age: #
+     178  treatment received (#=fac, #=t/fac): #
+     178  randomized (#=fac, #=t/fac): #
+     177  prechemo t: #
+     177  prechemo n: #
+     166  surgery date: #-#-#
+     164  post chemo +ln/total: #/#
+     152  pcr or rd: RD
+     152  her # status: N
+     149  er% positive: #
+     148  bmn grade: #
+
+GSE22093_series_matrix.txt.gz: 103 samples; 22283 rows; platform ['GPL96']; PubMed ['21191116', '23185353']
+  title: Expression data from breast cancer FNA biopsies from patients
+  contributors: Lajos,,Pusztai, Takayuki,,Iwamoto, Yuan,,Qi
+  processing: The data were normalized using dChip version 1.3 followed by logrithm-base-2 sc600 transformation. The dChip v
+  title (4 distinct patterns)
+      50  breast cancer FA#
+      38  breast cancer X#
+      10  breast cancer PERU#
+       5  breast cancer MEXICO#
+  source_name_ch1 (1 distinct patterns)
+     103  breast cancer FNA biopsy, pre-treatment
+  characteristics_ch1 (27 distinct patterns)
+     103  tissue: breast cancer FNA biopsy
+     103  array.qc: Pass
+      98  prechemo t: #
+      97  age: #
+      79  bmn.grade: #
+      69  pcr.v.rd: RD
+      58  p# status: MUT
+      56  er positive vs negative by immunohistochemistry: ERneg
+      52  prechemo n: NA
+      51  prechemo n: #
+      44  prechemo tumor size: #
+      42  p# status: WT
+      42  er positive vs negative by immunohistochemistry: ERpos
+      41  er positive vs negative by esr# mrna gene expression (probe #_at): ERneg
+
+GSE23988_series_matrix.txt.gz: 61 samples; 22283 rows; platform ['GPL96']; PubMed ['21191116']
+  title: Expression data from breast cancer FNA biopsies from patients (US samples)
+  contributors: Lajos,,Pusztai, Frankie,A,Holmes, Joyce,,O'Shaughnessy, Yuan,,Qi, Takayuki,,Iwamoto
+  processing: The data were normalized using dChip version 1.3 followed by logrithm-base-2 sc600 transformation. The dChip v
+  title (2 distinct patterns)
+      60  breast cancer US#
+       1  breast cancer US#-r#
+  source_name_ch1 (1 distinct patterns)
+      61  breast cancer FNA biopsy, pre-treatment
+  characteristics_ch1 (11 distinct patterns)
+      61  array.qc: Pass
+      61  age: #
+      61  prechemo tumor size: #
+      61  prechemo t stage: #
+      61  prechemo nodal status: #
+      57  grade: #
+      41  pcr.v.rd: RD
+      32  er positive vs negative: ERpos
+      29  er positive vs negative: ERneg
+      20  pcr.v.rd: pCR
+       4  grade: NA
+
+GSE25066_series_matrix.txt.gz: 508 samples; 22283 rows; platform ['GPL96']; PubMed ['21558518', '24337596', '36293478']
+  title: Genomic predictor of response and survival following neoadjuvant taxane-anthracycline chemotherapy in breast cancer
+  contributors: 
+  relation: SuperSeries of: GSE25055; SuperSeries of: GSE25065
+  processing: Probe intensities were quantified with Microarray Suite version 5.0 (MAS 5.0) using Affymetrix default analysi
+  title (8 distinct patterns)
+     221  M#
+     208  #
+      28  PERU#
+      17  LBJ#
+  source_name_ch1 (11 distinct patterns)
+     221  breast cancer, sample MDACC-M#
+      83  breast cancer, sample ISPY-#
+      71  breast cancer, sample MDACC-#
+      54  breast cancer, sample USO-#
+      24  breast cancer, sample LBJ/IN/GEI-PERU#
+  characteristics_ch1 (71 distinct patterns)
+     508  age_years: #
+     508  clinical_t_stage: T#
+     508  clinical_nodal_status: N#
+     508  drfs_#_event_#_censored: #
+     508  drfs_even_time_years: #
+     485  her#_status: N
+     479  erbb#_status: N
+     471  grade: #
+     443  set_class: SET-Low
+     389  pathologic_response_pcr_rd: RD
+     339  chemosensitivity_prediction: Rx Insensitive
+     336  ggi_class: High
+     313  source: MDACC
+     312  dlda#_prediction: RD
+
+GSE32646_series_matrix.txt.gz: 115 samples; 54613 rows; platform ['GPL570']; PubMed ['22320227']
+  title: GSTP1 expression predicts poor pathological complete response to neoadjuvant chemotherapy in ER-negative breast cancer
+  contributors: Tomohiro,,Miyake, Takahiro,,Nakayama, Yasuto,,Naoi, Noriaki,,Yamamoto, Yoko,,Otani, Seung-Jin,,Kim, Kenzo,,Shimazu, Atsushi,,Shimomura, Naomi,,Maruyam
+  processing: Probe intensities were quantified with Microarray Suite version 5.0 (MAS 5.0) using Affymetrix default analysi
+  title (1 distinct patterns)
+     115  Breast cancer tumor OU-#
+  source_name_ch1 (1 distinct patterns)
+     115  breast cancer
+  characteristics_ch1 (18 distinct patterns)
+     115  tissue: breast cancer tumor
+     115  age: #
+     115  clinical t stage: #
+     115  histological grade: #
+      88  pathologic response pcr ncr: nCR
+      83  lymph node status: positive
+      81  her# status fish: negative
+      71  er status ihc: positive
+      70  pr status ihc: negative
+      65  clinical stage: IIB
+      45  pr status ihc: positive
+      44  er status ihc: negative
+      34  her# status fish: positive
+      32  lymph node status: negative
+
+GSE41998_series_matrix.txt.gz: 279 samples; 22277 rows; platform ['GPL571']; PubMed ['23340299']
+  title: Biomarker analysis of neoadjuvant Doxorubicin/Cyclophosphamide followed by Ixabepilone or Paclitaxel in early-stage breast cancer
+  contributors: Christine,E,Horak, David,,Liu
+  processing: RMA background correction and normalization using R (v.2.8.1) and affy package (v.1.20.2)
+  title (4 distinct patterns)
+     114  Br Ca Pt sample #E#-#
+      97  Br Ca Pt sample #S#-#
+      58  Br Ca Pt sample #A#-#
+      10  Br Ca Pt sample #L#-#
+  source_name_ch1 (1 distinct patterns)
+     279  pre-treatment breast cancer tumor biopsy
+  characteristics_ch1 (38 distinct patterns)
+     279  gender: female
+     279  age: #
+     251  her#stat: negative
+     251  her#: other
+     184  pcr: No
+     179  pr: negative
+     174  basetms: # - # cm
+     171  er: negative
+     167  pcrrcb#: No
+     161  ac response: partial response
+     138  treatment arm: Ixabepilone
+     136  mnssl: pre-menopausal
+     127  treatment arm: Paclitaxel
+     124  mnssl: post-menopausal
+
+GSE50948_series_matrix.txt.gz: 156 samples; 54675 rows; platform ['GPL570']; PubMed ['24443618']
+  title: Expression Data from transNOAH breast cancer trial
+  contributors: Anton,,Belousov, Aleix,,Prat
+  processing: R (3.0.1) & Bioconductor (2.20.1)
+  title (1 distinct patterns)
+     156  BreastCancer_S#
+  source_name_ch1 (1 distinct patterns)
+     156  breast cancer
+  characteristics_ch1 (38 distinct patterns)
+     307  invasive_tumor_area_size# [mm]: #
+     156  centerid: #
+     156  patid: #
+     156  er.ct: #
+     156  her#.ct: #
+     156  treatment: neoadjuvant doxorubicin/paclitaxel (AT) followed by cyclophosphamide/methotrexate/fl
+     156  age: #
+     156  ecog: #
+     155  bgus.ct: #
+     154  size_dissected_area: #
+     154  percentage_tumor_cells: #
+     154  cell_number_dissected: #
+     154  inflammatory_cells [%]: #
+     154  race: Caucasian
+
+==========================================================================================
+heart failure myocardium
+
+GSE1145-GPL570_series_matrix.txt.gz: 90 samples; 54675 rows; platform ['GPL570']; PubMed []
+  title: changes in cardiac transcription profiles brought about by heart failure
+  contributors: Allen,,Paul, Martina,,Schinke, Jeffrey,,Brown, Lauren,E,Riggi, Seigo,,Izumo, Jozef,,Bartunek, Paul,,Allen, Masako,,Tsubakihara
+  title (9 distinct patterns)
+      20  PGA-Hs_S-#
+      15  PGA_PA-D_#
+      12  PGA-Hs_D-#
+      11  PGA_PA-N_#
+  source_name_ch1 (2 distinct patterns)
+      53  left ventricle biopsy
+      37  Left Ventricle Biopsy
+  characteristics_ch1 (0 distinct patterns)
+
+GSE1145-GPL8300_series_matrix.txt.gz: 17 samples; 12625 rows; platform ['GPL8300']; PubMed []
+  title: changes in cardiac transcription profiles brought about by heart failure
+  contributors: Allen,,Paul, Martina,,Schinke, Jeffrey,,Brown, Lauren,E,Riggi, Seigo,,Izumo, Jozef,,Bartunek, Paul,,Allen, Masako,,Tsubakihara
+  title (3 distinct patterns)
+       7  PGA-AS-#
+       6  PGA-CCMP-#
+       4  PGA-N-#
+  source_name_ch1 (1 distinct patterns)
+      17  Heart biopsy
+  characteristics_ch1 (0 distinct patterns)
+
+GSE1869_series_matrix.txt.gz: 37 samples; 22283 rows; platform ['GPL96']; PubMed ['15769906']
+  title: Ischemic and Nonischemic CM and NF Hearts
+  contributors: Michelle,M,Kittleson, Shui,Q,Ye, Rafael,A,Irizarry, Joe,G,Garcia, Joshua,M,Hare
+  title (9 distinct patterns)
+       7  LCH#ani
+       6  IDCM#
+       6  LC#ni
+       6  N#
+  source_name_ch1 (1 distinct patterns)
+      37  Human heart
+  characteristics_ch1 (0 distinct patterns)
+
+GSE3585_series_matrix.txt.gz: 12 samples; 10664 rows; platform ['GPL96']; PubMed ['17045896']
+  title: Dilated Cardiomyopathy and Non Failing Biopsies
+  contributors: Andreas,S,Barth, Michael,,Nabauer, Stefan,,Kaab, Ulrich,,Mansmann, Sylvia,,Merck, Mathias,,Gebauer, Klaus,,Steinmeyer
+  processing: Microarray raw data were normalized using robust multi-array average16 (RMA) implemented in Bioconductor's “af
+  title (2 distinct patterns)
+       7  T# dilated cardiomyopathy heart biopsy
+       5  T# Non failing heart biopsy
+  source_name_ch1 (1 distinct patterns)
+      12  heart, subendocardial left ventricle
+  characteristics_ch1 (2 distinct patterns)
+       7  Dilated cardiomyopathy
+       5  Non failing
+
+GSE5406_series_matrix.txt.gz: 210 samples; 22283 rows; platform ['GPL96']; PubMed ['16952980']
+  title: Human ischemic cardiomyopathy, idiopathic cardiomyopathy, and nonfailing controls
+  contributors: Thomas,P,Cappola, Kenneth,B,Margulies, Mary,E,Putt, Sridhar,,Hannenhalli
+  processing: Data were normalized using Robust Multi-Array Analysis (RMA). www.bioconductor.org
+  title (3 distinct patterns)
+     108  human failing LV myocardium, Ischemic#
+      86  human failing LV myocardium, Idiopathic#
+      16  human nonfailing LV myocardium, NonFailing#
+  source_name_ch1 (2 distinct patterns)
+     194  explanted heart tissue at time of cardiac transplantation
+      16  unused donor heart with normal LV function
+  characteristics_ch1 (3 distinct patterns)
+     108  systolic heart failure due to ischemic cardiomyopathy
+      86  systolic heart failure due to idiopathic dilated cardiomyopathy
+      16  normally functioning myocardium from unused donor heart
+
+GSE29819_series_matrix.txt.gz: 38 samples; 54675 rows; platform ['GPL570']; PubMed ['22085907']
+  title: Myocardial transcriptome analysis of human arrhythmogenic right ventricular cardiomyopathy (ARVC)
+  contributors: Anna,,Gärtner, Patrick,,Schwientek, Peter,,Ellinghaus, Holger,,Summer, Stefan,,Golz, Astrid,,Kassner, Uwe,,Schulz, Jan,,Gummert, Hendrik,,Milting
+  processing: The data were analyzed with Microarray Suite version 5.0 (MAS 5.0) using Affymetrix default analysis settings 
+  title (6 distinct patterns)
+       7  LV_DCM_#
+       7  RV_DCM_#
+       6  LV_ARVC_#
+       6  RV_ARVC_#
+  source_name_ch1 (6 distinct patterns)
+       7  left ventricle of DCM patient #
+       7  right ventricle of DCM patient #
+       6  left ventricle of ARVC patient #
+       6  right ventricle of ARVC patient #
+       6  left ventricle of NF patient #
+  characteristics_ch1 (11 distinct patterns)
+      36  age: #
+      20  gender: m
+      19  ventricle: left
+      19  ventricle: right
+      14  indication: Dilated cardiomyopathy
+      12  indication: Arrhythmogenic right ventricular cardiomyopathy
+      12  indication: Non-Failing
+      12  gender: f
+       4  gender: w
+       2  age: n.a.
+       2  gender: n.a.
+
+GSE42955_series_matrix.txt.gz: 29 samples; 33297 rows; platform ['GPL6244']; PubMed ['24339868']
+  title: Expression data from human heart
+  contributors: Maria,M,Molina-Navarro, Esther,,Roselló-Lletí, Estefanía,,Tarazón, Ana,,Ortega, Dolors,,Sánchez-Izquierdo, Francisca,,Lago, José,R,González-Juanatey, 
+  processing: The data were analyzed with Partek Software, version 6,3 Copyright 2008, using Affymetrix default analysis set
+  title (3 distinct patterns)
+      12  Ischemic cardiomyopathy_G#
+      12  Dilated cardiomyopathy_G#
+       5  Normal heart_G#
+  source_name_ch1 (3 distinct patterns)
+      12  Ischemic cardiomyopathy
+      12  Dilated cardiomyopathy
+       5  Normal heart
+  characteristics_ch1 (3 distinct patterns)
+      29  gender: male
+      29  tissue: heart
+      29  tissue: Transmural sample taken from near the apex of the left ventricle
+
+GSE57338_series_matrix.txt.gz: 313 samples; 33297 rows; platform ['GPL11532']; PubMed ['25528681']
+  title: RNA-Seq Identifies Novel Myocardial Gene Expression Signatures of Heart Failure [microarray]
+  contributors: Yichuan,,Liu, Michael,P,Morley, Jeffrey,,Brandimarto, Kenneth,,Margulies, Thomas,,Cappola, Mingyao,,Li
+  relation: SubSeries of: GSE57345
+  processing: Microarray data were analyzed using the Oligo package available at the Bioconductor website (www.bioconductor.
+  title (6 distinct patterns)
+      80  C# Non-failing Left Ventricle
+      57  P# Ischemic Left Ventricle
+      56  P# Non-failing Left Ventricle
+      51  P# Idiopathic Dilated CMP Left Ventricle
+  source_name_ch1 (3 distinct patterns)
+     136  heart left ventricle, non-failing
+      95  heart left ventricle, ischemic
+      82  heart left ventricle, idiopathic dilated CMP
+  characteristics_ch1 (9 distinct patterns)
+     313  tissue: heart left ventricle
+     313  age: #
+     217  gender: male
+     177  heart failure: yes
+     136  heart failure: no
+     136  disease status: non-failing
+      96  gender: female
+      95  disease status: ischemic
+      82  disease status: idiopathic dilated CMP
+
+==========================================================================================
+Alzheimer disease brain
+
+GSE1297_series_matrix.txt.gz: 31 samples; 22283 rows; platform ['GPL96']; PubMed ['14769913']
+  title: Incipient Alzheimer's Disease: Microarray Correlation Analyses
+  contributors: Eric,M,Blalock, James,W,Geddes, Kuey-Chu,,Chen, Nada,M,Porter, William,R,Markesbery, Philip,W,Landfield
+  title (5 distinct patterns)
+       8  Moderate #
+       8  Control #
+       7  Severe #
+       7  Incipient #
+  source_name_ch1 (1 distinct patterns)
+      31  hippocampal CA# tissue
+  characteristics_ch1 (12 distinct patterns)
+      31  ref #: #
+      31  nft: #
+      31  braak: #
+      31  age: #
+      31  mmse: #
+      31  pmi: #
+      18  Sex: F
+      13  Sex: M
+       9  group: Control
+       8  group: Moderate
+       7  group: Severe
+       7  group: Incipient
+
+GSE5281_series_matrix.txt.gz: 161 samples; 54675 rows; platform ['GPL570']; PubMed ['17077275', '18332434', '29937276', '18270320']
+  title: Alzheimer's disease and the normal aged brain (steph-affy-human-433773)
+  contributors: Dietrich,A,Stephan, Winnie,S,Liang
+  processing: MAS5.0; target scaling to 150
+  title (12 distinct patterns)
+      23  SFG_affected_#
+      19  VCX_affected_#
+      16  MTG_affected_#
+      13  EC control #
+  source_name_ch1 (12 distinct patterns)
+      23  brain, Entorhinal Cortex
+      23  brain, Superior frontal gyrus
+      19  brain, Primary visual cortex
+      16  brain, Middle temporal gyrus
+      13  brain, hippocampus
+  characteristics_ch1 (62 distinct patterns)
+     105  Organism: Human 
+     105  Organ/Tissue Type: brain 
+     105  Developmental Stage: Adult 
+     105  Genetic Variation: None 
+     104  Age: # years
+      68  Sex: male 
+      62  Sample Amount: # ug
+      61  Cell Type: layer III neurons 
+      61  Ethnicity: Caucasian 
+      61  Disease State: normal 
+      56  organism: Human 
+      56  organ/tissue type: brain 
+      56  developmental stage: Adult 
+      56  genetic variation: None 
+
+GSE28146_series_matrix.txt.gz: 30 samples; 54675 rows; platform ['GPL570']; PubMed ['21756998']
+  title: Microarray analyses of laser-captured hippocampus reveal distinct gray and white matter signatures associated with incipient Alzheimer’s dis
+  contributors: Eric,M,Blalock, Heather,M,Buechel, Jelena,,Popovic, James,W,Geddes, Philip,W,Landfield
+  processing: The data were analyzed with Expression Console version 1.1 (MAS 5.0) using Affymetrix default analysis setting
+  title (4 distinct patterns)
+       8  Control #
+       8  Moderate #
+       7  Incipient #
+       7  Severe #
+  source_name_ch1 (1 distinct patterns)
+      30  laser capture CA# tissue gray matter from formalin fixed, paraffin embedded specimens
+  characteristics_ch1 (7 distinct patterns)
+      30  age: # years old
+      18  Sex: Female
+      12  Sex: Male
+       8  disease status: Control
+       8  disease status: Moderate
+       7  disease status: Incipient
+       7  disease status: Severe
+
+GSE36980_series_matrix.txt.gz: 80 samples; 33297 rows; platform ['GPL6244']; PubMed ['23595620']
+  title: Expression data from post mortem Alzheimer's disease brains
+  contributors: Yusaku,,Nakabeppu, Masaaki,,Hokama, Nona,,Abolhassani
+  processing: CEL files were imported into Affymetrix Expression Console Software, and CHP files were generated.
+  title (6 distinct patterns)
+      19  non-AD_TC, biological rep#
+      18  non-AD_FC, biological rep#
+      15  AD_FC, biological rep#
+      10  AD_TC, biological rep#
+  source_name_ch1 (6 distinct patterns)
+      19  Temporal cortex of non-AD brain
+      18  Frontal cortex of non-AD brain
+      15  Frontal cortex of AD brain
+      10  Temporal cortex of AD brain
+      10  Hippocampus of of non-AD brain
+  characteristics_ch1 (6 distinct patterns)
+      80  age: #
+      43  Sex: F
+      37  Sex: M
+      33  tissue: Frontal cortex
+      29  tissue: Temporal cortex
+      18  tissue: Hippocampus
+
+GSE48350_series_matrix.txt.gz: 253 samples; 54675 rows; platform ['GPL570']; PubMed ['18832152', '23273601', '22824372', '20838618', '23999428', '23206327']
+  title: Alzheimer's Disease Dataset
+  contributors: N,C,Berchtold, C,W,Cotman
+  processing: GC-RMA expression values were obtained from CEL files using GeneSpring 7.3.1 software. PLIER expression values
+  title (18 distinct patterns)
+      24  SuperiorFrontalGyrus_female_#yrs_indiv#
+      24  SuperiorFrontalGyrus_male_#yrs_indiv#
+      23  PostcentralGyrus_male_#yrs_indiv#
+      22  Hippocampus_male_#yrs_indiv#
+  source_name_ch1 (16 distinct patterns)
+      24  brain, superior frontal gyrus, female, # years
+      24  brain, superior frontal gyrus, male, # years
+      23  brain, hippocampus, male, # years
+      23  brain, postcentral gyrus, male, # years
+      21  brain, entorhinal cortex, male, # years
+  characteristics_ch1 (22 distinct patterns)
+     253  age (yrs): #
+     138  individual: #, C
+     129  gender: female
+     124  gender: male
+      80  apoe genotype: #,#
+      69  brain region: superior frontal gyrus
+      62  brain region: hippocampus
+      60  mmse: #
+      54  brain region: entorhinal cortex
+      43  brain region: postcentral gyrus
+      33  individual: #, AA
+      25  brain region: post-central gyrus
+      23  braak stage: VI
+      20  mmse: no info
+
+==========================================================================================
+ulcerative colitis colon
+
+GSE9452_series_matrix.txt.gz: 26 samples; 54675 rows; platform ['GPL570']; PubMed ['19177426']
+  title: Definition of an ulcerative colitis preinflammatory state
+  contributors: Jorgen,,Olsen, Ole,H,Nielsen, Clausio,,Csillag, Jacob,,Seidelin
+  processing: Log(2) transformed expression measures were calculated with the RMA procedure using the software from www.Bioc
+  title (5 distinct patterns)
+      17  colonic_mucosa_non_inflamed_#
+       6  colonic_mucosa_inflamation_#
+       1  Colonic_mucosa_inflammation_#
+       1  colonic_mucosa_inflammation_#
+  source_name_ch1 (1 distinct patterns)
+      26  Colonic mucosal endoscopic pinch biopsy
+  characteristics_ch1 (6 distinct patterns)
+       9  Ulcerative colitis patient, biopsy taken from the descending colon, no macroscopic signs of inf
+       8  Ulcerative colitis patient, biopsy taken from the descending colon, macroscopic inflammation vi
+       3  Control subject, biopsy taken from the colon, no macroscopic signs of inflammation.
+       3  Ulcerative colitis patient, biopsy taken from the sigmoideum, no macroscopic signs of inflammat
+       2  Control subject, biopsy taken from the sigmoideum, no macroscopic signs of inflammation.
+       1  Ulcerative colitis patient, biopsy taken from the colon, no macroscopic signs of inflammation.
+
+GSE13367_series_matrix.txt.gz: 56 samples; 54675 rows; platform ['GPL570']; PubMed ['19834973']
+  title: Genome-wide gene expression analysis of mucosal colonic biopsies and isolated colonocytes...
+  contributors: Jacob,T,Bjerrum, Morten,,Hansen, Jørgen,,Olsen, Ole,H,Nielsen
+  processing: Scaled and normalized using robust multi-array analysis (RMA) in the statistical software R.
+  title (8 distinct patterns)
+      10  Patient #, biopsy; Control
+      10  Patient #, colonocytes; Control
+       9  Patient #, biopsy; UC non-inflamed
+       9  Patient #, colonocytes; UC non-inflamed
+  source_name_ch1 (2 distinct patterns)
+      28  Biopsy from human colonic mucosa
+      28  Colonocytes from human colonic mucosa
+  characteristics_ch1 (4 distinct patterns)
+      20  Control
+      18  UC non-inflamed
+      16  UC inflamed
+       2  Collagen colitis (excluded)
+
+GSE38713_series_matrix.txt.gz: 43 samples; 54675 rows; platform ['GPL570']; PubMed ['23135761']
+  title: Expression data from intestinal mucosa of patients with UC
+  contributors: Núria,,Planell, Azucena,,Salas
+  processing: The data were analyzed with Bioconductor tools in R (http://www.r-project.org) using GC-RMA as normalization m
+  title (6 distinct patterns)
+      21  b#
+       7  b#+
+       7  r#
+       5  b#-
+  source_name_ch1 (4 distinct patterns)
+      15  Human colon biopsies from UC patient with active disease (involved mucosa)
+      13  Human colon biopsies from non-inflammatory control
+       8  Human colon biopsies from UC patient in remission (involved mucosa)
+       7  Human colon biopsies from UC patient with active disease (non-involved mucosa)
+  characteristics_ch1 (13 distinct patterns)
+      43  age (years): #
+      30  evolution time (years): #
+      29  gender: female
+      19  disease extension: Left-sided colitis
+      15  treatment: Azathioprine
+      14  gender: male
+      13  evolution time (years): --
+      13  disease extension: --
+      13  treatment: --
+      12  treatment: #-ASA
+      11  disease extension: Pancolitis
+       2  treatment: No treatment
+       1  treatment: Systemic steroids
+
+GSE47908_series_matrix.txt.gz: 60 samples; 54675 rows; platform ['GPL570']; PubMed ['25358065']
+  title: Transcriptional analysis of left-sided colitis, pancolitis and ulcerative colitis-associated dysplasia
+  contributors: Jacob,T,Bjerrum, Ole,H,Nielsen, Lene,B,Riis, Valerie,,Pittet, Christoph,,Mueller, Gerhard,,Rogler, Jørgen,,Olsen
+  processing: By employing the robust multi-array analysis procedure with quantile normalization implemented in the Affymetr
+  title (4 distinct patterns)
+      20  colonic mucosal biopsy from left-sided colitis #
+      19  colonic mucosal biopsy from pancolitis #
+      15  colonic mucosal biopsy from Control #
+       6  colonics mucosal biopsy from dysplasia #
+  source_name_ch1 (4 distinct patterns)
+      20  Colonic mucosal biopsy from patient with left-sided coltis
+      19  Colonic mucosal biopsy from patient with pancolitis
+      15  Colonic mucosal biopsy from control individual
+       6  Colonic mucosal biopsy from patient with ulcerative colitis-associated dysplasia
+  characteristics_ch1 (5 distinct patterns)
+      60  tissue: Colonic mucosal biopsy from the left side of the colon
+      20  disease state: left-sided coltis
+      19  disease state: pancolitis
+      15  disease state: control
+       6  disease state: ulcerative colitis-associated dysplasia
+
+GSE59071_series_matrix.txt.gz: 116 samples; 33252 rows; platform ['GPL6244']; PubMed ['26313692']
+  title: Mucosal gene expression profiling in patients with inflammatory bowel disease
+  contributors: Ingrid,,Arijs, Gert,,De Hertogh, Frans,,Schuit, Paul,,Rutgeerts, Séverine,,Vemeire
+  processing: Probe level analysis was performed on the Affymetrix raw data (.cel files) with the robust multichip average (
+  title (4 distinct patterns)
+      74  UC_colon_active_#
+      23  UC_colon_inactive_#
+      11  control_colon_#
+       8  CD_colon_active_#
+  source_name_ch1 (4 distinct patterns)
+      74  Biopsy from inflamed colonic mucosa of active UC patient
+      23  Biopsy from uninflamed colonic mucosa of inactive UC patient
+      11  Biopsy from normal colonic mucosa of control individual
+       8  Biopsy from inflamed colonic mucosa of active CD patient
+  characteristics_ch1 (7 distinct patterns)
+     116  tissue: colon
+      97  disease: ulcerative colitis
+      82  disease activity: active
+      23  disease activity: inactive
+      11  disease: control
+      11  disease activity: normal
+       8  disease: Crohn's disease
+
+GSE75214_series_matrix.txt.gz: 194 samples; 33252 rows; platform ['GPL6244']; PubMed ['28885228']
+  title: Mucosal gene expression profiling in patients with inflammatory bowel disease study
+  contributors: Ingrid,,Arijs, Maaike,,Vancamelbeke, Wiebe,,Vanhove, Gert,,De Hertogh, Frans,,Schuit, Paul,,Rutgeerts, Séverine,,Vemeire
+  processing: Probe level analysis was performed on the Affymetrix raw data (.cel files) with the robust multichip average (
+  title (7 distinct patterns)
+      74  UC_colon_active_#
+      51  CD_ileum_active_#
+      23  UC_colon_inactive_#
+      16  CD_ileum_inactive_#
+  source_name_ch1 (7 distinct patterns)
+      74  Biopsy from inflamed colonic mucosa of active UC patient
+      51  Biopsy from inflamed ileal mucosa of active CD patient
+      23  Biopsy from uninflamed colonic mucosa of inactive UC patient
+      16  Biopsy from uninflamed ileal mucosa of inactive CD patient
+      11  Biopsy from normal colonic mucosa of control individual
+  characteristics_ch1 (9 distinct patterns)
+     133  disease activity: active
+     116  tissue: colon
+      97  disease: ulcerative colitis
+      78  tissue: ileum
+      67  disease: CD
+      39  disease activity: inactive
+      22  disease: control
+      22  disease activity: normal
+       8  disease: Crohn's disease
+
+GSE87466_series_matrix.txt.gz: 108 samples; 54715 rows; platform ['GPL13158']; PubMed ['29401083']
+  title: Gene expression profiling of mucosal biopsies from adult patients with moderately to severely active ulcerative colitis
+  contributors: K,,Li, S,,Telesco, C,,Marano, R,,Strauss, C,,Brodmerkel
+  relation: SubSeries of: GSE87473
+  processing: The data was normalized by RMA using ArrayStudio version 9.
+  title (7 distinct patterns)
+      51  E#-#
+      25  A#-#
+      10  CO#_#M
+       9  P#-#
+  source_name_ch1 (1 distinct patterns)
+     108  tissue biopsy
+  characteristics_ch1 (12 distinct patterns)
+     108  tissue: Colon
+      87  subject: #-#
+      87  disease: Ulcerative Colitis (UC)
+      87  age: #
+      60  diseaseextent: Limited
+      27  diseaseextent: Extensive
+      21  diseaseextent: --
+      21  disease: Normal
+      21  age: --
+      10  subject: CO#_#M
+       8  subject: #
+       3  subject: CO#_#V
+
+==========================================================================================
+Parkinson disease substantia nigra
+
+GSE7621_series_matrix.txt.gz: 25 samples; 54339 rows; platform ['GPL570']; PubMed ['17571925']
+  title: Expression data of substantia nigra from postmortem human brain of Parkinson's disease patients (PD)
+  contributors: Jarlath,M,Ffrench-Mullen
+  processing: The data were analyzed with Microarray Suite version 5.0 (MAS 5.0) using Affymetrix default analysis settings 
+  title (2 distinct patterns)
+      16  Substantia nigra PD rep#
+       9  Substantia nigra normal rep#
+  source_name_ch1 (1 distinct patterns)
+      25  Postmortem human substantia nigra
+  characteristics_ch1 (4 distinct patterns)
+      17  male
+      16  Parkinson's Disease
+       9  Old Control
+       8  female
+
+GSE8397-GPL96_series_matrix.txt.gz: 47 samples; 22283 rows; platform ['GPL96']; PubMed ['16344956', '17211632']
+  title: Expression profiling of the Parkinsonian Brain
+  contributors: Linda,B,Moran, Manuel,B,Graeber
+  processing: CEL files were read using ArrayAssist software (version 4.1, Stratagene) and PathwayStudio 5 (Ariadne). Intens
+  title (12 distinct patterns)
+      14  Medial substantia nigra Parkinson's disease case # - A chip
+       9  Lateral substantia nigra Parkinson's disease case # - A chip
+       5  Superior frontal gyrus Parkinson's disease case # - A chip
+       5  Lateral substantia nigra control case # - A chip
+  source_name_ch1 (3 distinct patterns)
+      23  Post-mortem medial substantia nigra
+      16  Post-mortem lateral substantia nigra
+       8  Post mortem superior frontal gyrus
+  characteristics_ch1 (2 distinct patterns)
+      31  age: #; gender: M
+      16  age: #; gender: F
+
+GSE8397-GPL97_series_matrix.txt.gz: 47 samples; 22645 rows; platform ['GPL97']; PubMed ['16344956', '17211632']
+  title: Expression profiling of the Parkinsonian Brain
+  contributors: Linda,B,Moran, Manuel,B,Graeber
+  processing: CEL files were read using ArrayAssist software (version 4.1, Stratagene) and PathwayStudio 5 (Ariadne). Intens
+  title (11 distinct patterns)
+      15  Medial substantia nigra Parkinson's disease case # - B chip
+       9  Lateral substantia nigra Parkinson's disease case # - B chip
+       5  Superior frontal gyrus Parkinson's disease case # - B chip
+       5  Lateral substantia nigra control case # - B chip
+  source_name_ch1 (3 distinct patterns)
+      23  Post-mortem medial substantia nigra
+      16  Post-mortem lateral substantia nigra
+       8  Post mortem superior frontal gyrus
+  characteristics_ch1 (2 distinct patterns)
+      31  age: #; gender: M
+      16  age: #; gender: F
+
+GSE20141_series_matrix.txt.gz: 18 samples; 54675 rows; platform ['GPL570']; PubMed ['20926834']
+  title: Expression analysis of laser-dissected SNpc neurons in Parkinson's disease
+  contributors: Frank,A,Middleton, Peter,D,Kim, Yanli,,Zhang-James, Richard,L,Davis
+  processing: MAS 5
+  title (4 distinct patterns)
+       6  PD-#-SNc
+       5  C-#-SNc
+       4  PD-#p-SNc
+       3  C-#p-SNc
+  source_name_ch1 (1 distinct patterns)
+      18  Substantia Nigra pars compacta
+  characteristics_ch1 (3 distinct patterns)
+      18  tissue: Substantia Nigra pars compacta
+      10  disease state: Parkinson's disease
+       8  disease state: control
+
+GSE20163_series_matrix.txt.gz: 17 samples; 22283 rows; platform ['GPL96']; PubMed ['20926834']
+  title: Systematic meta-analysis and replication of genome-wide expression studies of Parkinson's disease: 2
+  contributors: Renee,M,Miller, Howard,J,Federoff, Clemens,R,Scherzer, Bin,,Zheng
+  relation: SubSeries of: GSE20186
+  processing: The data were processed and scaled to a target intensity of 100 for all probe sets by MAS5 in Biocondutor affy
+  title (1 distinct patterns)
+      17  #_U#A
+  source_name_ch1 (2 distinct patterns)
+       9  SN, control
+       8  SN, PD
+  characteristics_ch1 (5 distinct patterns)
+      17  tissue: substantia nigra
+      12  age: #
+       9  sample type: control
+       8  diagnosis: Parkinson's disease
+       5  age: N/A
+
+GSE20164_series_matrix.txt.gz: 11 samples; 22283 rows; platform ['GPL96']; PubMed ['20926834']
+  title: Systematic meta-analysis and replication of genome-wide expression studies of Parkinson's disease: 3
+  contributors: MIchael,A,Hauser, Clemens,R,Scherzer, Bin,,Zheng
+  relation: SubSeries of: GSE20186
+  processing: The data were processed and scaled to a target intensity of 100 for all probe sets by MAS5 in Biocondutor affy
+  title (3 distinct patterns)
+       9  HS#
+       1  HS#B
+       1  HS#A
+  source_name_ch1 (2 distinct patterns)
+       6  SN, PD
+       5  SN, control
+  characteristics_ch1 (7 distinct patterns)
+      11  age: #
+      11  tissue: substantia nigra
+       6  diagnosis: Parkinson's disease
+       6  gender: F
+       5  diagnosis: normal
+       5  sample type: control
+       5  gender: M
+
+GSE20292_series_matrix.txt.gz: 29 samples; 22283 rows; platform ['GPL96']; PubMed ['15965975', '20926834']
+  title: Transcriptional analysis of whole substantia nigra in Parkinson's disease
+  contributors: Frank,A,Middleton, Michael,,James, Yanli,,Zhang, Richard,L,Davis
+  relation: SubSeries of: GSE20295
+  processing: To obtain the most stringent normalization possible on the dataset, we implemented the Robust Multichip Analys
+  title (5 distinct patterns)
+      11  # SN Cm
+       6  # SN Pm
+       5  # SN Pf
+       5  # SN Cf
+  source_name_ch1 (1 distinct patterns)
+      29  Postmortem brain whole substantia nigra
+  characteristics_ch1 (6 distinct patterns)
+      29  age: #
+      29  brain region: Whole substantia nigra from postmortem brain
+      19  gender: male
+      18  disease state: Control
+      11  disease state: Parkinsons disease
+      10  gender: female
+
+GSE49036_series_matrix.txt.gz: 28 samples; 54675 rows; platform ['GPL570']; PubMed ['26087293']
+  title: Evidence for immune response, axonal dysfunction and reduced endocytosis preceding Lewy body pathology in the substantia nigra in Parkinson’
+  contributors: Anke,A,Dijkstra, Angela,I,Ingrassia, Rene,X,de Menezes, Ronald,E,van Kesteren, Annemieke,M,Rozemuller, Peter,,Heutink, Wilma,J,vandeBerg
+  processing: The data were analyzed with Partek, using GC-RMA normalization.
+  title (4 distinct patterns)
+       8  Control Braak α- synuclein Stage # C#SN
+       8  Braak α-synuclein stages #-#  BR#_#SN
+       7  Braak α-synuclein #-# BR#_#SN
+       5  Braak α-synuclein stage #-# BR#_#SN
+  source_name_ch1 (1 distinct patterns)
+      28  Substantia nigra
+  characteristics_ch1 (7 distinct patterns)
+      28  rin: #
+      28  tissue: substantia nigra
+      20  braak stage: BR#
+      15  disease state: Parkinson's disease
+       8  braak stage: CTRL
+       8  disease state: control
+       5  disease state: incidental Lewy body disease
+
+==========================================================================================
+asthma airway epithelium
+
+GSE4302_series_matrix.txt.gz: 118 samples; 54675 rows; platform ['GPL570']; PubMed ['17898169', '19483109', '20451039', '19628779']
+  title: Genome-Wide Profiling of Airway Epithelial Cells in Asthmatics, Smokers and Healthy Controls
+  contributors: Prescott,G,Woodruff, Homer,A,Boushey, Gregory,M,Dolganov, Chris,S,Barker, Yee,H,Yang, Samantha,,Donnelly, Trang,P,Dao-Pick, David,J,Erle, John,V,Fahy
+  processing: RMA/Bioconductor
+  title (10 distinct patterns)
+      30  #SAGEA
+      27  #SAGEA#
+      16  #SMOKES
+      13  #SMOKEH
+  source_name_ch1 (1 distinct patterns)
+     118  airway epithelial brushing
+  characteristics_ch1 (5 distinct patterns)
+      42  sample type: Asthmatic at baseline
+      28  sample type: Healthy control
+      19  sample type: Asthmatic after Flovent
+      16  sample type: Smoker
+      13  sample type: Asthmatic after Placebo
+
+GSE18965_series_matrix.txt.gz: 16 samples; 22215 rows; platform ['GPL96']; PubMed ['20110557']
+  title: DECREASED FIBRONECTIN PRODUCTION SIGNIFICANTLY CONTRIBUTES TO DYSREGULATED REPAIR OF ASTHMATIC EPITHELIUM
+  contributors: Richard,P,Beyer, Anthony,,Kicic, Teal,S,Hallstrand, Erika,N,Sutanto, Paul,T,Stevens, Michael,S,Kobor, Christopher,,Taplin, Peter,D,Paré, Stephen,M,Sti
+  processing: R/Bioconductor GC-RMA normalization log2
+  title (2 distinct patterns)
+       9  AA_#
+       7  HN_#
+  source_name_ch1 (1 distinct patterns)
+      16  Airway epithelial cells
+  characteristics_ch1 (1 distinct patterns)
+      16  cell type: epithelial cells
+
+GSE64913_series_matrix.txt.gz: 70 samples; 54675 rows; platform ['GPL570']; PubMed ['28045928']
+  title: Altered epithelial gene expression in peripheral airways of severe asthma
+  contributors: Akul,,Singhania, Christopher,H,Woelk, Peter,H,Howarth
+  processing: Raw microarray gene expression data was normalized using GCRMA in R and subjected to several quality control p
+  title (4 distinct patterns)
+      23  Healthy_Central_Patient_#
+      19  Healthy_Peripheral_Patient_#
+      15  Severe_Peripheral_Patient_#
+      13  Severe_Central_Patient_#
+  source_name_ch1 (4 distinct patterns)
+      23  Epithelial brushings from the central airways of a healthy control
+      19  Epithelial brushings from the peripheral airways of a healthy control
+      15  Epithelial brushings from the peripheral airways of a severe asthmatic
+      13  Epithelial brushings from the central airways of a severe asthmatic
+  characteristics_ch1 (9 distinct patterns)
+      70  patient id: #
+      70  age: #
+      70  date of hybridization: #-#-#
+      42  diagnosis: Healthy
+      41  Sex: M
+      36  cell type: Central airway epithelium
+      34  cell type: Peripheral airway epithelium
+      29  Sex: F
+      28  diagnosis: Severe Asthmatic
+
+GSE67472_series_matrix.txt.gz: 105 samples; 19008 rows; platform ['GPL16311']; PubMed ['25611785', '33883027']
+  title: Airway epithelial gene expression in asthma versus healthy controls
+  contributors: Stephanie,A,Christenson, Joseph,R,Arron, Katrina,,Steiling, Maarten,,van den Berge, Kahkeshan,,Hijazi, Pieter,S,Hiemstra, Dirkje,S,Postma, Marc,E,Lenb
+  processing: Data underwent RMA normalization and Combat batch correction. Probeset IDs were defined using the Entrez Gene 
+  title (2 distinct patterns)
+      62  Airway epithelium, asthma sample #
+      43  Airway epithelium, healthy sample #
+  source_name_ch1 (3 distinct patterns)
+      43  airway epithelium, healthy
+      40  airway epithelium, asthma, Th# high
+      22  airway epithelium, asthma, Th# low
+  characteristics_ch1 (8 distinct patterns)
+     105  tissue: airway epithelium
+     105  age: #
+      62  disease state: asthma
+      54  gender: female
+      51  gender: male
+      43  disease state: healthy
+      40  th# group: high
+      22  th# group: low
+
+GSE76227_series_matrix.txt.gz: 190 samples; 54715 rows; platform ['GPL13158']; PubMed ['31023846']
+  title: Expression data of bronchial biopsies and epithelial brushing from Unbiased BIOmarkers in Prediction of REspiratory Disease outcomes (U-BIOP
+  contributors: 
+  relation: SuperSeries of: GSE76225; SuperSeries of: GSE76226
+  processing: The data were quality controlled and pre-processed using R code of Affymetric Analysis QC workflow from ArrayA
+  title (4 distinct patterns)
+      63  epithelial brushing_severe_rep#
+      56  bronchial biopsy_severe_rep#
+      36  epithelial brushing_moderate_rep#
+      35  bronchial biopsy_moderate_rep#
+  source_name_ch1 (4 distinct patterns)
+      63  epithelial brushing_severe_asthma
+      56  bronchial biopsy of severe asthma
+      36  epithelial brushing_moderate_asthma
+      35  bronchial biopsy of moderate asthma
+  characteristics_ch1 (12 distinct patterns)
+     190  tissue: lung
+     190  age: #
+     140  oral corticosteroid use: no
+     101  gender: female
+      99  tissue source: epithelial brushing
+      91  tissue source: bronchial biopsy
+      89  gender: male
+      63  diagnosis: severe_asthma
+      58  diagnosis: severe asthma
+      50  oral corticosteroid use: yes
+      36  diagnosis: moderate_asthma
+      33  diagnosis: moderate asthma
+
+==========================================================================================
+platform annotation files on GEO
+  GPL11532: HTTP 200
+  GPL13158: HTTP 200
+  GPL16311: HTTP 404
+  GPL570: HTTP 200
+  GPL571: HTTP 200
+  GPL6244: HTTP 200
+  GPL8300: HTTP 200
+  GPL96: HTTP 200
+  GPL97: HTTP 200
+
+=== end

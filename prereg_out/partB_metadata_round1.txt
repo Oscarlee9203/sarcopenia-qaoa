@@ -1,0 +1,343 @@
+
+==========================================================================================
+osteoarthritis synovium
+
+GSE12021-GPL96_series_matrix.txt.gz: 31 samples; platform ['GPL96']; PubMed ['18721452']
+  title: Identification of inter-individual and gene-specific variances in mRNA expression profiles in the RA SM
+  contributors: René,,Huber, Christian,,Hummert, Ulrike,,Gausmann, Dirk,,Pohlers, Dirk,,Koczan, Reinhard,,Guthke, Raimund,W,Kinne
+  title (7 distinct patterns)
+      12  Rheumatoid arthritis, synovial membrane patient EB# (U#A)
+       5  Osteoarthritis, synovial membrane patient EB# (U#A)
+       5  Normal, synovial membrane patient J# (U#A)
+       4  Osteoarthritis, synovial membrane patient EB# (Affymetrx U#A)
+       2  Normal, synovial membrane patient EB # (U#A)
+       2  Normal, synovial membrane patient EB# (U#A)
+       1  Osteoarthrisits, synovial membrane patient EB# (U#A)
+  source_name_ch1 (7 distinct patterns)
+      12  synovial membrane patient EB# (rheumatoid arthritis)
+       9  synovial membrane patient EB# (osteoarthritis)
+       5  synovial membrane patient J# (normal control)
+       2  synovial membrane patient EB# (normal control)
+       1  synovial membrane patient EB # (normal controls)
+       1  synovial membrane patient EB # (normal control)
+       1  synovial membrane patient EB# (osteoarthrisits)
+  characteristics_ch1 (13 distinct patterns)
+      29  age: #
+      18  sex: f
+      11  sex: m
+      11  disease: rheumatoid arthritis
+       9  disease: osteoarthritis
+       7  normal control
+       2  normal controls
+       1  sex:f
+       1  sex:m
+       1  age:#
+
+GSE12021-GPL97_series_matrix.txt.gz: 26 samples; platform ['GPL97']; PubMed ['18721452']
+  title: Identification of inter-individual and gene-specific variances in mRNA expression profiles in the RA SM
+  contributors: René,,Huber, Christian,,Hummert, Ulrike,,Gausmann, Dirk,,Pohlers, Dirk,,Koczan, Reinhard,,Guthke, Raimund,W,Kinne
+  title (4 distinct patterns)
+      12  Rheumatoid arthritis, synovial membrane patient EB# (U#B)
+       8  Osteoarthritis, synovial membrane patient EB# (U#B)
+       4  Normal, synovial membrane patient J# (U#B)
+       2  Osteoarthritis, synovial membrane patient EB# (Affymetrx U#B)
+  source_name_ch1 (4 distinct patterns)
+      12  synovial membrane patient EB# (rheumatoid arthritis)
+       9  synovial membrane patient EB# (osteoarthritis)
+       4  synovial membrane patient J# (normal control)
+       1  synovial membrane patient EB# (oateoarthritis)
+  characteristics_ch1 (10 distinct patterns)
+      25  age: #
+      18  sex: f
+      11  disease: rheumatoid arthritis
+      10  disease: osteoarthritis
+       7  sex: m
+       3  normal control
+       1  sex:m
+       1  age #
+       1  disease: rheumatoid arthrits
+       1  normal controls
+
+GSE55235_series_matrix.txt.gz: 30 samples; platform ['GPL96']; PubMed ['24690414']
+  title: Identification of rheumatoid arthritis and osteoarthritis patients by transcriptome-based rule set generation
+  contributors: Dirk,,Woetzel, Rene,,Huber, Peter,,Kupfer, Dirk,,Pohlers, Michael,,Pfaff, Dominik,,Driesch, Thomas,,Häupl, Dirk,,Koczan, Peter,,Stiehl, Reinhard,,Guthke, Raimund,W,Kinne
+  title (3 distinct patterns)
+      10  Synovial tisssue from healthy joint #  (ND_#)
+      10  Synovial tissue from osteoarthritic joint #  (OA_#)
+      10  Synovial tissue from rheumatoid arthritis joint #  (RA_#)
+  source_name_ch1 (3 distinct patterns)
+      10  synovial tissue from healthy joint
+      10  synovial tissue from osteoarthritic joint
+      10  synovial tissue from rheumatoid arthritis joint
+  characteristics_ch1 (5 distinct patterns)
+      30  tissue: synovial tissue isolated from joint
+      10  disease state: healthy control
+      10  disease state: rheumatoid arthritis
+       9  disease state: synovial tissue isolated from osteoarthritic joint
+       1  disease state: osteoarthritis
+
+GSE55457_series_matrix.txt.gz: 33 samples; platform ['GPL96']; PubMed ['24690414']
+  title: Identification of rheumatoid arthritis and osteoarthritis patients by transcriptome-based rule set generation [Jena]
+  contributors: Dirk,,Woetzel, Rene,,Huber, Peter,,Kupfer, Dirk,,Pohlers, Michael,,Pfaff, Dominik,,Driesch, Thomas,,Haeupl, Dirk,,Koczan, Peter,,Stiehl, Reinhard,,Guthke, Raimund,W,Kinne
+  title (5 distinct patterns)
+      13  Rheumatoid arthritis, synovial membrane patient EB_# (U#A)
+      10  Osteoarthritis, synovial membrane patient EB_# (U#A)
+       5  Normal, synovial membrane patient J_# (U#A)
+       4  Normal, synovial membrane patient EB_# (U#A)
+       1  Normal, synovial membrane patient NST_# (U#A)
+  source_name_ch1 (5 distinct patterns)
+      13  synovial membrane patient EB_# (rheumatoid arthritis)
+      10  synovial membrane patient EB_# (osteoarthrisits)
+       5  synovial membrane patient J_# (normal controls)
+       4  synovial membrane patient EB_# (normal controls)
+       1  synovial membrane patient NST_# (normal controls)
+  characteristics_ch1 (6 distinct patterns)
+      33  age: #
+      20  gender: female
+      13  gender: male
+      13  clinical status: rheumatoid arthritis
+      10  clinical status: normal control
+      10  clinical status: osteoarthritis
+
+GSE82107_series_matrix.txt.gz: 17 samples; platform ['GPL570']; PubMed ['27870898']
+  title: Synovial biopsies of osteoarthritis patients
+  contributors: Marieke,,de Vries
+  title (2 distinct patterns)
+      10  OA-#
+       7  HC-#
+  source_name_ch1 (1 distinct patterns)
+      17  synovium
+  characteristics_ch1 (3 distinct patterns)
+      17  tissue: synovium
+      10  disease state: Osteoarthritis
+       7  disease state: Healthy control
+
+==========================================================================================
+psoriasis skin
+
+GSE6710_series_matrix.txt.gz: 26 samples; platform ['GPL96']; PubMed ['16858420']
+  title: Expression data from human skin biposies (lesional and uninvolved) from psoriatic patients
+  contributors: Joachim,,Reischl, Susanne,,Schwenke, Johanna,M,Beekman, Ulrich,,Mrowietz, Steffen,,Sturzebecher, Jurgen,,Heubach, David,,Bauer, Rainer,,Ternes
+  title (26 distinct patterns)
+       1  Patient B, lesional skin
+       1  Patient B, uninvolved skin
+       1  Patient C, lesional skin
+       1  Patient C, uninvolved skin
+       1  Patient D, lesional skin
+       1  Patient D, uninvolved skin
+       1  Patient E, lesional skin
+       1  Patient E, uninvolved skin
+       1  Patient F, lesional skin
+       1  Patient F, uninvolved skin
+  source_name_ch1 (2 distinct patterns)
+      13  Human skin biopsy from psoriatic patient (lesional skin)
+      13  Human skin biopsy from psoriatic patient (uninvolved skin)
+  characteristics_ch1 (31 distinct patterns)
+      26  Age of patient: # years
+      26  Duration of psoriasis: # years
+      26  Body surface area: # percent
+      22  Sex: male
+      13  Overall erythema: clear
+      13  Induration: clear (classified by the investigators according to the following six grades: clear  -  minimal  -
+      13  Scaling: clear (classified by the investigators according to the following six grades: clear  -  minimal  -  m
+       7  Overall erythema: moderate
+       7  Scaling: mild (classified by the investigators according to the following six grades: clear  -  minimal  -  mi
+       6  Induration: moderate (classified by the investigators according to the following six grades: clear  -  minimal
+
+GSE13355_series_matrix.txt.gz: 180 samples; platform ['GPL570']; PubMed ['19169254', '21483750', '21129726']
+  title: Gene expression data of skin from psoriatic patients and normal controls
+  contributors: Johann,E,Gudjonsson, Jun,,Ding, Rajan,,Nair, Philip,,Stuart, John,J,Voorhees, James,T,Elder, Goncalo,,Abecasis
+  title (3 distinct patterns)
+      64  Individual_#_NN_sample
+      58  Individual_#_PN_sample
+      58  Individual_#_PP_sample
+  source_name_ch1 (1 distinct patterns)
+     180  skin_tissue
+  characteristics_ch1 (3 distinct patterns)
+      64  normal skin from controls
+      58  uninvolved skin from cases
+      58  involved skin from cases
+
+GSE14905_series_matrix.txt.gz: 82 samples; platform ['GPL570']; PubMed ['18648529']
+  title: Type I Interferon: Potential Therapeutic Target for Psoriasis?
+  contributors: Brandon,W,Higgs
+  title (3 distinct patterns)
+      33  Lesion Skin, LS-#
+      28  Uninvolved Skin, NS-#
+      21  Normal Skin, Normal-#
+  source_name_ch1 (3 distinct patterns)
+      33  Skin biopsy, lesional
+      28  Skin biopsy, non-lesional
+      21  Skin biopsy, normal
+  characteristics_ch1 (4 distinct patterns)
+      61  disease: psoriasis
+      33  skin: lesional
+      28  skin: non-lesional
+      21  skin: normal
+
+GSE30999_series_matrix.txt.gz: 170 samples; platform ['GPL570']; PubMed ['22763790', '27667537']
+  title: Expression data from skin biopsy samples from patients with moderate-to-severe psoriasis
+  contributors: Mayte,,Suárez-Fariñas, Katherine,,Li, Judilyn,,Fuentes-Duculan, Karen,,Hayden, Carrie,,Brodmerkel, James,G,Krueger
+  title (2 distinct patterns)
+      85  #-#_NL
+      85  #-#_LS
+  source_name_ch1 (2 distinct patterns)
+      85  skin biopsy, NL
+      85  skin biopsy, LS
+  characteristics_ch1 (5 distinct patterns)
+     170  subject: #-#
+     170  disease state: moderate-to-severe psoriasis
+     170  tissue: skin
+      85  biopsy type: non-lesion (NL)
+      85  biopsy type: psoriasis lesion (LS)
+
+GSE34248_series_matrix.txt.gz: 28 samples; platform ['GPL570']; PubMed ['23308107']
+  title: Gene expression profiling in psoriatic lesional and non-lesional skin [Set 1]
+  contributors: Jeannette,,Bigler, Marty,,Timour, Keith,,Kerkof, Christopher,B,Russell
+  title (2 distinct patterns)
+      14  Skin-Psoriasis-#-LS
+      14  Skin-Psoriasis-#-NL
+  source_name_ch1 (2 distinct patterns)
+      14  Lesional skin biopsy from psoriasis patient
+      14  Non-lesional skin biopsy from psoriasis patient
+  characteristics_ch1 (4 distinct patterns)
+      20  gender: Male
+      14  tissue type: Lesional skin
+      14  tissue type: Non-lesional skin
+       8  gender: Female
+
+GSE41662_series_matrix.txt.gz: 48 samples; platform ['GPL570']; PubMed ['23308107']
+  title: Gene expression profiling in psoriatic lesional and non-lesional skin [Set 2]
+  contributors: Jeannette,,Bigler, Marty,,Timour, Keith,,Kerkof, Christopher,B,Russell
+  title (2 distinct patterns)
+      24  # lesional
+      24  # non-lesional
+  source_name_ch1 (2 distinct patterns)
+      24  Lesional skin biopsy from psoriasis patient
+      24  Non-lesional skin biopsy from psoriasis patient
+  characteristics_ch1 (2 distinct patterns)
+      24  tissue type: Lesional skin
+      24  tissue type: Non-lesional skin
+
+==========================================================================================
+sarcopenia RNA-seq
+
+GSE111006_series_matrix.txt.gz: 40 samples; platform ['GPL16791']; PubMed ['31862890']
+  title: Study of sarcopenia in human muscle biopsies of elderly individuals, Hertfordshire Sarcopenia Study
+  contributors: Eugenia,,Migliavacca, Aline,,Charpagne, Sheila,,Barton, Cyrus,,Cooper, Emma,S,Garratt, Keith,M,Godfrey, Karen,A,Lillycrop, Avan,A,Sayer, Phil,,Titcombe, Leo,,Westbury, Harnish,P,Patel, Holly,E,Syddall
+  title (1 distinct patterns)
+      40  Sample # [hss]
+  source_name_ch1 (1 distinct patterns)
+      40  vastus lateralis muscle
+  characteristics_ch1 (11 distinct patterns)
+      40  population: Caucasian descent
+      40  Sex: male
+      40  tissue: vastus lateralis muscle
+      36  sarcopenia status: no
+      34  age (yr): #.#
+      33  low muscle strength and/or low physical performance: no
+      31  low muscle mass: no
+       9  low muscle mass: yes
+       7  low muscle strength and/or low physical performance: yes
+       6  age (yr): #
+
+GSE111010_series_matrix.txt.gz: 39 samples; platform ['GPL16791']; PubMed ['31862890']
+  title: Study of sarcopenia in human muscle biopsies of elderly individuals, Jamaica Sarcopenia Study
+  contributors: Eugenia,,Migliavacca, Aline,,Charpagne, Terrence,,Forrester, Curtis,,Green, Patrice,,Francis, Gail,,Nelson, Allan,,Sheppard, Sherry,,Ngo, Xiaoling,,Li, Tony,,Pleasants, Frédéric,,Raymond, Descombes,,P
+  title (1 distinct patterns)
+      39  Sample # [jss]
+  source_name_ch1 (1 distinct patterns)
+      39  vastus lateralis muscle
+  characteristics_ch1 (10 distinct patterns)
+      39  population: Afro-Caribbean descent
+      39  Sex: male
+      39  age (yr): #
+      39  tissue: vastus lateralis muscle
+      30  sarcopenia status: no
+      25  low muscle mass: no
+      20  low muscle strength and/or low physical performance: yes
+      19  low muscle strength and/or low physical performance: no
+      14  low muscle mass: yes
+       9  sarcopenia status: yes
+
+GSE111016_series_matrix.txt.gz: 40 samples; platform ['GPL16791']; PubMed ['31862890', '38504132']
+  title: Study of sarcopenia in human muscle biopsies of elderly individuals, Singapore Sarcopenia Study
+  contributors: Eugenia,,Migliavacca, Aline,,Charpagne, Stacy,K,Tay, Frédéric,,Raymond, Neerja,,Karnani, Descombes,,Patrick, Jerome,N,Feige
+  title (1 distinct patterns)
+      40  Sample # [sss]
+  source_name_ch1 (1 distinct patterns)
+      40  vastus lateralis muscle
+  characteristics_ch1 (6 distinct patterns)
+      40  population: Chinese descent
+      40  Sex: male
+      40  age (yr): #
+      40  tissue: vastus lateralis muscle
+      20  sarcopenia status: no
+      20  sarcopenia status: yes
+
+==========================================================================================
+bone mineral density monocytes
+
+GSE56814_series_matrix.txt.gz: 73 samples; platform ['GPL5175']; PubMed ['30056508', '31073748', '29330445']
+  title: Gene expression study of blood monocytes in pre- and postmenopausal females with low or high bone mineral density (HuEx-1_0-st-v2)
+  contributors: Yao-Zhong,,Liu, Yu,,Zhou, Yongjun,,Liu, Lei,,Zhang, Jian,,Li, Qing,,Tian, Ji-Gang,,Zhang, Hong-Wen,,Deng
+  title (23 distinct patterns)
+       9  Monocytes from a premenopausal high BMD woman (SCOR DS# PreH.CEL)
+       7  Monocytes from a postmenopausal low BMD woman (SCOR DS# PostL.CEL)
+       7  Monocytes from a premenopausal low BMD woman (SCOR# PreL.CEL)
+       6  Monocytes from a postmenopausal high BMD woman (SCOR DS# PostH.CEL)
+       6  Monocytes from a postmenopausal high BMD woman (SCOR#_# PostH.CEL)
+       5  Monocytes from a postmenopausal high BMD woman (DS# PostH.CEL)
+       5  Monocytes from a premenopausal high BMD woman (SCOR# PreH.CEL)
+       4  Monocytes from a postmenopausal high BMD woman (KCOFS-NF# PostH.CEL)
+       4  Monocytes from a postmenopausal high BMD woman (SCOR# PostH.CEL)
+       3  Monocytes from a premenopausal low BMD woman (KCOFS-NF# PreL.CEL)
+  source_name_ch1 (1 distinct patterns)
+      73  monocytes
+  characteristics_ch1 (6 distinct patterns)
+      73  gender: Female
+      73  cell type: monocytes
+      42  bone mineral density: high BMD
+      42  state: postmenopausal
+      31  bone mineral density: low BMD
+      31  state: premenopausal
+
+GSE56815_series_matrix.txt.gz: 80 samples; platform ['GPL96']; PubMed ['29330445']
+  title: Gene expression study of blood monocytes in pre- and postmenopausal females with low or high bone mineral density (HG-U133A)
+  contributors: Yao-Zhong,,Liu, Yu,,Zhou, Yongjun,,Liu, Lei,,Zhang, Jian,,Li, Qing,,Tian, Ji-Gang,,Zhang, Hong-Wen,,Deng
+  title (4 distinct patterns)
+      20  Monocytes from a postmonopausal high BMD woman (H-GE-#M.CEL)
+      20  Monocytes from a premonopausal high BMD woman (H-GE-#M.CEL)
+      20  Monocytes from a premonopausal low BMD woman (L-GE-#M.CEL)
+      20  Monocytes from a postmonopausal low BMD woman (L-GE-#M.CEL)
+  source_name_ch1 (1 distinct patterns)
+      80  monocytes
+  characteristics_ch1 (6 distinct patterns)
+      80  gender: Female
+      80  cell type: monocytes
+      40  bone mineral density: high BMD
+      40  bone mineral density: low BMD
+      40  state: postmenopausal
+      40  state: premenopausal
+
+GSE7158_series_matrix.txt.gz: 26 samples; platform ['GPL570']; PubMed ['19223260']
+  title: Genome Wide Gene Expression Study of Circulating Monocytes in human with extremely high vs. low bone mass
+  contributors: Shu-Feng,,Lei, Hong-Wen,,Deng
+  title (2 distinct patterns)
+      14  Monocyte High PBM #
+      12  Monocyte Low PBM #
+  source_name_ch1 (2 distinct patterns)
+      14  Circulating monocytes in high-PBM phase
+      12  Circulating monocytes in low-PBM phase
+  characteristics_ch1 (2 distinct patterns)
+      14  Monocyte-High-PBM #
+      12  Monocyte-Low-PBM #
+
+GSE2208_series_matrix.txt.gz: 19 samples; platform ['GPL96']; PubMed ['15965235']
+  title: gene expression study of blood monocytes
+  contributors: Yao-Zhong,,Liu, Volodymyr,,Dvornyk, Lu,,Yan, Hui,,Shen, Joan,M,Lappe, Robert,R,Recker, Hong-Wen,,Deng
+  title (1 distinct patterns)
+      19  MCI-#
+  source_name_ch1 (1 distinct patterns)
+      19  monocytes
+  characteristics_ch1 (0 distinct patterns)

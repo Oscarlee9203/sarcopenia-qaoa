@@ -1,0 +1,71 @@
+{
+ "plan_version": "B-1.3",
+ "mode": "LABELS_ONLY",
+ "labels_shuffled": false,
+ "git": {
+  "commit": "d4bd54498aff736ac2ff427daa01c62eb7667e2f",
+  "tags_at_head": [
+   "prereg-v1-result"
+  ],
+  "dirty_tracked_files": []
+ },
+ "tasks": {},
+ "settings": {
+  "pool": 24,
+  "k": 8,
+  "seeds": 20,
+  "backend": "cudaq",
+  "n_boot": 2000,
+  "n_perm": 10000,
+  "n_null": 2000,
+  "n_sub": 200,
+  "sizes": [
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "genemap": true
+ },
+ "files": {
+  "GSE12021-GPL96_series_matrix.txt.gz": "a25a6075e2c5a79a8fd2e736f0c36a5314ec18219cd7a51702c74208be554681",
+  "GSE55235_series_matrix.txt.gz": "a9d2ad2cc673a5a06aa7ea95c4eb830488505e2ec99f78422af5eb1a1047b57d",
+  "GSE82107_series_matrix.txt.gz": "8c941388fd6c2413aaaff03b9a0dbff0ec7dd47066bf48433326dd2c34cbe8c1",
+  "GSE6710_series_matrix.txt.gz": "63bb236a3bff35dede8b9df5dbace9eeb5a83119a04b6a4ae295c25ea616ac79",
+  "GSE13355_series_matrix.txt.gz": "087043c4a620828d65f3055840be9de25bd31306d5caf018ae28ce5d18de6194",
+  "GSE14905_series_matrix.txt.gz": "72a61fb743b5bb5cebd7951dac379a50bad0aa9e4d9c0544aea4a72b7547dcb5",
+  "GSE30999_series_matrix.txt.gz": "988d6ca437028a6e958da379908c62c8b9bb6db614108c182321488ae934574b",
+  "GSE34248_series_matrix.txt.gz": "5d1aac5377b0950832c623726f200eb00493b4ce39b4067a8b723d333617eb81",
+  "GSE41662_series_matrix.txt.gz": "4a3ad9942a77fab1a95cd69869e6484fcf0c1ab57d08ad4c097881f37a490012",
+  "GSE111010_series_matrix.txt.gz": "020ce695b1d8abbb6b32d7e13cb41598c5a20931ee0dd7e8ddb688e456433b0e",
+  "GSE111010_allSamplesCounts_htseqcov1_jss_forGEO.csv.gz": "fc58cb2619565ded955cdb80694a37ea0a68dda96a4743585909c09d33ad05ef",
+  "GSE111016_series_matrix.txt.gz": "9f47839994ac4bd3ce7c89c9d20e4baca897dce63cb8db119af97d7593c217b4",
+  "GSE111016_allSamplesCounts_htseqcov1_sss_forGEO.csv.gz": "ab4b17e1f14beefd75b5bdeb4d1fd9aef4eedc16c13292a6076153394c7b2403",
+  "GSE111006_series_matrix.txt.gz": "a40d723d2bcb345080be1af88aff4a2778c394e709ee01131ff12212ce41f10f",
+  "GSE111006_allSamplesCounts_htseqcov1_hss_forGEO.csv.gz": "bbc3f43c3115cd9102cc3bb9cba7aeac41d9f973bba2e8ab12018cb3400b68e0",
+  "GSE7158_series_matrix.txt.gz": "b52b44c21639726526ef8929ca9fb1fff2e73f238f24b76f2c043bab927ace1e",
+  "GSE56814_series_matrix.txt.gz": "44acc03701826d9cf630e5069353294a29e0ceab84780545a0d18f59089ad59b",
+  "GSE56814_family.soft.gz": "4e6d4030d2fd5dbf1ea5c1986e2b8282c182aac1a0a2614c08ab5985943eda17",
+  "GSE56815_series_matrix.txt.gz": "e591e614d8e7068e4b171d2d7dd7d520aeb0060305c6f9e94e76120ff4d993e7",
+  "GSE20194_series_matrix.txt.gz": "ad0467234c5b7440f63e4c6dd96b17b4e930ce155985d8c421641b4f74ebb7cb",
+  "GSE32646_series_matrix.txt.gz": "1a0f6c79a73982c51386da46cd9623a8daad0c124f89ccdd9d8a773d8212cc40",
+  "GSE41998_series_matrix.txt.gz": "2199e27f41415f4089f97c77c6d38d0c71cbcc6fe464c7bf9d771eb25b2ea4c2",
+  "GSE50948_series_matrix.txt.gz": "1e2ddf1410e3834a31b75fe35d8bce2ab50b4d0951babb55f569e34842440d31",
+  "GSE7621_series_matrix.txt.gz": "1389f0dc93fcde0e2e7c1996b1b4f33f1eebe30c11c6684907171ec5873c3aeb",
+  "GSE8397-GPL96_series_matrix.txt.gz": "038da7ff82435d39297fc4406497d77325cc9b3d9f0073a0278e4ba57a6bc242",
+  "GSE20141_series_matrix.txt.gz": "8975344b5a4715032bd07e08a7a94a68b811fddc59b1fbc53dcf204d1005cf4b",
+  "GSE20163_series_matrix.txt.gz": "34625c314b8b76ec73599c258a7bb21c5b6e0cf76a768a9cbe1aeeace15e5f3a",
+  "GSE20164_series_matrix.txt.gz": "95870fc71c8c10e4e39f9ac73607963d99e1f05719b4d02d96bd11eff46869e9",
+  "GSE20292_series_matrix.txt.gz": "40ea0bcd51e7fe5e183abe9a9f2b922d68f9d7f5eef47af8225b98b4bc4fcc28",
+  "GSE49036_series_matrix.txt.gz": "e6bf21baf0eb248fef06a688105841b85ad8cc1c54e358af11bee3847221d850",
+  "GSE13367_series_matrix.txt.gz": "21722a34918cc08603f70c16a736889fb77176877ec72b366edd3dc6d255be61",
+  "GSE38713_series_matrix.txt.gz": "9713a50fd2d7b19dec12355f0208a09bb82321c50de92fc25d26ec51285e5b08",
+  "GSE59071_series_matrix.txt.gz": "38a74686a11ccdb5c0c18f31dc67026de15908c6418d74d133d274eef4ea1650",
+  "GSE87466_series_matrix.txt.gz": "91a6eb2f3d9b166b34b8854ecd527ac26bd26d86cae70f3ae7f1fe058adf597a",
+  "GSE1297_series_matrix.txt.gz": "7fe93d1e78ea1567625a066a267e28a62de2d421d517f3dd7a12576628d89009",
+  "GSE5281_series_matrix.txt.gz": "4cf3d2e7948f712fe9a145fcc2e8f34767eb2715284011148b3204c732e68e36",
+  "GSE36980_series_matrix.txt.gz": "f0a06b279f280773d086d5247fe7609fc4bd8dd71d5095f4de81bb8103e2609c",
+  "GSE48350_series_matrix.txt.gz": "4bb36e0cf50306a96aea853de5f70d5ab63345238997bed8c9b5b290ced58fef"
+ }
+}

@@ -1,0 +1,424 @@
+=== breast cancer
+GSE20194 title patterns
+     228  BR_FNA_M#
+      30  BR_FNA_M#R#
+      10  BR_FNA_US#
+       7  BR_FNA_PERU#
+       2  BR_FNA_PERU#-#
+       1  BR_FNA_ML#
+    er_status: P x164; N x114
+    pcr_vs_rd: RD x222; pCR x56
+    her2 status: N x219; P x59
+    histology: IDC x216; IDC/DCIS x20; ILC x10; IDC/ILC x7; ILC/IDC x4; IDC + DCIS x4; IDC+ILC x3; ... 17 values
+    treatment code: TFAC x210; TFEC x33; TXFAC x9; TH/FAC x6; FAC x3; TH/FEC x2; FECT x2; ... 13 values
+    replicate titles: 30; whose base title is also present: 30; examples: ['BR_FNA_M230R1', 'BR_FNA_M236R1', 'BR_FNA_M258R1', 'BR_FNA_M246R1']
+GSE32646: all annotation keys
+    tissue: breast cancer tumor x115
+    age: numeric, 27 to 73 (n 115)
+    clinical t stage: 2 x87; 3 x18; 4 x5; 1 x5
+    lymph node status: positive x83; negative x32
+    clinical stage: IIB x65; IIA x32; IIIA x13; IIIB x5
+    histological grade: 2 x78; 3 x21; 1 x16
+    er status ihc: positive x71; negative x44
+    pr status ihc: negative x70; positive x45
+    her2 status fish: negative x81; positive x34
+    pathologic response pcr ncr: nCR x88; pCR x27
+GSE41998: all annotation keys
+    specimen name: S1178752-1 x1; E3837722-1 x1; A6263061-1 x1; A6263065-1 x1; S1038589-1 x1; A6999197-1 x1; E3800109-1 x1; ... 279 values
+    gender: female x279
+    age: numeric, 25 to 79 (n 279)
+    treatment arm: Ixabepilone x138; Paclitaxel x127; none x14
+    ac response: partial response x161; stable disease x64; complete response x40; unable to determine x6; progressive disease x5; 0 x3
+    basetms: 2 - 5 cm x174; > 5 cm x99; not reported x3; < 2 cm x3
+    er: negative x171; positive x108
+    pr: negative x179; positive x99; UNKNOWN x1
+    her2stat: negative x251; positive x28
+    her2: other x251; positive x28
+    mnssl: pre-menopausal x136; post-menopausal x124; peri-menopausal x13; not reported x6
+    pcr: No x184; Yes x69; 0 x20
+    pcrrcb1: No x167; Yes x86; 0 x20
+GSE50948: all annotation keys
+    centerid: numeric, 7 to 41 (n 156)
+    patid: numeric, 11 to 901 (n 156)
+    size_dissected_area: numeric, 0.6 to 160 (n 154)
+    percentage_tumor_cells: numeric, 10 to 95 (n 154)
+    cell_number_dissected: numeric, 150 to 110000 (n 154)
+    inflammatory_cells [%]: numeric, 0 to 40 (n 154)
+    invasive_tumor_area_size1 [mm]: numeric, 1 to 16 (n 153)
+    invasive_tumor_area_size2 [mm]: numeric, 0.5 to 12 (n 154)
+    invasive_tumor_cells [%]: numeric, 0 to 90 (n 154)
+    invasive_tumor_grade: 3 x86; 2 x68
+    necrotic_cells [%]: numeric, 0 to 30 (n 154)
+    normal_epithelial_cells [%]: numeric, 0 to 20 (n 154)
+    preneoplastic_tumor_cells [%]: numeric, 0 to 60 (n 154)
+    stroma_cells [%]: numeric, 0 to 70 (n 154)
+    bgus.ct: numeric, 0 to 34.81 (n 155)
+    er.ct: numeric, 0 to 41.6 (n 156)
+    her2.ct: numeric, 0 to 35.49 (n 156)
+    pr.ct: numeric, 0 to 50 (n 154)
+    race: Caucasian x154; Black x1; Oriental x1
+    er: ER- x104; ER+ x52
+    pr: PR- x121; PR+ x35
+    her2: HER2+ x114; HER2- x42
+    arm: HER2+ CT H x63; HER2+ CT x51; HER2- CT x42
+    treatment: neoadjuvant doxorubicin/paclitaxel (AT) follo x156
+    age: numeric, 26 to 80 (n 156)
+    ecog: 0 x144; 1 x12
+    inflammatory.brca: no x122; yes x34
+    menopausal.status: post x84; pre x72
+    pcr: RD x103; pCR x53
+
+=== Parkinson disease
+GSE7621: every sample
+    Substantia nigra normal rep1                                   | Postmortem human substantia nigra             | Old Control ; female
+    Substantia nigra normal rep2                                   | Postmortem human substantia nigra             | Old Control ; male
+    Substantia nigra normal rep3                                   | Postmortem human substantia nigra             | Old Control ; female
+    Substantia nigra normal rep4                                   | Postmortem human substantia nigra             | Old Control ; female
+    Substantia nigra normal rep5                                   | Postmortem human substantia nigra             | Old Control ; female
+    Substantia nigra normal rep6                                   | Postmortem human substantia nigra             | Old Control ; female
+    Substantia nigra normal rep7                                   | Postmortem human substantia nigra             | Old Control ; male
+    Substantia nigra normal rep8                                   | Postmortem human substantia nigra             | Old Control ; male
+    Substantia nigra normal rep9                                   | Postmortem human substantia nigra             | Old Control ; male
+    Substantia nigra PD rep1                                       | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep2                                       | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep3                                       | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep4                                       | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep5                                       | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep6                                       | Postmortem human substantia nigra             | Parkinson's Disease ; female
+    Substantia nigra PD rep7                                       | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep8                                       | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep9                                       | Postmortem human substantia nigra             | Parkinson's Disease ; female
+    Substantia nigra PD rep10                                      | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep11                                      | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep12                                      | Postmortem human substantia nigra             | Parkinson's Disease ; female
+    Substantia nigra PD rep13                                      | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep14                                      | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep15                                      | Postmortem human substantia nigra             | Parkinson's Disease ; male
+    Substantia nigra PD rep16                                      | Postmortem human substantia nigra             | Parkinson's Disease ; male
+GSE8397: every sample
+    Superior frontal gyrus control case 2 - A chip                 | Post mortem superior frontal gyrus            | age: 77; gender: M
+    Superior frontal gyrus control case 3 - A chip                 | Post mortem superior frontal gyrus            | age: 81; gender: M
+    Superior frontal gyrus control case 9 - A chip                 | Post mortem superior frontal gyrus            | age: 57; gender: M
+    Superior frontal gyrus Parkinson's disease case 01 - A chip    | Post mortem superior frontal gyrus            | age: 87; gender: F
+    Superior frontal gyrus Parkinson's disease case 04 - A chip    | Post mortem superior frontal gyrus            | age: 68; gender: M
+    Superior frontal gyrus Parkinson's disease case 29 - A chip    | Post mortem superior frontal gyrus            | age: 76; gender: M
+    Superior frontal gyrus Parkinson's disease case 34 - A chip    | Post mortem superior frontal gyrus            | age: 84; gender: F
+    Superior frontal gyrus Parkinson's disease case 36 - A chip    | Post mortem superior frontal gyrus            | age: 76; gender: M
+    Lateral substantia nigra control case 10 - A chip              | Post-mortem lateral substantia nigra          | age: 71; gender: M
+    Lateral substantia nigra control case 2 - A chip               | Post-mortem lateral substantia nigra          | age: 77; gender: M
+    Lateral substantia nigra control case 4 - A chip               | Post-mortem lateral substantia nigra          | age: 77; gender: F
+    Lateral substantia nigra control case 8 - A chip               | Post-mortem lateral substantia nigra          | age: 46; gender: M
+    Lateral substantia nigra control case 9 - A chip               | Post-mortem lateral substantia nigra          | age: 57; gender: M
+    Lateral substantia nigra disease-control case MS155 - A chip   | Post-mortem lateral substantia nigra          | age: 80; gender: F
+    Lateral substantia nigra Parkinson's disease case 01 - A chip  | Post-mortem lateral substantia nigra          | age: 87; gender: F
+    Lateral substantia nigra Parkinson's disease case 02 - A chip  | Post-mortem lateral substantia nigra          | age: 83; gender: M
+    Lateral substantia nigra Parkinson's disease case 04 - A chip  | Post-mortem lateral substantia nigra          | age: 68; gender: M
+    Lateral substantia nigra Parkinson's disease case 07 - A chip  | Post-mortem lateral substantia nigra          | age: 78; gender: M
+    Lateral substantia nigra Parkinson's disease case 09 - A chip  | Post-mortem lateral substantia nigra          | age: 86; gender: F
+    Lateral substantia nigra Parkinson's disease case 10 - A chip  | Post-mortem lateral substantia nigra          | age: 81; gender: F
+    Lateral substantia nigra Parkinson's disease case 16 - A chip  | Post-mortem lateral substantia nigra          | age: 85; gender: F
+    Lateral substantia nigra Parkinson's disease case 28 - A chip  | Post-mortem lateral substantia nigra          | age: 82; gender: M
+    Lateral substantia nigra Parkinson's disease case 29 - A chip  | Post-mortem lateral substantia nigra          | age: 76; gender: M
+    Lateral substantia nigra control case PDC1 - A chip            | Post-mortem lateral substantia nigra          | age: 76; gender: M
+    Medial substantia nigra control case 10 - A chip               | Post-mortem medial substantia nigra           | age: 71; gender: M
+    Medial substantia nigra control case 2  - A chip               | Post-mortem medial substantia nigra           | age: 77; gender: M
+    Medial substantia nigra control case 3 - A chip                | Post-mortem medial substantia nigra           | age: 81; gender: M
+    Medial substantia nigra control case 4 - A chip                | Post-mortem medial substantia nigra           | age: 77; gender: F
+    Medial substantia nigra control case 8 - A chip                | Post-mortem medial substantia nigra           | age: 46; gender: M
+    Medial substantia nigra control case 9 - A chip                | Post-mortem medial substantia nigra           | age: 57; gender: M
+    Medial substantia nigra disease-control case MS155 - A chip    | Post-mortem medial substantia nigra           | age: 80; gender: F
+    Medial substantia nigra Parkinson's disease case 01 - A chip   | Post-mortem medial substantia nigra           | age: 87; gender: F
+    Medial substantia nigra Parkinson's disease case 02 - A chip   | Post-mortem medial substantia nigra           | age: 83; gender: M
+    Medial substantia nigra Parkinson's disease case 04 - A chip   | Post-mortem medial substantia nigra           | age: 68; gender: M
+    Medial substantia nigra Parkinson's disease case 07 - A chip   | Post-mortem medial substantia nigra           | age: 78; gender: M
+    Medial substantia nigra Parkinson's disease case 09 - A chip   | Post-mortem medial substantia nigra           | age: 86; gender: F
+    Medial substantia nigra Parkinson's disease case 10 - A chip   | Post-mortem medial substantia nigra           | age: 81; gender: F
+    Medial substantia nigra Parkinson's disease case 16 - A chip   | Post-mortem medial substantia nigra           | age: 85; gender: F
+    Medial substantia nigra Parkinson's disease case 20 - A chip   | Post-mortem medial substantia nigra           | age: 75; gender: M
+    Medial substantia nigra Parkinson's disease case 21 - A chip   | Post-mortem medial substantia nigra           | age: 75; gender: M
+    Medial substantia nigra Parkinson's disease case 22 - A chip   | Post-mortem medial substantia nigra           | age: 76; gender: F
+    Medial substantia nigra Parkinson's disease case 28 - A chip   | Post-mortem medial substantia nigra           | age: 82; gender: M
+    Medial substantia nigra Parkinson's disease case 29 - A chip   | Post-mortem medial substantia nigra           | age: 76; gender: M
+    Medial substantia nigra Parkinson's disease case 32 - A chip   | Post-mortem medial substantia nigra           | age: 89; gender: M
+    Medial substantia nigra Parkinson's disease case 34 - A chip   | Post-mortem medial substantia nigra           | age: 84; gender: F
+    Medial substantia nigra Parkinson's disease case 36 -A chip    | Post-mortem medial substantia nigra           | age: 76; gender: M
+    Medial substantia nigra control case PDC1 - A chip             | Post-mortem medial substantia nigra           | age: 76; gender: M
+GSE20141: every sample
+    C-1074p-SNc                                                    | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    C-1271p-SNc                                                    | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    C-2829-SNc                                                     | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    C-3132p-SNc                                                    | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    C-3397-SNc                                                     | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    C-3543-SNc                                                     | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    C-3603-SNc                                                     | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    C-5220-SNc                                                     | Substantia Nigra pars compacta                | disease state: control ; tissue: Substantia Nigra pars compacta
+    PD-1364-SNc                                                    | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-1401-SNc                                                    | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-1647-SNc                                                    | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-2515p-SNc                                                   | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-2525-SNc                                                    | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-3769p-SNc                                                   | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-3790p-SNc                                                   | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-3803p-SNc                                                   | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-5138-SNc                                                    | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+    PD-5476-SNc                                                    | Substantia Nigra pars compacta                | disease state: Parkinson's disease ; tissue: Substantia Nigra pars compacta
+GSE20163: every sample
+    114_U133A                                                      | SN, control                                   | age: 59 ; tissue: substantia nigra ; sample type: control
+    178_U133A                                                      | SN, control                                   | age: N/A ; tissue: substantia nigra ; sample type: control
+    204_U133A                                                      | SN, control                                   | age: 70 ; tissue: substantia nigra ; sample type: control
+    222_U133A                                                      | SN, control                                   | age: 73 ; tissue: substantia nigra ; sample type: control
+    223_U133A                                                      | SN, control                                   | age: 81 ; tissue: substantia nigra ; sample type: control
+    238_U133A                                                      | SN, control                                   | age: 84 ; tissue: substantia nigra ; sample type: control
+    2515_U133A                                                     | SN, PD                                        | age: 70 ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+    252_U133A                                                      | SN, control                                   | age: 52 ; tissue: substantia nigra ; sample type: control
+    2525_U133A                                                     | SN, PD                                        | age: N/A ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+    2721_U133A                                                     | SN, PD                                        | age: 84 ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+    2729_U133A                                                     | SN, PD                                        | age: 80 ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+    287_U133A                                                      | SN, control                                   | age: 65 ; tissue: substantia nigra ; sample type: control
+    290_U133A                                                      | SN, control                                   | age: 71 ; tissue: substantia nigra ; sample type: control
+    3059_U133A                                                     | SN, PD                                        | age: 80 ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+    4831_U133A                                                     | SN, PD                                        | age: N/A ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+    5164_U133A                                                     | SN, PD                                        | age: N/A ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+    14_U133A                                                       | SN, PD                                        | age: N/A ; tissue: substantia nigra ; diagnosis: Parkinson's disease
+GSE20164: every sample
+    HS1035                                                         | SN, control                                   | age: 72.4 ; tissue: substantia nigra ; diagnosis: normal ; sample type: control ; gender: 
+    HS1037                                                         | SN, control                                   | age: 88 ; tissue: substantia nigra ; diagnosis: normal ; sample type: control ; gender: F
+    HS154                                                          | SN, PD                                        | age: 74 ; tissue: substantia nigra ; diagnosis: Parkinson's disease ; gender: M
+    HS185                                                          | SN, PD                                        | age: 83 ; tissue: substantia nigra ; diagnosis: Parkinson's disease ; gender: M
+    HS214                                                          | SN, PD                                        | age: 83.6 ; tissue: substantia nigra ; diagnosis: Parkinson's disease ; gender: M
+    HS258                                                          | SN, PD                                        | age: 79 ; tissue: substantia nigra ; diagnosis: Parkinson's disease ; gender: F
+    HS543B                                                         | SN, control                                   | age: 72 ; tissue: substantia nigra ; diagnosis: normal ; sample type: control ; gender: F
+    HS673                                                          | SN, control                                   | age: 80.7 ; tissue: substantia nigra ; diagnosis: normal ; sample type: control ; gender: 
+    HS81A                                                          | SN, PD                                        | age: 87 ; tissue: substantia nigra ; diagnosis: Parkinson's disease ; gender: M
+    HS872                                                          | SN, PD                                        | age: 82.4 ; tissue: substantia nigra ; diagnosis: Parkinson's disease ; gender: F
+    HS911                                                          | SN, control                                   | age: 90 ; tissue: substantia nigra ; diagnosis: normal ; sample type: control ; gender: M
+GSE49036: every sample
+    Control Braak α- synuclein Stage 0 C1SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 74 ; tissue: substantia nigra ; disease state: control
+    Control Braak α- synuclein Stage 0 C2SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 60 ; tissue: substantia nigra ; disease state: control
+    Control Braak α- synuclein Stage 0 C3SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 81 ; tissue: substantia nigra ; disease state: control
+    Control Braak α- synuclein Stage 0 C4SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 65 ; tissue: substantia nigra ; disease state: control
+    Control Braak α- synuclein Stage 0 C5SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 81 ; tissue: substantia nigra ; disease state: control
+    Control Braak α- synuclein Stage 0 C6SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 65 ; tissue: substantia nigra ; disease state: control
+    Control Braak α- synuclein Stage 0 C7SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 70 ; tissue: substantia nigra ; disease state: control
+    Control Braak α- synuclein Stage 0 C8SN                        | Substantia nigra                              | braak stage: CTRL ; rin: 72 ; tissue: substantia nigra ; disease state: control
+    Braak α-synuclein stage 1-2 BR12_1SN                           | Substantia nigra                              | braak stage: BR12 ; rin: 58 ; tissue: substantia nigra ; disease state: incidental Lewy bo
+    Braak α-synuclein stage 1-2 BR12_2SN                           | Substantia nigra                              | braak stage: BR12 ; rin: 72 ; tissue: substantia nigra ; disease state: incidental Lewy bo
+    Braak α-synuclein stage 1-2 BR12_3SN                           | Substantia nigra                              | braak stage: BR12 ; rin: 51 ; tissue: substantia nigra ; disease state: incidental Lewy bo
+    Braak α-synuclein stage 1-2 BR12_4SN                           | Substantia nigra                              | braak stage: BR12 ; rin: 66 ; tissue: substantia nigra ; disease state: incidental Lewy bo
+    Braak α-synuclein stage 1-2 BR12_5SN                           | Substantia nigra                              | braak stage: BR12 ; rin: 71 ; tissue: substantia nigra ; disease state: incidental Lewy bo
+    Braak α-synuclein 3-4 BR34_1SN                                 | Substantia nigra                              | braak stage: BR34 ; rin: 65 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein 3-4 BR34_2SN                                 | Substantia nigra                              | braak stage: BR34 ; rin: 75 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein 3-4 BR34_3SN                                 | Substantia nigra                              | braak stage: BR34 ; rin: 63 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein 3-4 BR34_4SN                                 | Substantia nigra                              | braak stage: BR34 ; rin: 77 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein 3-4 BR34_5SN                                 | Substantia nigra                              | braak stage: BR34 ; rin: 63 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein 3-4 BR34_6SN                                 | Substantia nigra                              | braak stage: BR34 ; rin: 75 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein 3-4 BR34_7SN                                 | Substantia nigra                              | braak stage: BR34 ; rin: 62 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_1SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 78 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_2SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 78 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_3SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 69 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_4SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 72 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_5SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 72 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_6SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 69 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_7SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 78 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+    Braak α-synuclein stages 5-6  BR56_8SN                         | Substantia nigra                              | braak stage: BR56 ; rin: 81 ; tissue: substantia nigra ; disease state: Parkinson's diseas
+GSE20292: title patterns
+      11  # SN Cm
+       6  # SN Pm
+       5  # SN Pf
+       5  # SN Cf
+       2  T# SN Cm
+
+=== ulcerative colitis
+GSE13367: every sample
+    Patient 1, biopsy; UC inflamed                                 | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 2, biopsy; UC non-inflamed                             | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 3, biopsy; Control                                     | Biopsy from human colonic mucosa              | Control
+    Patient 4, biopsy; Collagen colitis (excluded)                 | Biopsy from human colonic mucosa              | Collagen colitis (excluded)
+    Patient 5, biopsy; UC inflamed                                 | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 6, biopsy; UC inflamed                                 | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 7, biopsy; UC inflamed                                 | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 8, biopsy; UC non-inflamed                             | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 9, biopsy; Control                                     | Biopsy from human colonic mucosa              | Control
+    Patient 10, biopsy; UC non-inflamed                            | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 11, biopsy; UC inflamed                                | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 12, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 13, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 14, biopsy; UC inflamed                                | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 15, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 16, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 17, biopsy; UC non-inflamed                            | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 18, biopsy; UC non-inflamed                            | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 19, biopsy; UC non-inflamed                            | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 20, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 21, biopsy; UC non-inflamed                            | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 22, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 23, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 24, biopsy; UC inflamed                                | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 25, biopsy; UC non-inflamed                            | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 26, biopsy; UC inflamed                                | Biopsy from human colonic mucosa              | UC inflamed
+    Patient 27, biopsy; Control                                    | Biopsy from human colonic mucosa              | Control
+    Patient 28, biopsy; UC non-inflamed                            | Biopsy from human colonic mucosa              | UC non-inflamed
+    Patient 1, colonocytes; UC inflamed                            | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 2, colonocytes; UC non-inflamed                        | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 3, colonocytes; Control                                | Colonocytes from human colonic mucosa         | Control
+    Patient 4, colonocytes; Collagen colitis (excluded)            | Colonocytes from human colonic mucosa         | Collagen colitis (excluded)
+    Patient 5, colonocytes; UC inflamed                            | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 6, colonocytes; UC inflamed                            | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 7, colonocytes; UC inflamed                            | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 8, colonocytes; UC non-inflamed                        | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 9, colonocytes; Control                                | Colonocytes from human colonic mucosa         | Control
+    Patient 10, colonocytes; UC non-inflamed                       | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 11, colonocytes; UC inflamed                           | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 12, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 13, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 14, colonocytes; UC inflamed                           | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 15, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 16, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 17, colonocytes; UC non-inflamed                       | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 18, colonocytes; UC non-inflamed                       | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 19, colonocytes; UC non-inflamed                       | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 20, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 21, colonocytes; UC non-inflamed                       | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 22, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 23, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 24, colonocytes; UC inflamed                           | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 25, colonocytes; UC non-inflamed                       | Colonocytes from human colonic mucosa         | UC non-inflamed
+    Patient 26, colonocytes; UC inflamed                           | Colonocytes from human colonic mucosa         | UC inflamed
+    Patient 27, colonocytes; Control                               | Colonocytes from human colonic mucosa         | Control
+    Patient 28, colonocytes; UC non-inflamed                       | Colonocytes from human colonic mucosa         | UC non-inflamed
+GSE38713: title patterns
+      21  b#
+       7  b#+
+       7  r#
+       5  b#-
+       2  X#-
+       1  B#+
+  source patterns
+      15  Human colon biopsies from UC patient with active disease (involved mucosa)
+      13  Human colon biopsies from non-inflammatory control
+       8  Human colon biopsies from UC patient in remission (involved mucosa)
+       7  Human colon biopsies from UC patient with active disease (non-involved mucosa)
+    disease extension: Left-sided colitis x19; -- x13; Pancolitis x11
+GSE59071: title patterns
+      74  UC_colon_active_#
+      23  UC_colon_inactive_#
+      11  control_colon_#
+       8  CD_colon_active_#
+  source patterns
+      74  Biopsy from inflamed colonic mucosa of active UC patient
+      23  Biopsy from uninflamed colonic mucosa of inactive UC patient
+      11  Biopsy from normal colonic mucosa of control individual
+       8  Biopsy from inflamed colonic mucosa of active CD patient
+    disease: ulcerative colitis x97; control x11; Crohn's disease x8
+    disease activity: active x82; inactive x23; normal x11
+GSE87466: title patterns
+      51  E#-#
+      25  A#-#
+      10  CO#_#M
+       9  P#-#
+       8  #
+       3  CO#_#V
+       2  S#-#
+  source patterns
+     108  tissue biopsy
+    subject: CO6_670606M x1; 1021 x1; CO10_481222V x1; 1014 x1; CO5_331020M x1; CO9_480129V x1; CO11_480308M x1; ... 108 values
+    diseaseextent: Limited x60; Extensive x27; -- x21
+    disease: Ulcerative Colitis (UC) x87; Normal x21
+
+=== Alzheimer disease
+GSE1297
+    group: Control x9; Moderate x8; Severe x7; Incipient x7
+    braak: 6 x13; 5 x8; 3 x3; 2 x3; 1 x3; 4 x1
+    age: numeric, 65 to 101 (n 31)
+    mmse: numeric, 2 to 30 (n 31)
+    Sex: F x18; M x13
+GSE5281: title patterns
+      23  SFG_affected_#
+      19  VCX_affected_#
+      16  MTG_affected_#
+      13  EC control #
+      13  HIP control #
+      13  PC control #
+      12  MTG control #
+      12  VCX control #
+      11  SFG control #
+      10  EC_affected_#
+      10  HIP_affected_#
+       9  PC_affected_#
+  source patterns
+      23  brain, Entorhinal Cortex
+      23  brain, Superior frontal gyrus
+      19  brain, Primary visual cortex
+      16  brain, Middle temporal gyrus
+      13  brain, hippocampus
+      12  brain, Medial Temporal Gyrus
+      12  brain, Primary Visual Cortex
+      11  brain, Superior Frontal Gyrus
+      10  brain, Hippocampus
+       9  brain, Posterior cingulate cortex
+       7  brain, Posterior cingulate
+       6  brain, Posterior Cingulate
+    Organ Region: Superior Frontal Gyrus x29; Primary Visual Cortex x22; Entorhinal Cortex x21; hippocampus x13; Medial Temporal Gyrus x12; Posterior Singulate x8
+    Developmental Stage: Adult x105
+    Disease State: normal x61; Alzheimer's Disease x44
+    Sex: male x68; female x37
+    Age: 79 years x14; 78 years x9; 80 years x7; 83 years x7; 88 years x6; 82 years x6; 73 years x6; ... 26 values
+    organ region: Medial Temporal Gyrus x16; hippocampus x10; Primary Visual Cortex x9; Posterior cingulate x7; Posterior Cingulate x6; Superior Frontal Gyrus x5; Entorhinal Cortex x2; ... 8 values
+    developmental stage: Adult x56
+    disease state: Alzheimer's Disease x43; normal x13
+    sex: male x35; female x21
+    age: 80 years x5; 79 years x5; 88 years x5; 72 years x5; 85 years x4; 73 years x4; 81 years x4; ... 23 values
+GSE36980: title patterns
+      19  non-AD_TC, biological rep#
+      18  non-AD_FC, biological rep#
+      15  AD_FC, biological rep#
+      10  AD_TC, biological rep#
+      10  non-AD_HI, biological rep#
+       8  AD_HI, biological rep#
+  source patterns
+      19  Temporal cortex of non-AD brain
+      18  Frontal cortex of non-AD brain
+      15  Frontal cortex of AD brain
+      10  Temporal cortex of AD brain
+      10  Hippocampus of of non-AD brain
+       8  Hippocampus of of AD brain
+    tissue: Frontal cortex x33; Temporal cortex x29; Hippocampus x18
+    age: numeric, 54 to 105 (n 80)
+    Sex: F x43; M x37
+GSE48350: title patterns
+      24  SuperiorFrontalGyrus_female_#yrs_indiv#
+      24  SuperiorFrontalGyrus_male_#yrs_indiv#
+      23  PostcentralGyrus_male_#yrs_indiv#
+      22  Hippocampus_male_#yrs_indiv#
+      21  EntorhinalCortex_male_#yrs_indiv#
+      20  PostcentralGyrus_female_#yrs_indiv#
+      19  Hippocampus_female_#yrs_indiv#
+      18  EntorhinalCortex_female_#yrs_indiv#
+      15  post-central gyrus_female_#_AD_#
+      14  superior frontal gyrus_female_#_AD_#
+      10  hippocampus_female_#_AD_#
+      10  post-central gyrus_male_#_AD_#
+       9  hippocampus_male_#_AD_#
+       8  entorhinal cortex_female_#_AD_#
+       7  entorhinal cortex_male_#_AD_#
+       7  superior frontal gyrus_male_#_AD_#
+       1  Hippocampus_male_#yrs_indiv#-#
+       1  Hippocampus_female_#yrs_indiv#-#
+    individual: 12, AA x4; 14, C x4; 15, C x4; 2, C x4; 21, C x4; 28, C x4; 29, C x4; ... 57 values
+    brain region: superior frontal gyrus x69; hippocampus x62; entorhinal cortex x54; postcentral gyrus x43; post-central gyrus x25
+    gender: female x129; male x124
+    age (yrs): numeric, 20 to 99 (n 253)
+    braak stage: VI x23; IV x19; V x15; III x11; V-VI x4; II x3; no info x3; ... 8 values
+    apoe genotype: 3,4 x32; 3,3 x27; 4,4 x18; 2,4 x3
+    mmse: numeric, 0 to 27 (n 60)
+  GSE48350: age by brain region and by presence of a Braak stage (a field only patients have)
+    entorhinal cortex        braak given  n  15; age 76 to 94, median 86; aged 60 or more: 15
+    entorhinal cortex        no braak     n  39; age 20 to 99, median 48; aged 60 or more: 18
+    hippocampus              braak given  n  19; age 60 to 94, median 85; aged 60 or more: 19
+    hippocampus              no braak     n  43; age 20 to 99, median 69; aged 60 or more: 25
+    postcentral gyrus        braak given  n  25; age 60 to 95, median 86; aged 60 or more: 25
+    postcentral gyrus        no braak     n  43; age 20 to 99, median 69; aged 60 or more: 24
+    superior frontal gyrus   braak given  n  21; age 74 to 95, median 88; aged 60 or more: 21
+    superior frontal gyrus   no braak     n  48; age 20 to 99, median 67.5; aged 60 or more: 26
+
+=== end

@@ -1,0 +1,32 @@
+=== 1. sarcopenia RNA-seq count files: layout only
+
+GSE111006: 65222 rows, 41 columns, separator ','
+  first columns: ['', 'Sample 1', 'Sample 2', 'Sample 3', 'Sample 4']   last: ['Sample 39', 'Sample 40']
+  row identifiers (examples): ['ENSG00000000003', 'ENSG00000000005', 'ENSG00000000419', 'ENSG00000000457', 'ENSG00000180910', 'ENSG00000228925', 'ENSG00000254352', 'ENSG00000276552']
+  !Sample_title: [['Sample 1 [hss]', 'Sample 2 [hss]', 'Sample 3 [hss]', 'Sample 4 [hss]']]
+  !Sample_geo_accession: [['GSM3020021', 'GSM3020022', 'GSM3020023', 'GSM3020024']]
+  !Sample_description: [['Sample 1', 'Sample 2', 'Sample 3', 'Sample 4'], ['rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq'], ['Processed data file: allSamplesCounts_htseqcov1_hss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_hss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_hss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_hss_forGEO.csv']]
+
+GSE111010: 65222 rows, 40 columns, separator ','
+  first columns: ['', 'Sample 1', 'Sample 2', 'Sample 3', 'Sample 4']   last: ['Sample 38', 'Sample 39']
+  row identifiers (examples): ['ENSG00000000003', 'ENSG00000000005', 'ENSG00000000419', 'ENSG00000000457', 'ENSG00000180910', 'ENSG00000228925', 'ENSG00000254352', 'ENSG00000276552']
+  !Sample_title: [['Sample 1 [jss]', 'Sample 2 [jss]', 'Sample 3 [jss]', 'Sample 4 [jss]']]
+  !Sample_geo_accession: [['GSM3020155', 'GSM3020156', 'GSM3020157', 'GSM3020158']]
+  !Sample_description: [['Sample 1', 'Sample 2', 'Sample 3', 'Sample 4'], ['rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq'], ['Processed data file: allSamplesCounts_htseqcov1_jss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_jss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_jss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_jss_forGEO.csv']]
+
+GSE111016: 65217 rows, 41 columns, separator ','
+  first columns: ['', 'Sample 1', 'Sample 2', 'Sample 3', 'Sample 4']   last: ['Sample 39', 'Sample 40']
+  row identifiers (examples): ['ENSG00000000003', 'ENSG00000000005', 'ENSG00000000419', 'ENSG00000000457', 'ENSG00000180910', 'ENSG00000228925', 'ENSG00000254352', 'ENSG00000276552']
+  !Sample_title: [['Sample 1 [sss]', 'Sample 2 [sss]', 'Sample 3 [sss]', 'Sample 4 [sss]']]
+  !Sample_geo_accession: [['GSM3020405', 'GSM3020406', 'GSM3020407', 'GSM3020408']]
+  !Sample_description: [['Sample 1', 'Sample 2', 'Sample 3', 'Sample 4'], ['rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq', 'rRNA-depleted RNA-seq'], ['Processed data file: allSamplesCounts_htseqcov1_sss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_sss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_sss_forGEO.csv', 'Processed data file: allSamplesCounts_htseqcov1_sss_forGEO.csv']]
+
+=== 2. platform annotation files
+  GPL96: HTTP 200  https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL96/annot/GPL96.annot.gz
+  GPL570: HTTP 200  https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPLnnn/GPL570/annot/GPL570.annot.gz
+  GPL5175: HTTP 404  https://ftp.ncbi.nlm.nih.gov/geo/platforms/GPL5nnn/GPL5175/annot/GPL5175.annot.gz
+
+=== 3. probe identifiers of the exon-array series (examples)
+  GSE56814: ['2315554', '2315633', '2315674', '2315739', '2315894']
+
+=== end

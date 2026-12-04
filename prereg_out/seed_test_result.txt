@@ -1,0 +1,1 @@
+REPRODUCIBLE: the two processes agree; the patch is kept

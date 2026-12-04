@@ -85,6 +85,11 @@ def solve_rqaoa(
             "backend='numpy' (pre-screen to <=22 qubits)."
         )
     resolved_backend = "cudaq" if (backend in ("auto", "cudaq") and have_cudaq) else "numpy"
+    if resolved_backend == "cudaq":      # the measurement shots follow the seed, so that a run can be repeated exactly
+        import cudaq
+        from .qaoa_cudaq import _ensure_target
+        _ensure_target(cudaq, target)
+        cudaq.set_random_seed(int(seed))
 
     n0 = qubo.n
     # active[i] = original index; substitutions record how eliminated vars map.

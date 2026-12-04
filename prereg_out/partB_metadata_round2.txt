@@ -1,0 +1,145 @@
+=== 1. table size, processing and supplementary files
+
+GSE12021-GPL96_series_matrix.txt.gz: 22283 rows in the expression table
+   processing (27): background corrected signal intensities were determined using the MAS 5.0 software (Affymetrix)
+   processing (4): background corrected signal intensities were determined using the MAS 5.0 software (Affymetrix
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE12nnn/GSE12021/suppl/GSE12021_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA113297
+
+GSE12021-GPL97_series_matrix.txt.gz: 22645 rows in the expression table
+   processing (24): background corrected signal intensities were determined using the MAS 5.0 software (Affymetrix)
+   processing (2): background corrected signal intensities were determined using the MAS 5.0 software (Affymetrix
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE12nnn/GSE12021/suppl/GSE12021_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA113297
+
+GSE55235_series_matrix.txt.gz: 22283 rows in the expression table
+   processing (30): GCOS
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE55nnn/GSE55235/suppl/GSE55235_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA238979
+
+GSE55457_series_matrix.txt.gz: 22283 rows in the expression table
+   processing (33): background corrected signal intensities were determined using the MAS 5.0 software (Affymetrix)
+   processing (33): MAS5.0 signal intensity, ABS_CALL: presence/absence call, DETECTION P-VALUE: significance of 0-hypothesis (not expressed)
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE55nnn/GSE55457/suppl/GSE55457_RAW.tar
+   relation: Affiliated with: GSE55235
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA240150
+
+GSE82107_series_matrix.txt.gz: 54675 rows in the expression table
+   processing (17): The arrays were analyzed using Affymetrix GeneChip Operating Software version 1.4. Array normalization and expression value calculation were performed using DNA-Chip Anal
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE82nnn/GSE82107/suppl/GSE82107_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA324067
+
+GSE6710_series_matrix.txt.gz: 22283 rows in the expression table
+   processing (26): The data were condensed with MAS 5.0 using the Refiner software from Genedata, Basel,
+   processing (26): Switzerland using default settings. The normalization target was set to 500.
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6710/suppl/GSE6710_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA99031
+
+GSE13355_series_matrix.txt.gz: 54675 rows in the expression table
+   processing (180): The raw data from 180 microarrays were processed using the Robust Multichip Average (RMA) method. The expression values in the table were after adjustment of RMA expressi
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE13nnn/GSE13355/suppl/GSE13355_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA109837
+
+GSE14905_series_matrix.txt.gz: 54675 rows in the expression table
+   processing (82): The data were analyzed using ArrayAssist Lite.
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE14nnn/GSE14905/suppl/GSE14905_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA112007
+
+GSE30999_series_matrix.txt.gz: 54675 rows in the expression table
+   processing (170): The data was normalized by GCRMA.
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE30nnn/GSE30999/suppl/GSE30999_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA146177
+
+GSE34248_series_matrix.txt.gz: 54675 rows in the expression table
+   processing (28): Scans were imported into Rosetta Resolver and pre-processed using the 'Resolver Affymetrix Rosetta Intensity Profile Builder (saves reporters)' pipeline
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE34nnn/GSE34248/suppl/GSE34248_RAW.tar
+   relation: SubSeries of: GSE41664
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA149759
+
+GSE41662_series_matrix.txt.gz: 54675 rows in the expression table
+   processing (48): Scans were imported into Rosetta Resolver and pre-processed using the 'Resolver Affymetrix Rosetta Intensity Profile Builder (saves reporters)' pipeline
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE41nnn/GSE41662/suppl/GSE41662_RAW.tar
+   relation: SubSeries of: GSE41664
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA177849
+
+GSE111006_series_matrix.txt.gz: 0 rows in the expression table
+   processing (40): Multiplexed samples were demultiplexed using the Illumina software Casava.
+   processing (40): Reads were aligned to the human genome (hs_GRCh38.p2) using STAR.
+   processing (40): The number of reads mapped within genes was quantified by HTSeq (version HTSeq-0.6.1p1, mode union, strand reverse, quality alignment greater than 10).
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111006/suppl/GSE111006_allSamplesCounts_htseqcov1_hss_forGEO.csv.gz
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111006/suppl/GSE111006_lcpmy1_hss_forGEO.csv.gz
+   relation: SubSeries of: GSE111017
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA435580
+   relation: SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP133296
+
+GSE111010_series_matrix.txt.gz: 0 rows in the expression table
+   processing (39): Multiplexed samples were demultiplexed using the Illumina software Casava.
+   processing (39): Reads were aligned to the human genome (hs_GRCh38.p2) using STAR.
+   processing (39): The number of reads mapped within genes was quantified by HTSeq (version HTSeq-0.6.1p1, mode union, strand reverse, quality alignment greater than 10).
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111010/suppl/GSE111010_allSamplesCounts_htseqcov1_jss_forGEO.csv.gz
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111010/suppl/GSE111010_lcpmy1_jss_forGEO.csv.gz
+   relation: SubSeries of: GSE111017
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA435583
+   relation: SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP133302
+
+GSE111016_series_matrix.txt.gz: 0 rows in the expression table
+   processing (40): Multiplexed samples were demultiplexed using the Illumina software Casava.
+   processing (40): Reads were aligned to the human genome (hs_GRCh38.p2) using STAR.
+   processing (40): The number of reads mapped within genes was quantified by HTSeq (version HTSeq-0.6.1p1, mode union, strand reverse, quality alignment greater than 10).
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111016/suppl/GSE111016_allSamplesCounts_htseqcov1_sss_forGEO.csv.gz
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE111nnn/GSE111016/suppl/GSE111016_lcpmy1_sss_forGEO.csv.gz
+   relation: SubSeries of: GSE111017
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA435592
+   relation: SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP133316
+
+GSE56814_series_matrix.txt.gz: 22011 rows in the expression table
+   processing (73): we used RMA (robust multiarray average) method to normalize the array signals through the Bioconductor’s Oligo package. After normalization of a certain dataset, we perfo
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE56nnn/GSE56814/suppl/GSE56814_RAW.tar
+   relation: SubSeries of: GSE56816
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA244673
+
+GSE56815_series_matrix.txt.gz: 22283 rows in the expression table
+   processing (80): we used RMA (robust multiarray average) method to normalize the array signals and analyzed differential expression analysis through the Altanalyze software.
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE56nnn/GSE56815/suppl/GSE56815_RAW.tar
+   relation: SubSeries of: GSE56816
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA244674
+
+GSE7158_series_matrix.txt.gz: 54675 rows in the expression table
+   processing (26): GCOS 1.2 (GeneChip Operating Software) was used to process the probe-level raw data. We used the RMA (Robust Multiarray Average) algorithm molded in R package to transfor
+   supplementary: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE7nnn/GSE7158/suppl/GSE7158_RAW.tar
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA98159
+
+GSE2208_series_matrix.txt.gz: 8623 rows in the expression table
+   supplementary: 
+   relation: BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA91325
+
+=== 2. osteoarthritis: patient codes in the two Jena records and in the Berlin record
+  GSE12021 OA     10: EB100 EB104 EB140 EB21 EB24 EB54 EB90 EB94 EB97 EB99
+  GSE12021 normal  9: EB125 EB184 EB188 EB228 J12 J19 J2 J6 J7
+  GSE12021 RA     12: EB108 EB110 EB124 EB141 EB20 EB27 EB30 EB35 EB40 EB41 EB56 EB74
+  GSE55457 OA     10: EB100 EB104 EB140 EB21 EB24 EB54 EB90 EB94 EB97 EB99
+  GSE55457 normal 10: EB125 EB184 EB188 EB228 J12 J19 J2 J6 J7 NST1
+  GSE55457 RA     13: EB108 EB109 EB110 EB124 EB141 EB20 EB27 EB30 EB35 EB40 EB41 EB56 EB74
+  GSE55235 OA     10: 1 10 2 3 4 5 6 7 8 9
+  GSE55235 normal 10: 1 10 2 3 4 5 6 7 8 9
+  GSE55235 RA     10: 1 10 2 3 4 5 6 7 8 9
+  shared codes GSE12021 / GSE55457, OA: 10 of 10 and 10
+  shared codes GSE12021 / GSE55457, normal: 9 of 9 and 10
+  shared codes GSE12021 / GSE55457, RA: 12 of 12 and 13
+
+=== 3. psoriasis: lesional / non-lesional and patients who have both
+  GSE6710: lesional 13, non-lesional 13, patients with both 13, titles without an ID 0
+  GSE13355: lesional 58, non-lesional 58, patients with both 58, titles without an ID 0
+  GSE14905: lesional 33, non-lesional 28, patients with both 28, titles without an ID 0
+  GSE30999: lesional 85, non-lesional 85, patients with both 81, titles without an ID 0
+  GSE34248: lesional 14, non-lesional 14, patients with both 14, titles without an ID 0
+  GSE41662: lesional 24, non-lesional 24, patients with both 24, titles without an ID 0
+
+=== 4. bone mineral density: every sample field of GSE2208; example titles of the other series
+  !Sample_title (1 patterns): 19x MCI-#
+  !Sample_description (16 patterns): 19x Keywords = microarray | 19x Keywords = monocyte | 19x Keywords = osteoporosis | 19x Keywords = HDC
+  GSE56814 titles: Monocytes from a postmenopausal high BMD woman (DS09 PostH.CEL) ; Monocytes from a postmenopausal high BMD woman (DS117 PostH.CEL) ; Monocytes from a postmenopausal high BMD woman (DS13 PostH.CEL) ; Monocytes from a postmenopausal high BMD woman (DS22 PostH.CEL) ; Monocytes from a postmenopausal low BMD woman (DS36 PostL.CEL)
+  GSE56815 titles: Monocytes from a postmonopausal high BMD woman (H-GE-01M.CEL) ; Monocytes from a postmonopausal high BMD woman (H-GE-04M.CEL) ; Monocytes from a postmonopausal high BMD woman (H-GE-06M.CEL) ; Monocytes from a postmonopausal high BMD woman (H-GE-07M.CEL) ; Monocytes from a postmonopausal high BMD woman (H-GE-10M.CEL)
+  GSE7158 titles: Monocyte High PBM 1 ; Monocyte High PBM 2 ; Monocyte High PBM 3 ; Monocyte High PBM 4 ; Monocyte High PBM 5
+
+=== end

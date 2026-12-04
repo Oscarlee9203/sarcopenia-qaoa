@@ -1,0 +1,37 @@
+GSE20141 donor codes: 1074, 1271, 1364, 1401, 1647, 2515, 2525, 2829, 3132, 3397, 3543, 3603, 3769, 3790, 3803, 5138, 5220, 5476
+GSE20163 donor codes: 14, 114, 178, 204, 222, 223, 238, 252, 287, 290, 2515, 2525, 2721, 2729, 3059, 4831, 5164
+codes in both: 2515, 2525
+GSE20164 titles: HS1035, HS1037, HS154, HS185, HS214, HS258, HS543B, HS673, HS81A, HS872, HS911
+
+GSE20292, every sample: title, class, same code in a series with a lower accession number
+  1206 SN Cm       control  
+  1364 SN Pm       PD       GSE20141 PD-1364-SNc
+  1401 SN Pf       PD       GSE20141 PD-1401-SNc
+  1647 SN Pf       PD       GSE20141 PD-1647-SNc
+  2515 SN Pf       PD       GSE20141 PD-2515p-SNc; GSE20163 2515_U133A (SN, PD)
+  2525 SN Pf       PD       GSE20141 PD-2525-SNc; GSE20163 2525_U133A (SN, PD)
+  2685 SN Pm       PD       
+  2729 SN Pm       PD       GSE20163 2729_U133A (SN, PD)
+  2829 SN Cf       control  GSE20141 C-2829-SNc
+  2977 SN Pm       PD       
+  3216 SN Cm       control  
+  3236 SN Cm       control  
+  3276 SN Cm       control  
+  3397 SN Cf       control  GSE20141 C-3397-SNc
+  3401 SN Cm       control  
+  3406 SN Cf       control  
+  3543 SN Cf       control  GSE20141 C-3543-SNc
+  5138 SN Pm       PD       GSE20141 PD-5138-SNc
+  5220 SN Cm       control  GSE20141 C-5220-SNc
+  5398 SN Cf       control  
+  5441 SN Pf       PD       
+  5476 SN Pm       PD       GSE20141 PD-5476-SNc
+  5498 SN Cm       control  
+  T55 SN Cm        control  
+  T98 SN Cm        control  
+  3576 SN Cm       control  
+  1134 SN Cm       control  
+  1266 SN Cm       control  
+  3132 SN Cm       control  GSE20141 C-3132p-SNc
+
+GSE20292 after removal of shared codes: PD 3, control 13, removed 13

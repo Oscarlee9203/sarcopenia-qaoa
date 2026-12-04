@@ -1,0 +1,817 @@
+====================================================================================================
+Part B, plan B-1.4   mode: PRETEST   2026-12-04 01:25 (system clock)
+commit d4bd54498aff736ac2ff427daa01c62eb7667e2f   tags at HEAD: prereg-v1-result   tracked files modified: 1
+*** PRETEST: pretend labels in every cohort, discovery cohorts included (balanced against the true labels). Nothing below is a result. ***
+    settings: pretend-label seed 20, pool 24, k 8, RQAOA seeds 2 (cudaq), bootstrap 200, permutations 1000, null panels 200, subsamples 10, enumerated sizes (5,), tasks ['osteoarthritis', 'psoriasis', 'sarcopenia', 'bone mineral density', 'breast cancer response', 'Parkinson disease', 'ulcerative colitis', 'Alzheimer disease']
+====================================================================================================
+
+### 1. Label maps and file layout (annotation only)
+
+osteoarthritis: osteoarthritis against normal synovial membrane
+
+  GSE12021  (GPL96, 31 samples): case 10 (expected 10), control 9 (expected 9), excluded 12 (expected 12), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE55235  (GPL96, 30 samples): case 10 (expected 10), control 10 (expected 10), excluded 10 (expected 10), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE82107  (GPL570, 17 samples): case 10 (expected 10), control 7 (expected 7), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+psoriasis: lesional against non-lesional skin of patients with psoriasis
+
+  GSE6710  (GPL96, 26 samples): case 13 (expected 13), control 13 (expected 13), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 13; with both a case and a control sample 13
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE13355  (GPL570, 180 samples): case 58 (expected 58), control 58 (expected 58), excluded 64 (expected 64), not recognised 0   -> OK
+    patients 58; with both a case and a control sample 58
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE14905  (GPL570, 82 samples): case 33 (expected 33), control 28 (expected 28), excluded 21 (expected 21), not recognised 0   -> OK
+    patients 33; with both a case and a control sample 28
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE30999  (GPL570, 170 samples): case 85 (expected 85), control 85 (expected 85), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 89; with both a case and a control sample 81
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE34248  (GPL570, 28 samples): case 14 (expected 14), control 14 (expected 14), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 14; with both a case and a control sample 14
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE41662  (GPL570, 48 samples): case 24 (expected 24), control 24 (expected 24), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 24; with both a case and a control sample 24
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+sarcopenia: sarcopenia against no sarcopenia, vastus lateralis RNA-seq of older men
+
+  GSE111010  (GPL16791, 39 samples): case 9 (expected 9), control 30 (expected 30), excluded 0 (expected 0), not recognised 0   -> OK
+    count file: 39 sample columns; samples not found among the columns: 0
+
+  GSE111016  (GPL16791, 40 samples): case 20 (expected 20), control 20 (expected 20), excluded 0 (expected 0), not recognised 0   -> OK
+    count file: 40 sample columns; samples not found among the columns: 0
+
+  GSE111006  (GPL16791, 40 samples): case 4 (expected 4), control 36 (expected 36), excluded 0 (expected 0), not recognised 0   -> OK
+    count file: 40 sample columns; samples not found among the columns: 0
+
+bone mineral density: low against high bone mineral density, circulating monocytes
+
+  GSE7158  (GPL570, 26 samples): case 12 (expected 12), control 14 (expected 14), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE56814  (GPL5175, 73 samples): case 31 (expected 31), control 42 (expected 42), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 33475 probes mapped to 22255 gene symbols
+
+  GSE56815  (GPL96, 80 samples): case 40 (expected 40), control 40 (expected 40), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+breast cancer response: pathological complete response against residual disease after neoadjuvant chemotherapy, pre-treatment tumour
+
+  GSE20194  (GPL96, 278 samples): case 50 (expected 50), control 198 (expected 198), excluded 30 (expected 30), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE32646  (GPL570, 115 samples): case 27 (expected 27), control 88 (expected 88), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE41998  (GPL571, 279 samples): case 69 (expected 69), control 184 (expected 184), excluded 26 (expected 26), not recognised 0   -> OK
+    platform annotation: 22277 probes mapped to 13300 gene symbols
+
+  GSE50948  (GPL570, 156 samples): case 53 (expected 53), control 103 (expected 103), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+Parkinson disease: Parkinson's disease against control, post-mortem substantia nigra
+
+  GSE7621  (GPL570, 25 samples): case 16 (expected 16), control 9 (expected 9), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE8397  (GPL96, 47 samples): case 15 (expected 15), control 7 (expected 7), excluded 25 (expected 25), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE20141  (GPL570, 18 samples): case 10 (expected 10), control 8 (expected 8), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE20163  (GPL96, 17 samples): case 6 (expected 6), control 9 (expected 9), excluded 2 (expected 2), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE20164  (GPL96, 11 samples): case 6 (expected 6), control 5 (expected 5), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE20292  (GPL96, 29 samples): case 3 (expected 3), control 13 (expected 13), excluded 13 (expected 13), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE49036  (GPL570, 28 samples): case 15 (expected 15), control 8 (expected 8), excluded 5 (expected 5), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+ulcerative colitis: active ulcerative colitis against control without inflammatory bowel disease, colonic mucosal biopsy
+
+  GSE13367  (GPL570, 56 samples): case 8 (expected 8), control 10 (expected 10), excluded 38 (expected 38), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE38713  (GPL570, 43 samples): case 15 (expected 15), control 13 (expected 13), excluded 15 (expected 15), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE59071  (GPL6244, 116 samples): case 74 (expected 74), control 11 (expected 11), excluded 31 (expected 31), not recognised 0   -> OK
+    platform annotation: 33297 probes mapped to 20359 gene symbols
+
+  GSE87466  (GPL13158, 108 samples): case 87 (expected 87), control 21 (expected 21), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 54715 probes mapped to 21915 gene symbols
+
+Alzheimer disease: Alzheimer's disease against control, post-mortem hippocampus
+
+  GSE1297  (GPL96, 31 samples): case 22 (expected 22), control 9 (expected 9), excluded 0 (expected 0), not recognised 0   -> OK
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE5281  (GPL570, 161 samples): case 10 (expected 10), control 13 (expected 13), excluded 138 (expected 138), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE36980  (GPL6244, 80 samples): case 8 (expected 8), control 10 (expected 10), excluded 62 (expected 62), not recognised 0   -> OK
+    platform annotation: 33297 probes mapped to 20359 gene symbols
+
+  GSE48350  (GPL570, 253 samples): case 19 (expected 19), control 25 (expected 25), excluded 209 (expected 209), not recognised 0   -> OK
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+####################################################################################################
+### osteoarthritis: osteoarthritis against normal synovial membrane
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE12021    45.5%  (log2 scale 44.1%); AUC of the sample median 0.656
+    GSE55235    49.7%  (log2 scale 48.0%); AUC of the sample median 0.740
+    GSE82107    47.7%  (log2 scale 51.5%); AUC of the sample median 0.400
+
+  --- arm: deposited
+    discovery GSE12021: 10 case / 9 control; 13101 genes shared by all cohorts of the task; mean |r| inside the pool 0.54
+      relevance only  BRS3, CAPN9, PPP1R17, PRIM2B, RITA1, SERPINB13, TESK2, WT1
+      QUBO optimum    C17orf62, CPPED1, FSD1, IMPA1, PPP1R17, PRIM2B, SLC28A3
+      greedy mRMR     BRS3, DOT1L, PPP1R17, PRIM2B, RITA1, TESK2, WT1, ZSWIM1
+      LASSO           BRS3, C17orf62, CNNM3, DOT1L, PRIM2B, SLC28A3, TACC3, WT1
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 23.3 s per seed; genes in at least half of the seeds: CPPED1, DOT1L, SLC28A3, FPGT, IMPA1, RITA1, SERPINB13, C17orf62, NAAA, STAC, WT1
+    GSE55235 (10 case / 10 control): relevance only 0.550 [0.296, 0.803] (p 0.3566); QUBO optimum 0.380 [0.156, 0.667]; greedy mRMR 0.480 [0.222, 0.717]; LASSO 0.490 [0.208, 0.733]
+      random 8-gene panels: genome 0.473, pool 0.520 (0.409-0.630); gap +0.047 [-0.123, +0.208];  percentile among pool panels: relevance only 68, QUBO optimum 3, greedy mRMR 34, LASSO 37
+      QUBO optimum minus relevance only -0.170 [-0.374, +0.027] -> inconclusive;  RQAOA 2 seeds: mean 0.485, SD 0.064, range 0.440-0.530; mean minus relevance only -0.065 [-0.339, +0.167] -> inconclusive; median percentile among pool panels 32
+    GSE82107 (10 case / 7 control): relevance only 0.629 [0.283, 0.934] (p 0.2188); QUBO optimum 0.629 [0.278, 0.929]; greedy mRMR 0.571 [0.200, 0.879]; LASSO 0.614 [0.249, 0.939]
+      random 8-gene panels: genome 0.523, pool 0.568 (0.443-0.686); gap +0.045 [-0.157, +0.231];  percentile among pool panels: relevance only 82, QUBO optimum 76, greedy mRMR 56, LASSO 76
+      QUBO optimum minus relevance only +0.000 [-0.273, +0.286] -> inconclusive;  RQAOA 2 seeds: mean 0.693, SD 0.051, range 0.657-0.729; mean minus relevance only +0.064 [-0.179, +0.318] -> inconclusive; median percentile among pool panels 92
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE55235: 5: +0.28
+      GSE82107: 5: -0.08
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.25
+      relevance only  GSE55235 mean 0.560, SD 0.103; GSE82107 mean 0.623, SD 0.086
+      QUBO optimum    GSE55235 mean 0.531, SD 0.139; GSE82107 mean 0.534, SD 0.106
+      greedy mRMR     GSE55235 mean 0.538, SD 0.110; GSE82107 mean 0.613, SD 0.093
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE55235: GSE12021 0.244 / 0.489 / 0.321; GSE82107 0.400 / 0.529 / 0.431
+
+  --- arm: normalised  (decision arm)
+    discovery GSE12021: 10 case / 9 control; 13101 genes shared by all cohorts of the task; mean |r| inside the pool 0.53
+      relevance only  ADAM8, BRS3, C7orf43, CAPN9, KIF23, STAC, TACC3, WT1
+      QUBO optimum    ACAP1, ADAM8, CAPN9, HMP19, ORAI2, SLC28A3, TACC3
+      greedy mRMR     ADAM8, BRS3, C7orf43, CAPN9, HMP19, KIF23, TACC3, WT1
+      LASSO           ADAM8, BRS3, CPPED1, ELMO3, HMP19, KIF23, STAC, WT1
+      RQAOA: 1 of 2 seeds reach the certified optimum; 2 distinct panels; 22.3 s per seed; genes in at least half of the seeds: ACAP1, ADAM8, HMP19, SLC28A3, CAPN9, ORAI2, TACC3, GJC2, NAAA, TOB1
+    GSE55235 (10 case / 10 control): relevance only 0.470 [0.177, 0.720] (p 0.5904); QUBO optimum 0.490 [0.220, 0.719]; greedy mRMR 0.560 [0.250, 0.800]; LASSO 0.500 [0.187, 0.730]
+      random 8-gene panels: genome 0.464, pool 0.465 (0.340-0.620); gap +0.001 [-0.167, +0.177];  percentile among pool panels: relevance only 57, QUBO optimum 64, greedy mRMR 88, LASSO 70
+      QUBO optimum minus relevance only +0.020 [-0.227, +0.229] -> inconclusive;  RQAOA 2 seeds: mean 0.430, SD 0.085, range 0.370-0.490; mean minus relevance only -0.040 [-0.323, +0.185] -> inconclusive; median percentile among pool panels 40
+    GSE82107 (10 case / 7 control): relevance only 0.629 [0.314, 1.000] (p 0.2098); QUBO optimum 0.543 [0.236, 0.815]; greedy mRMR 0.500 [0.196, 0.808]; LASSO 0.629 [0.333, 0.939]
+      random 8-gene panels: genome 0.510, pool 0.637 (0.543-0.744); gap +0.128 [+0.001, +0.258];  percentile among pool panels: relevance only 52, QUBO optimum 9, greedy mRMR 0, LASSO 52
+      QUBO optimum minus relevance only -0.086 [-0.540, +0.350] -> inconclusive;  RQAOA 2 seeds: mean 0.586, SD 0.061, range 0.543-0.629; mean minus relevance only -0.043 [-0.491, +0.389] -> inconclusive; median percentile among pool panels 30
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE55235: 5: -0.07
+      GSE82107: 5: +0.23
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.21
+      relevance only  GSE55235 mean 0.530, SD 0.096; GSE82107 mean 0.623, SD 0.121
+      QUBO optimum    GSE55235 mean 0.476, SD 0.118; GSE82107 mean 0.657, SD 0.135
+      greedy mRMR     GSE55235 mean 0.546, SD 0.091; GSE82107 mean 0.647, SD 0.101
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE55235: GSE12021 0.278 / 0.411 / 0.278; GSE82107 0.443 / 0.614 / 0.518
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE55235: -0.080 [-0.384, +0.140]
+    GSE82107: +0.000 [-0.223, +0.267]
+
+  task-level statistics use: GSE55235   (reported only, fewer than 8 samples in a class: GSE82107)
+  task level, QUBO optimum minus relevance only: +0.020 [-0.227, +0.229] -> inconclusive
+  task level, RQAOA mean minus relevance only: -0.040 [-0.323, +0.185] -> inconclusive
+  task level, RQAOA mean minus QUBO optimum: -0.060 [-0.138, +0.017] -> inconclusive
+
+  (osteoarthritis: 1.6 min)
+
+####################################################################################################
+### psoriasis: lesional against non-lesional skin of patients with psoriasis
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE6710     50.3%  (log2 scale 53.3%); AUC of the sample median 0.515
+    GSE13355    45.2%  (log2 scale 45.2%); AUC of the sample median 0.568
+    GSE14905    43.5%  (log2 scale 43.5%); AUC of the sample median 0.419
+    GSE30999    41.2%  (log2 scale 41.2%); AUC of the sample median 0.489
+    GSE34248    51.2%  (log2 scale 49.3%); AUC of the sample median 0.500
+    GSE41662    47.7%  (log2 scale 46.8%); AUC of the sample median 0.549
+
+  --- arm: deposited
+    discovery GSE6710: 13 case / 13 control; 13101 genes shared by all cohorts of the task; mean |r| inside the pool 0.32
+      relevance only  ERI3, LGALS1, MARK1, MEFV, OPRL1, PTGES3L-AARSD1, RASA2, TMEM92-AS1
+      QUBO optimum    LGALS1, MEFV, OPRL1, PPEF2, RASA2, SNRNP35, TMEM92-AS1
+      greedy mRMR     ERI3, LGALS1, MARK1, MEFV, OPRL1, PTGES3L-AARSD1, RASA2, TMEM92-AS1
+      LASSO           ERI3, KIR2DS2, MEFV, OPRL1, SNRNP35, TCF21, TMEM92-AS1, VANGL1
+      RQAOA: 0 of 2 seeds reach the certified optimum; 1 distinct panels; 22.3 s per seed; genes in at least half of the seeds: ERI3, LGALS1, OPRL1, PTGES3L-AARSD1, RASA2, SNRNP35, TCF21
+    GSE13355 (58 case / 58 control): relevance only 0.488 [0.421, 0.565] (p 0.6244); QUBO optimum 0.509 [0.432, 0.583]; greedy mRMR 0.488 [0.421, 0.565]; LASSO 0.479 [0.383, 0.552]
+      random 8-gene panels: genome 0.491, pool 0.483 (0.437-0.534); gap -0.008 [-0.056, +0.038];  percentile among pool panels: relevance only 60, QUBO optimum 84, greedy mRMR 60, LASSO 45
+      QUBO optimum minus relevance only +0.021 [-0.040, +0.096] -> inconclusive;  RQAOA 2 seeds: mean 0.475, SD 0.000, range 0.475-0.475; mean minus relevance only -0.013 [-0.074, +0.060] -> inconclusive; median percentile among pool panels 42
+    GSE14905 (33 case / 28 control): relevance only 0.421 [0.278, 0.570] (p 0.6733); QUBO optimum 0.406 [0.257, 0.562]; greedy mRMR 0.421 [0.278, 0.570]; LASSO 0.386 [0.259, 0.548]
+      random 8-gene panels: genome 0.485, pool 0.453 (0.382-0.542); gap -0.031 [-0.109, +0.067];  percentile among pool panels: relevance only 28, QUBO optimum 16, greedy mRMR 28, LASSO 7
+      QUBO optimum minus relevance only -0.015 [-0.113, +0.070] -> inconclusive;  RQAOA 2 seeds: mean 0.412, SD 0.000, range 0.412-0.412; mean minus relevance only -0.009 [-0.102, +0.062] -> inconclusive; median percentile among pool panels 18
+    GSE30999 (85 case / 85 control): relevance only 0.467 [0.406, 0.531] (p 0.8202); QUBO optimum 0.462 [0.400, 0.534]; greedy mRMR 0.467 [0.406, 0.531]; LASSO 0.469 [0.406, 0.537]
+      random 8-gene panels: genome 0.494, pool 0.475 (0.443-0.505); gap -0.019 [-0.058, +0.020];  percentile among pool panels: relevance only 32, QUBO optimum 22, greedy mRMR 32, LASSO 34
+      QUBO optimum minus relevance only -0.005 [-0.068, +0.070] -> inconclusive;  RQAOA 2 seeds: mean 0.445, SD 0.000, range 0.445-0.445; mean minus relevance only -0.022 [-0.103, +0.041] -> inconclusive; median percentile among pool panels 7
+    GSE34248 (14 case / 14 control): relevance only 0.378 [0.209, 0.520] (p 0.9421); QUBO optimum 0.332 [0.143, 0.516]; greedy mRMR 0.378 [0.209, 0.520]; LASSO 0.219 [0.076, 0.373]
+      random 8-gene panels: genome 0.513, pool 0.405 (0.270-0.542); gap -0.108 [-0.210, -0.004];  percentile among pool panels: relevance only 41, QUBO optimum 17, greedy mRMR 41, LASSO 0
+      QUBO optimum minus relevance only -0.046 [-0.255, +0.138] -> inconclusive;  RQAOA 2 seeds: mean 0.337, SD 0.000, range 0.337-0.337; mean minus relevance only -0.041 [-0.240, +0.194] -> inconclusive; median percentile among pool panels 18
+    GSE41662 (24 case / 24 control): relevance only 0.483 [0.392, 0.573] (p 0.6573); QUBO optimum 0.491 [0.349, 0.644]; greedy mRMR 0.483 [0.392, 0.573]; LASSO 0.495 [0.392, 0.606]
+      random 8-gene panels: genome 0.487, pool 0.484 (0.411-0.559); gap -0.003 [-0.052, +0.050];  percentile among pool panels: relevance only 49, QUBO optimum 60, greedy mRMR 49, LASSO 60
+      QUBO optimum minus relevance only +0.009 [-0.096, +0.113] -> inconclusive;  RQAOA 2 seeds: mean 0.514, SD 0.000, range 0.514-0.514; mean minus relevance only +0.031 [-0.066, +0.108] -> inconclusive; median percentile among pool panels 78
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE13355: 5: +0.04
+      GSE14905: 5: +0.14
+      GSE30999: 5: +0.10
+      GSE34248: 5: +0.24
+      GSE41662: 5: +0.10
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.34
+      relevance only  GSE13355 mean 0.488, SD 0.037; GSE14905 mean 0.489, SD 0.038; GSE30999 mean 0.493, SD 0.017; GSE34248 mean 0.339, SD 0.076; GSE41662 mean 0.481, SD 0.055
+      QUBO optimum    GSE13355 mean 0.504, SD 0.030; GSE14905 mean 0.461, SD 0.057; GSE30999 mean 0.491, SD 0.040; GSE34248 mean 0.382, SD 0.089; GSE41662 mean 0.444, SD 0.041
+      greedy mRMR     GSE13355 mean 0.486, SD 0.023; GSE14905 mean 0.467, SD 0.045; GSE30999 mean 0.490, SD 0.017; GSE34248 mean 0.326, SD 0.071; GSE41662 mean 0.485, SD 0.052
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE13355: GSE6710 0.473 / 0.373 / 0.492; GSE14905 0.481 / 0.464 / 0.492; GSE30999 0.488 / 0.484 / 0.489; GSE34248 0.286 / 0.342 / 0.450; GSE41662 0.498 / 0.585 / 0.554
+      discovery GSE14905: GSE6710 0.586 / 0.544 / 0.494; GSE13355 0.541 / 0.511 / 0.510; GSE30999 0.552 / 0.598 / 0.546; GSE34248 0.546 / 0.566 / 0.505; GSE41662 0.484 / 0.477 / 0.495
+      discovery GSE30999: GSE6710 0.473 / 0.456 / 0.488; GSE13355 0.472 / 0.457 / 0.494; GSE14905 0.503 / 0.505 / 0.537; GSE34248 0.454 / 0.658 / 0.545; GSE41662 0.498 / 0.535 / 0.495
+      discovery GSE34248: GSE6710 0.450 / 0.467 / 0.558; GSE13355 0.529 / 0.545 / 0.515; GSE14905 0.510 / 0.496 / 0.503; GSE30999 0.508 / 0.495 / 0.493; GSE41662 0.585 / 0.634 / 0.562
+      discovery GSE41662: GSE6710 0.550 / 0.609 / 0.558; GSE13355 0.550 / 0.556 / 0.507; GSE14905 0.460 / 0.457 / 0.491; GSE30999 0.506 / 0.472 / 0.497; GSE34248 0.480 / 0.429 / 0.537
+
+  --- arm: normalised  (decision arm)
+    discovery GSE6710: 13 case / 13 control; 13092 genes shared by all cohorts of the task; mean |r| inside the pool 0.34
+      relevance only  ADCY6, ERI3, MYL6B, OPRL1, PTGES3L-AARSD1, SNRNP35, TMEM92-AS1, VANGL1
+      QUBO optimum    ADCY6, CDH20, MYL6B, OPRL1, OSBPL7, SNRNP35, TCF21
+      greedy mRMR     ADCY6, ERI3, MYL6B, OPRL1, PTGES3L-AARSD1, SNRNP35, TCF21, VANGL1
+      LASSO           ERI3, KIR2DS2, MEFV, OPRL1, OSBPL7, TCF21, TMEM92-AS1, VANGL1
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.7 s per seed; genes in at least half of the seeds: CDH20, MYL6B, OPRL1, OSBPL7, KTN1, LOC101929219, PTGES3L-AARSD1, ERI3, MEFV, TCF21
+    GSE13355 (58 case / 58 control): relevance only 0.496 [0.395, 0.587] (p 0.5085); QUBO optimum 0.458 [0.357, 0.564]; greedy mRMR 0.477 [0.380, 0.548]; LASSO 0.489 [0.379, 0.566]
+      random 8-gene panels: genome 0.502, pool 0.499 (0.460-0.554); gap -0.004 [-0.052, +0.044];  percentile among pool panels: relevance only 48, QUBO optimum 5, greedy mRMR 26, LASSO 40
+      QUBO optimum minus relevance only -0.038 [-0.162, +0.050] -> inconclusive;  RQAOA 2 seeds: mean 0.456, SD 0.009, range 0.450-0.463; mean minus relevance only -0.039 [-0.134, +0.060] -> inconclusive; median percentile among pool panels 5
+    GSE14905 (33 case / 28 control): relevance only 0.418 [0.298, 0.592] (p 0.7542); QUBO optimum 0.513 [0.389, 0.655]; greedy mRMR 0.433 [0.314, 0.595]; LASSO 0.433 [0.323, 0.559]
+      random 8-gene panels: genome 0.500, pool 0.487 (0.397-0.585); gap -0.013 [-0.075, +0.048];  percentile among pool panels: relevance only 12, QUBO optimum 70, greedy mRMR 20, LASSO 20
+      QUBO optimum minus relevance only +0.095 [-0.014, +0.197] -> inconclusive;  RQAOA 2 seeds: mean 0.464, SD 0.018, range 0.451-0.477; mean minus relevance only +0.047 [-0.041, +0.150] -> inconclusive; median percentile among pool panels 44
+    GSE30999 (85 case / 85 control): relevance only 0.480 [0.419, 0.562] (p 0.6793); QUBO optimum 0.490 [0.424, 0.572]; greedy mRMR 0.460 [0.392, 0.536]; LASSO 0.446 [0.374, 0.527]
+      random 8-gene panels: genome 0.500, pool 0.465 (0.430-0.499); gap -0.035 [-0.070, -0.000];  percentile among pool panels: relevance only 72, QUBO optimum 87, greedy mRMR 40, LASSO 22
+      QUBO optimum minus relevance only +0.011 [-0.060, +0.079] -> inconclusive;  RQAOA 2 seeds: mean 0.456, SD 0.007, range 0.451-0.461; mean minus relevance only -0.024 [-0.081, +0.040] -> inconclusive; median percentile among pool panels 37
+    GSE34248 (14 case / 14 control): relevance only 0.352 [0.138, 0.572] (p 0.8751); QUBO optimum 0.444 [0.265, 0.628]; greedy mRMR 0.352 [0.163, 0.571]; LASSO 0.337 [0.122, 0.561]
+      random 8-gene panels: genome 0.512, pool 0.442 (0.311-0.567); gap -0.070 [-0.179, +0.060];  percentile among pool panels: relevance only 14, QUBO optimum 50, greedy mRMR 14, LASSO 9
+      QUBO optimum minus relevance only +0.092 [-0.071, +0.266] -> inconclusive;  RQAOA 2 seeds: mean 0.508, SD 0.061, range 0.464-0.551; mean minus relevance only +0.156 [-0.023, +0.378] -> inconclusive; median percentile among pool panels 71
+    GSE41662 (24 case / 24 control): relevance only 0.429 [0.337, 0.519] (p 0.9311); QUBO optimum 0.526 [0.387, 0.669]; greedy mRMR 0.470 [0.356, 0.575]; LASSO 0.519 [0.385, 0.649]
+      random 8-gene panels: genome 0.494, pool 0.515 (0.439-0.586); gap +0.021 [-0.058, +0.112];  percentile among pool panels: relevance only 4, QUBO optimum 62, greedy mRMR 16, LASSO 55
+      QUBO optimum minus relevance only +0.097 [-0.044, +0.257] -> inconclusive;  RQAOA 2 seeds: mean 0.487, SD 0.045, range 0.455-0.519; mean minus relevance only +0.058 [-0.045, +0.175] -> inconclusive; median percentile among pool panels 36
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE13355: 5: +0.13
+      GSE14905: 5: +0.14
+      GSE30999: 5: +0.12
+      GSE34248: 5: -0.07
+      GSE41662: 5: +0.10
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.39
+      relevance only  GSE13355 mean 0.519, SD 0.027; GSE14905 mean 0.511, SD 0.066; GSE30999 mean 0.473, SD 0.027; GSE34248 mean 0.456, SD 0.089; GSE41662 mean 0.495, SD 0.032
+      QUBO optimum    GSE13355 mean 0.498, SD 0.037; GSE14905 mean 0.481, SD 0.046; GSE30999 mean 0.485, SD 0.037; GSE34248 mean 0.452, SD 0.070; GSE41662 mean 0.511, SD 0.054
+      greedy mRMR     GSE13355 mean 0.511, SD 0.042; GSE14905 mean 0.508, SD 0.071; GSE30999 mean 0.471, SD 0.039; GSE34248 mean 0.439, SD 0.078; GSE41662 mean 0.487, SD 0.050
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE13355: GSE6710 0.420 / 0.533 / 0.520; GSE14905 0.389 / 0.502 / 0.502; GSE30999 0.466 / 0.460 / 0.507; GSE34248 0.577 / 0.510 / 0.465; GSE41662 0.505 / 0.571 / 0.563
+      discovery GSE14905: GSE6710 0.627 / 0.669 / 0.529; GSE13355 0.463 / 0.525 / 0.523; GSE30999 0.538 / 0.531 / 0.538; GSE34248 0.638 / 0.704 / 0.464; GSE41662 0.436 / 0.410 / 0.476
+      discovery GSE30999: GSE6710 0.533 / 0.515 / 0.541; GSE13355 0.503 / 0.494 / 0.519; GSE14905 0.587 / 0.566 / 0.556; GSE34248 0.454 / 0.648 / 0.525; GSE41662 0.450 / 0.455 / 0.455
+      discovery GSE34248: GSE6710 0.438 / 0.491 / 0.547; GSE13355 0.501 / 0.449 / 0.498; GSE14905 0.562 / 0.448 / 0.516; GSE30999 0.494 / 0.559 / 0.520; GSE41662 0.517 / 0.528 / 0.542
+      discovery GSE41662: GSE6710 0.533 / 0.586 / 0.521; GSE13355 0.563 / 0.479 / 0.535; GSE14905 0.490 / 0.391 / 0.449; GSE30999 0.508 / 0.518 / 0.496; GSE34248 0.474 / 0.439 / 0.429
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE13355: +0.008 [-0.074, +0.104]
+    GSE14905: -0.003 [-0.079, +0.078]
+    GSE30999: +0.012 [-0.052, +0.071]
+    GSE34248: -0.026 [-0.281, +0.215]
+    GSE41662: -0.054 [-0.169, +0.047]
+
+  task-level statistics use: GSE13355, GSE14905, GSE30999, GSE34248, GSE41662
+  task level, QUBO optimum minus relevance only: +0.025 [-0.022, +0.076] -> inconclusive
+  task level, RQAOA mean minus relevance only: +0.003 [-0.041, +0.058] -> inconclusive
+  task level, RQAOA mean minus QUBO optimum: -0.021 [-0.059, +0.020] -> inconclusive
+
+  (psoriasis: 1.7 min)
+
+####################################################################################################
+### sarcopenia: sarcopenia against no sarcopenia, vastus lateralis RNA-seq of older men
+  RNA-seq filter: 17943 genes with at least 10 reads in at least half the samples of every cohort
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE111010   65.1%  (log2 scale 65.1%); AUC of the sample median 0.381   FLAGGED
+    GSE111016   47.1%  (log2 scale 47.1%); AUC of the sample median 0.424
+    GSE111006   58.5%  (log2 scale 58.5%); AUC of the sample median 0.486
+
+  --- arm: deposited
+    discovery GSE111010: 9 case / 30 control; 17943 genes shared by all cohorts of the task; mean |r| inside the pool 0.35
+      relevance only  ENSG00000006282, ENSG00000056736, ENSG00000162461, ENSG00000186952, ENSG00000187801, ENSG00000198929, ENSG00000272914, ENSG00000280432
+      QUBO optimum    ENSG00000013573, ENSG00000056736, ENSG00000134121, ENSG00000186952, ENSG00000187801, ENSG00000198929, ENSG00000232000
+      greedy mRMR     ENSG00000006282, ENSG00000013573, ENSG00000056736, ENSG00000162461, ENSG00000186952, ENSG00000187801, ENSG00000198929, ENSG00000232000
+      LASSO           ENSG00000006282, ENSG00000013573, ENSG00000056736, ENSG00000105643, ENSG00000110076, ENSG00000138640, ENSG00000162461, ENSG00000272914
+      RQAOA: 1 of 2 seeds reach the certified optimum; 2 distinct panels; 22.4 s per seed; genes in at least half of the seeds: ENSG00000013573, ENSG00000056736, ENSG00000134121, ENSG00000187801, ENSG00000198929, ENSG00000232000, ENSG00000186952, ENSG00000137752
+    GSE111016 (20 case / 20 control): relevance only 0.510 [0.331, 0.721] (p 0.4705); QUBO optimum 0.530 [0.361, 0.682]; greedy mRMR 0.502 [0.343, 0.694]; LASSO 0.517 [0.353, 0.705]
+      random 8-gene panels: genome 0.536, pool 0.521 (0.410-0.620); gap -0.015 [-0.097, +0.092];  percentile among pool panels: relevance only 44, QUBO optimum 48, greedy mRMR 36, LASSO 47
+      QUBO optimum minus relevance only +0.020 [-0.141, +0.205] -> inconclusive;  RQAOA 2 seeds: mean 0.526, SD 0.005, range 0.522-0.530; mean minus relevance only +0.016 [-0.163, +0.197] -> inconclusive; median percentile among pool panels 46
+    GSE111006 (4 case / 36 control): relevance only 0.431 [0.000, 0.839] (p 0.6613); QUBO optimum 0.340 [0.028, 0.596]; greedy mRMR 0.347 [0.028, 0.779]; LASSO 0.333 [0.000, 0.762]
+      random 8-gene panels: genome 0.493, pool 0.433 (0.285-0.660); gap -0.061 [-0.352, +0.094];  percentile among pool panels: relevance only 60, QUBO optimum 24, greedy mRMR 24, LASSO 16
+      QUBO optimum minus relevance only -0.090 [-0.315, +0.108] -> inconclusive;  RQAOA 2 seeds: mean 0.340, SD 0.000, range 0.340-0.340; mean minus relevance only -0.090 [-0.311, +0.109] -> inconclusive; median percentile among pool panels 24
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE111016: 5: +0.11
+      GSE111006: 5: +0.07
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.25
+      relevance only  GSE111016 mean 0.584, SD 0.063; GSE111006 mean 0.440, SD 0.143
+      QUBO optimum    GSE111016 mean 0.583, SD 0.064; GSE111006 mean 0.509, SD 0.115
+      greedy mRMR     GSE111016 mean 0.591, SD 0.082; GSE111006 mean 0.412, SD 0.090
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE111016: GSE111010 0.533 / 0.663 / 0.598; GSE111006 0.583 / 0.625 / 0.424
+
+  --- arm: normalised  (decision arm)
+    discovery GSE111010: 9 case / 30 control; 17941 genes shared by all cohorts of the task; mean |r| inside the pool 0.45
+      relevance only  ENSG00000006282, ENSG00000124104, ENSG00000157184, ENSG00000162144, ENSG00000162461, ENSG00000171503, ENSG00000186952, ENSG00000271380
+      QUBO optimum    ENSG00000105643, ENSG00000124104, ENSG00000130766, ENSG00000162144, ENSG00000171503, ENSG00000186952, ENSG00000232380
+      greedy mRMR     ENSG00000006282, ENSG00000124104, ENSG00000157184, ENSG00000162144, ENSG00000162461, ENSG00000171503, ENSG00000186952, ENSG00000271380
+      LASSO           ENSG00000006282, ENSG00000065833, ENSG00000105643, ENSG00000124104, ENSG00000162144, ENSG00000162461, ENSG00000232380, ENSG00000271380
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 21.8 s per seed; genes in at least half of the seeds: ENSG00000124104, ENSG00000130766, ENSG00000162144, ENSG00000168907, ENSG00000232380, ENSG00000105643, ENSG00000186952, ENSG00000065833, ENSG00000148377
+    GSE111016 (20 case / 20 control): relevance only 0.515 [0.336, 0.714] (p 0.4376); QUBO optimum 0.380 [0.229, 0.588]; greedy mRMR 0.515 [0.336, 0.714]; LASSO 0.367 [0.202, 0.569]
+      random 8-gene panels: genome 0.541, pool 0.578 (0.402-0.730); gap +0.037 [-0.069, +0.151];  percentile among pool panels: relevance only 26, QUBO optimum 6, greedy mRMR 26, LASSO 2
+      QUBO optimum minus relevance only -0.135 [-0.305, +0.050] -> inconclusive;  RQAOA 2 seeds: mean 0.339, SD 0.055, range 0.300-0.378; mean minus relevance only -0.176 [-0.356, +0.019] -> inconclusive; median percentile among pool panels 2
+    GSE111006 (4 case / 36 control): relevance only 0.410 [0.171, 0.698] (p 0.7153); QUBO optimum 0.521 [0.197, 0.770]; greedy mRMR 0.410 [0.171, 0.698]; LASSO 0.632 [0.410, 0.892]
+      random 8-gene panels: genome 0.531, pool 0.500 (0.325-0.688); gap -0.031 [-0.198, +0.120];  percentile among pool panels: relevance only 26, QUBO optimum 61, greedy mRMR 26, LASSO 86
+      QUBO optimum minus relevance only +0.111 [-0.145, +0.379] -> inconclusive;  RQAOA 2 seeds: mean 0.604, SD 0.069, range 0.556-0.653; mean minus relevance only +0.194 [-0.026, +0.443] -> inconclusive; median percentile among pool panels 82
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE111016: 5: +0.19
+      GSE111006: 5: -0.24
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.36
+      relevance only  GSE111016 mean 0.562, SD 0.087; GSE111006 mean 0.487, SD 0.127
+      QUBO optimum    GSE111016 mean 0.555, SD 0.088; GSE111006 mean 0.392, SD 0.078
+      greedy mRMR     GSE111016 mean 0.554, SD 0.084; GSE111006 mean 0.456, SD 0.127
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE111016: GSE111010 0.604 / 0.607 / 0.642; GSE111006 0.299 / 0.347 / 0.383
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE111016: +0.005 [-0.170, +0.230]
+    GSE111006: -0.021 [-0.277, +0.325]
+
+  task-level statistics use: GSE111016   (reported only, fewer than 8 samples in a class: GSE111006)
+  task level, QUBO optimum minus relevance only: -0.135 [-0.305, +0.050] -> inconclusive
+  task level, RQAOA mean minus relevance only: -0.176 [-0.356, +0.019] -> inconclusive
+  task level, RQAOA mean minus QUBO optimum: -0.041 [-0.125, +0.042] -> inconclusive
+
+  (sarcopenia: 1.6 min)
+
+####################################################################################################
+### bone mineral density: low against high bone mineral density, circulating monocytes
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE7158     49.0%  (log2 scale 48.7%); AUC of the sample median 0.512
+    GSE56814    39.9%  (log2 scale 39.9%); AUC of the sample median 0.527
+    GSE56815    43.3%  (log2 scale 43.3%); AUC of the sample median 0.584
+
+  --- arm: deposited
+    discovery GSE7158: 12 case / 14 control; 11070 genes shared by all cohorts of the task; mean |r| inside the pool 0.32
+      relevance only  ACTL7B, DOK5, FBXO31, FOXC2, HOXA1, MKI67, RFX1, TLX2
+      QUBO optimum    CHI3L1, FBXO31, FOXC2, KLF15, MMP27, RFX1, TLX2
+      greedy mRMR     DIRAS3, DOK5, FBXO31, FOXC2, HOXA1, MKI67, RFX1, TLX2
+      LASSO           ACTL7B, CHI3L1, DOK5, FOXC2, KCNN3, MAPK10, PDE9A, TLX2
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 23.0 s per seed; genes in at least half of the seeds: FBXO31, FOXC2, RFX1, DOK5, MAPK10, MMP27, PDE9A, CHI3L1, HOXA1, MKI67, TLX2
+    GSE56814 (31 case / 42 control): relevance only 0.604 [0.479, 0.742] (p 0.0679); QUBO optimum 0.599 [0.471, 0.731]; greedy mRMR 0.610 [0.493, 0.747]; LASSO 0.502 [0.374, 0.637]
+      random 8-gene panels: genome 0.495, pool 0.551 (0.492-0.605); gap +0.055 [-0.015, +0.145];  percentile among pool panels: relevance only 94, QUBO optimum 94, greedy mRMR 96, LASSO 8
+      QUBO optimum minus relevance only -0.005 [-0.128, +0.126] -> inconclusive;  RQAOA 2 seeds: mean 0.531, SD 0.075, range 0.478-0.584; mean minus relevance only -0.073 [-0.150, +0.013] -> inconclusive; median percentile among pool panels 46
+    GSE56815 (40 case / 40 control): relevance only 0.463 [0.346, 0.587] (p 0.7063); QUBO optimum 0.495 [0.385, 0.621]; greedy mRMR 0.455 [0.353, 0.585]; LASSO 0.547 [0.431, 0.667]
+      random 8-gene panels: genome 0.499, pool 0.480 (0.409-0.547); gap -0.019 [-0.068, +0.041];  percentile among pool panels: relevance only 36, QUBO optimum 61, greedy mRMR 28, LASSO 95
+      QUBO optimum minus relevance only +0.032 [-0.068, +0.137] -> inconclusive;  RQAOA 2 seeds: mean 0.499, SD 0.006, range 0.495-0.504; mean minus relevance only +0.037 [-0.073, +0.141] -> inconclusive; median percentile among pool panels 65
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE56814: 5: -0.27
+      GSE56815: 5: +0.09
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.28
+      relevance only  GSE56814 mean 0.495, SD 0.073; GSE56815 mean 0.468, SD 0.035
+      QUBO optimum    GSE56814 mean 0.544, SD 0.075; GSE56815 mean 0.466, SD 0.054
+      greedy mRMR     GSE56814 mean 0.485, SD 0.072; GSE56815 mean 0.446, SD 0.060
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE56814: GSE7158 0.482 / 0.518 / 0.483; GSE56815 0.509 / 0.568 / 0.510
+      discovery GSE56815: GSE7158 0.464 / 0.542 / 0.534; GSE56814 0.548 / 0.529 / 0.517
+
+  --- arm: normalised  (decision arm)
+    discovery GSE7158: 12 case / 14 control; 11070 genes shared by all cohorts of the task; mean |r| inside the pool 0.35
+      relevance only  ACTL7B, BRCC3, DGKQ, FOXC2, HOXA1, MAP9, MC2R, SEH1L
+      QUBO optimum    BRCC3, FOXC2, MAP9, MKI67, TNS4, WDR76, ZNF473
+      greedy mRMR     ACTL7B, BRCC3, COX11, DGKQ, HOXA1, MAP9, MC2R, MKI67
+      LASSO           ACTL7B, BRCC3, GRK6, MAP9, MC2R, PSKH1, WDR76, XAB2
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.0 s per seed; genes in at least half of the seeds: COX11, FOXC2, MAPK10, MKI67, BRCC3, TNS4, ZNF473, EGLN1, PSKH1, WDR76
+    GSE56814 (31 case / 42 control): relevance only 0.492 [0.367, 0.644] (p 0.5774); QUBO optimum 0.533 [0.404, 0.669]; greedy mRMR 0.558 [0.422, 0.709]; LASSO 0.482 [0.345, 0.637]
+      random 8-gene panels: genome 0.496, pool 0.489 (0.418-0.551); gap -0.007 [-0.084, +0.090];  percentile among pool panels: relevance only 50, QUBO optimum 84, greedy mRMR 96, LASSO 42
+      QUBO optimum minus relevance only +0.041 [-0.047, +0.116] -> inconclusive;  RQAOA 2 seeds: mean 0.517, SD 0.012, range 0.508-0.525; mean minus relevance only +0.025 [-0.092, +0.126] -> inconclusive; median percentile among pool panels 73
+    GSE56815 (40 case / 40 control): relevance only 0.458 [0.335, 0.577] (p 0.7393); QUBO optimum 0.555 [0.443, 0.689]; greedy mRMR 0.470 [0.333, 0.592]; LASSO 0.451 [0.320, 0.573]
+      random 8-gene panels: genome 0.498, pool 0.478 (0.436-0.530); gap -0.019 [-0.106, +0.060];  percentile among pool panels: relevance only 24, QUBO optimum 100, greedy mRMR 44, LASSO 18
+      QUBO optimum minus relevance only +0.097 [-0.029, +0.230] -> inconclusive;  RQAOA 2 seeds: mean 0.525, SD 0.008, range 0.519-0.531; mean minus relevance only +0.067 [-0.042, +0.186] -> inconclusive; median percentile among pool panels 88
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE56814: 5: -0.08
+      GSE56815: 5: -0.15
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.27
+      relevance only  GSE56814 mean 0.519, SD 0.042; GSE56815 mean 0.490, SD 0.036
+      QUBO optimum    GSE56814 mean 0.463, SD 0.065; GSE56815 mean 0.492, SD 0.041
+      greedy mRMR     GSE56814 mean 0.511, SD 0.044; GSE56815 mean 0.491, SD 0.058
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE56814: GSE7158 0.512 / 0.607 / 0.546; GSE56815 0.511 / 0.475 / 0.477
+      discovery GSE56815: GSE7158 0.440 / 0.411 / 0.474; GSE56814 0.534 / 0.511 / 0.499
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE56814: -0.112 [-0.223, +0.004]
+    GSE56815: -0.004 [-0.171, +0.131]
+
+  task-level statistics use: GSE56814, GSE56815
+  task level, QUBO optimum minus relevance only: +0.070 [-0.007, +0.152] -> inconclusive
+  task level, RQAOA mean minus relevance only: +0.047 [-0.034, +0.123] -> inconclusive
+  task level, RQAOA mean minus QUBO optimum: -0.024 [-0.095, +0.045] -> inconclusive
+
+  (bone mineral density: 1.6 min)
+
+####################################################################################################
+### breast cancer response: pathological complete response against residual disease after neoadjuvant chemotherapy, pre-treatment tumour
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE20194    44.2%  (log2 scale 44.2%); AUC of the sample median 0.536
+    GSE32646    51.1%  (log2 scale 51.1%); AUC of the sample median 0.475
+    GSE41998    47.6%  (log2 scale 47.6%); AUC of the sample median 0.471
+    GSE50948    47.1%  (log2 scale 47.1%); AUC of the sample median 0.460
+
+  --- arm: deposited
+    discovery GSE20194: 50 case / 198 control; 13101 genes shared by all cohorts of the task; mean |r| inside the pool 0.13
+      relevance only  IMPA1, LYZ, NME7, PLD3, PLEKHF1, SEMA4G, SPI1, ZNF668
+      QUBO optimum    CXCL13, DHX58, IMPA1, MRPL46, PLD3, PTENP1, SPI1, ZNF668
+      greedy mRMR     DHX58, IMPA1, NME7, PLD3, PLEKHF1, SEMA4G, SPI1, ZNF668
+      LASSO           CGA, CXCL13, CYP1B1, DHX58, FABP3, KLHDC10, PLD3, PTENP1
+      RQAOA: 1 of 2 seeds reach the certified optimum; 2 distinct panels; 22.9 s per seed; genes in at least half of the seeds: DHX58, IMPA1, MRPL46, PLD3, PTENP1, SPI1, ZNF668, CYP1B1, CXCL13
+    GSE32646 (27 case / 88 control): relevance only 0.511 [0.391, 0.659] (p 0.4476); QUBO optimum 0.505 [0.380, 0.640]; greedy mRMR 0.566 [0.449, 0.707]; LASSO 0.417 [0.289, 0.548]
+      random 8-gene panels: genome 0.493, pool 0.479 (0.411-0.550); gap -0.014 [-0.089, +0.061];  percentile among pool panels: relevance only 78, QUBO optimum 73, greedy mRMR 98, LASSO 7
+      QUBO optimum minus relevance only -0.006 [-0.132, +0.142] -> inconclusive;  RQAOA 2 seeds: mean 0.512, SD 0.010, range 0.505-0.519; mean minus relevance only +0.001 [-0.109, +0.141] -> inconclusive; median percentile among pool panels 78
+    GSE41998 (69 case / 184 control): relevance only 0.488 [0.410, 0.571] (p 0.6104); QUBO optimum 0.532 [0.454, 0.616]; greedy mRMR 0.488 [0.410, 0.565]; LASSO 0.546 [0.474, 0.630]
+      random 8-gene panels: genome 0.505, pool 0.510 (0.468-0.551); gap +0.005 [-0.046, +0.052];  percentile among pool panels: relevance only 20, QUBO optimum 74, greedy mRMR 20, LASSO 93
+      QUBO optimum minus relevance only +0.043 [-0.031, +0.118] -> inconclusive;  RQAOA 2 seeds: mean 0.530, SD 0.002, range 0.529-0.532; mean minus relevance only +0.042 [-0.037, +0.117] -> inconclusive; median percentile among pool panels 72
+    GSE50948 (53 case / 103 control): relevance only 0.518 [0.415, 0.617] (p 0.3367); QUBO optimum 0.551 [0.463, 0.643]; greedy mRMR 0.604 [0.507, 0.693]; LASSO 0.507 [0.413, 0.616]
+      random 8-gene panels: genome 0.493, pool 0.499 (0.442-0.563); gap +0.006 [-0.061, +0.057];  percentile among pool panels: relevance only 72, QUBO optimum 91, greedy mRMR 100, LASSO 58
+      QUBO optimum minus relevance only +0.033 [-0.064, +0.133] -> inconclusive;  RQAOA 2 seeds: mean 0.545, SD 0.007, range 0.540-0.551; mean minus relevance only +0.028 [-0.069, +0.128] -> inconclusive; median percentile among pool panels 89
+    enumeration of 42,504 panels (0.1 min): Spearman(energy, external AUC) within panel size
+      GSE32646: 5: -0.16
+      GSE41998: 5: -0.11
+      GSE50948: 5: -0.41
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.54
+      relevance only  GSE32646 mean 0.497, SD 0.025; GSE41998 mean 0.511, SD 0.015; GSE50948 mean 0.517, SD 0.033
+      QUBO optimum    GSE32646 mean 0.489, SD 0.043; GSE41998 mean 0.517, SD 0.013; GSE50948 mean 0.508, SD 0.031
+      greedy mRMR     GSE32646 mean 0.494, SD 0.040; GSE41998 mean 0.509, SD 0.018; GSE50948 mean 0.517, SD 0.038
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE32646: GSE20194 0.503 / 0.431 / 0.484; GSE41998 0.410 / 0.479 / 0.460; GSE50948 0.457 / 0.456 / 0.456
+      discovery GSE41998: GSE20194 0.543 / 0.511 / 0.508; GSE32646 0.479 / 0.548 / 0.526; GSE50948 0.524 / 0.549 / 0.498
+      discovery GSE50948: GSE20194 0.424 / 0.480 / 0.459; GSE32646 0.521 / 0.509 / 0.504; GSE41998 0.400 / 0.398 / 0.413
+
+  --- arm: normalised  (decision arm)
+    discovery GSE20194: 50 case / 198 control; 13101 genes shared by all cohorts of the task; mean |r| inside the pool 0.13
+      relevance only  DLEU1, GPR143, MUSK, RANBP3, SLC17A2, SPI1, TDGF1P3, TNNC1
+      QUBO optimum    DLEU1, GPR143, KCNC1, MUSK, SLC17A2, SPI1, TDGF1P3, TNNC1
+      greedy mRMR     DLEU1, GPR143, MUSK, RANBP3, SLC17A2, SPI1, TDGF1P3, TNNC1
+      LASSO           CGA, CXCL13, CYP1B1, KCNC1, PLD3, PTENP1, SEMA4G, SLC17A2
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.1 s per seed; genes in at least half of the seeds: KCNC1, SLC17A2, TDGF1P3, TNNC1, DLEU1, GPR143, PTENP1, SDC2, ADGRA3, CXCL13, FABP3
+    GSE32646 (27 case / 88 control): relevance only 0.509 [0.388, 0.627] (p 0.4446); QUBO optimum 0.495 [0.369, 0.635]; greedy mRMR 0.509 [0.388, 0.627]; LASSO 0.480 [0.370, 0.591]
+      random 8-gene panels: genome 0.493, pool 0.481 (0.418-0.533); gap -0.012 [-0.085, +0.046];  percentile among pool panels: relevance only 80, QUBO optimum 64, greedy mRMR 80, LASSO 50
+      QUBO optimum minus relevance only -0.014 [-0.080, +0.049] -> inconclusive;  RQAOA 2 seeds: mean 0.467, SD 0.028, range 0.447-0.487; mean minus relevance only -0.042 [-0.135, +0.063] -> inconclusive; median percentile among pool panels 38
+    GSE41998 (69 case / 184 control): relevance only 0.496 [0.429, 0.590] (p 0.5345); QUBO optimum 0.505 [0.439, 0.602]; greedy mRMR 0.496 [0.429, 0.590]; LASSO 0.513 [0.429, 0.607]
+      random 8-gene panels: genome 0.504, pool 0.494 (0.455-0.536); gap -0.010 [-0.054, +0.043];  percentile among pool panels: relevance only 56, QUBO optimum 70, greedy mRMR 56, LASSO 81
+      QUBO optimum minus relevance only +0.009 [-0.020, +0.045] -> equivalent within 0.05;  RQAOA 2 seeds: mean 0.499, SD 0.013, range 0.489-0.508; mean minus relevance only +0.002 [-0.049, +0.068] -> inconclusive; median percentile among pool panels 58
+    GSE50948 (53 case / 103 control): relevance only 0.448 [0.328, 0.527] (p 0.8581); QUBO optimum 0.451 [0.343, 0.542]; greedy mRMR 0.448 [0.328, 0.527]; LASSO 0.506 [0.397, 0.601]
+      random 8-gene panels: genome 0.492, pool 0.479 (0.427-0.530); gap -0.013 [-0.077, +0.039];  percentile among pool panels: relevance only 19, QUBO optimum 22, greedy mRMR 19, LASSO 79
+      QUBO optimum minus relevance only +0.003 [-0.043, +0.044] -> equivalent within 0.05;  RQAOA 2 seeds: mean 0.452, SD 0.023, range 0.435-0.468; mean minus relevance only +0.003 [-0.083, +0.098] -> inconclusive; median percentile among pool panels 27
+    enumeration of 42,504 panels (0.1 min): Spearman(energy, external AUC) within panel size
+      GSE32646: 5: -0.07
+      GSE41998: 5: -0.08
+      GSE50948: 5: +0.03
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.58
+      relevance only  GSE32646 mean 0.482, SD 0.038; GSE41998 mean 0.505, SD 0.019; GSE50948 mean 0.469, SD 0.039
+      QUBO optimum    GSE32646 mean 0.476, SD 0.042; GSE41998 mean 0.504, SD 0.014; GSE50948 mean 0.482, SD 0.033
+      greedy mRMR     GSE32646 mean 0.484, SD 0.039; GSE41998 mean 0.505, SD 0.023; GSE50948 mean 0.471, SD 0.037
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE32646: GSE20194 0.534 / 0.527 / 0.477; GSE41998 0.452 / 0.442 / 0.453; GSE50948 0.433 / 0.407 / 0.451
+      discovery GSE41998: GSE20194 0.528 / 0.540 / 0.507; GSE32646 0.480 / 0.471 / 0.497; GSE50948 0.521 / 0.539 / 0.490
+      discovery GSE50948: GSE20194 0.461 / 0.512 / 0.485; GSE32646 0.614 / 0.592 / 0.503; GSE41998 0.443 / 0.427 / 0.426
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE32646: -0.002 [-0.142, +0.159]
+    GSE41998: +0.008 [-0.058, +0.096]
+    GSE50948: -0.069 [-0.203, +0.046]
+
+  task-level statistics use: GSE32646, GSE41998, GSE50948
+  task level, QUBO optimum minus relevance only: +0.002 [-0.021, +0.028] -> equivalent within 0.05
+  task level, RQAOA mean minus relevance only: -0.007 [-0.047, +0.037] -> equivalent within 0.05
+  task level, RQAOA mean minus QUBO optimum: -0.009 [-0.050, +0.030] -> equivalent within 0.05
+
+  (breast cancer response: 1.9 min)
+
+####################################################################################################
+### Parkinson disease: Parkinson's disease against control, post-mortem substantia nigra
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE7621     52.1%  (log2 scale 51.3%); AUC of the sample median 0.549
+    GSE8397     52.4%  (log2 scale 52.4%); AUC of the sample median 0.467
+    GSE20141    44.2%  (log2 scale 46.8%); AUC of the sample median 0.675
+    GSE20163    44.5%  (log2 scale 44.2%); AUC of the sample median 0.574
+    GSE20164    59.2%  (log2 scale 58.6%); AUC of the sample median 0.067
+    GSE20292   100.0%  (log2 scale 99.9%); AUC of the sample median 0.308   FLAGGED
+    GSE49036    51.7%  (log2 scale 51.7%); AUC of the sample median 0.467
+
+  --- arm: deposited
+    discovery GSE7621: 16 case / 9 control; 13055 genes shared by all cohorts of the task; mean |r| inside the pool 0.37
+      relevance only  FUT1, GPR6, JAG1, MUTYH, NT5M, SPI1, STX2, VGLL1
+      QUBO optimum    CAPN11, ERVMER34-1, HLA-DQA1, JAG1, MYH1, STX2, VGLL1
+      greedy mRMR     FUT1, GPR6, JAG1, MUTYH, NT5M, SPI1, STX2, VGLL1
+      LASSO           EFCAB1, FUT1, GPR6, MUTYH, NT5M, PDPK1, TFDP1, VGLL1
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.4 s per seed; genes in at least half of the seeds: CAPN11, EFCAB2, JAG1, MYH1, PEX7, SPI1, HLA-DQA1, RPGRIP1L
+    GSE8397 (15 case / 7 control): relevance only 0.457 [0.212, 0.706] (p 0.6503); QUBO optimum 0.571 [0.333, 0.792]; greedy mRMR 0.457 [0.212, 0.706]; LASSO 0.533 [0.273, 0.778]
+      random 8-gene panels: genome 0.497, pool 0.553 (0.447-0.686); gap +0.056 [-0.059, +0.151];  percentile among pool panels: relevance only 8, QUBO optimum 66, greedy mRMR 8, LASSO 44
+      QUBO optimum minus relevance only +0.114 [-0.053, +0.292] -> inconclusive;  RQAOA 2 seeds: mean 0.586, SD 0.020, range 0.571-0.600; mean minus relevance only +0.129 [-0.380, +0.530] -> inconclusive; median percentile among pool panels 74
+    GSE20141 (10 case / 8 control): relevance only 0.600 [0.292, 0.845] (p 0.2607); QUBO optimum 0.675 [0.412, 0.925]; greedy mRMR 0.600 [0.292, 0.845]; LASSO 0.650 [0.333, 0.875]
+      random 8-gene panels: genome 0.523, pool 0.663 (0.462-0.863); gap +0.139 [-0.003, +0.253];  percentile among pool panels: relevance only 34, QUBO optimum 60, greedy mRMR 34, LASSO 50
+      QUBO optimum minus relevance only +0.075 [-0.278, +0.473] -> inconclusive;  RQAOA 2 seeds: mean 0.719, SD 0.044, range 0.688-0.750; mean minus relevance only +0.119 [-0.322, +0.559] -> inconclusive; median percentile among pool panels 69
+    GSE20163 (6 case / 9 control): relevance only 0.481 [0.160, 0.819] (p 0.5904); QUBO optimum 0.352 [0.106, 0.732]; greedy mRMR 0.481 [0.160, 0.819]; LASSO 0.556 [0.259, 0.885]
+      random 8-gene panels: genome 0.496, pool 0.359 (0.184-0.537); gap -0.137 [-0.280, +0.073];  percentile among pool panels: relevance only 90, QUBO optimum 48, greedy mRMR 90, LASSO 96
+      QUBO optimum minus relevance only -0.130 [-0.472, +0.186] -> inconclusive;  RQAOA 2 seeds: mean 0.167, SD 0.000, range 0.167-0.167; mean minus relevance only -0.315 [-0.643, -0.046] -> lower; median percentile among pool panels 8
+    GSE20164 (6 case / 5 control): relevance only 0.800 [0.464, 1.000] (p 0.0629); QUBO optimum 0.633 [0.233, 1.000]; greedy mRMR 0.800 [0.464, 1.000]; LASSO 0.733 [0.333, 0.964]
+      random 8-gene panels: genome 0.495, pool 0.639 (0.400-0.833); gap +0.143 [+0.011, +0.259];  percentile among pool panels: relevance only 94, QUBO optimum 54, greedy mRMR 94, LASSO 82
+      QUBO optimum minus relevance only -0.167 [-0.600, +0.300] -> inconclusive;  RQAOA 2 seeds: mean 0.517, SD 0.024, range 0.500-0.533; mean minus relevance only -0.283 [-0.667, +0.300] -> inconclusive; median percentile among pool panels 23
+    GSE20292 (3 case / 13 control): relevance only 0.308 [0.052, 0.709] (p 0.8661); QUBO optimum 0.821 [0.400, 1.000]; greedy mRMR 0.308 [0.052, 0.709]; LASSO 0.385 [0.167, 0.688]
+      random 8-gene panels: genome 0.543, pool 0.591 (0.103-0.897); gap +0.048 [-0.143, +0.159];  percentile among pool panels: relevance only 24, QUBO optimum 76, greedy mRMR 24, LASSO 26
+      QUBO optimum minus relevance only +0.513 [+0.133, +0.820] -> higher;  RQAOA 2 seeds: mean 0.667, SD 0.000, range 0.667-0.667; mean minus relevance only +0.359 [-0.082, +0.689] -> inconclusive; median percentile among pool panels 44
+    GSE49036 (15 case / 8 control): relevance only 0.583 [0.303, 0.834] (p 0.2717); QUBO optimum 0.433 [0.158, 0.696]; greedy mRMR 0.583 [0.303, 0.834]; LASSO 0.583 [0.274, 0.834]
+      random 8-gene panels: genome 0.528, pool 0.468 (0.325-0.617); gap -0.060 [-0.264, +0.109];  percentile among pool panels: relevance only 92, QUBO optimum 34, greedy mRMR 92, LASSO 92
+      QUBO optimum minus relevance only -0.150 [-0.367, +0.072] -> inconclusive;  RQAOA 2 seeds: mean 0.358, SD 0.012, range 0.350-0.367; mean minus relevance only -0.225 [-0.500, +0.124] -> inconclusive; median percentile among pool panels 10
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE8397: 5: +0.16
+      GSE20141: 5: -0.18
+      GSE20163: 5: -0.05
+      GSE20164: 5: +0.03
+      GSE20292: 5: +0.19
+      GSE49036: 5: +0.05
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.26
+      relevance only  GSE8397 mean 0.441, SD 0.083; GSE20141 mean 0.603, SD 0.113; GSE20163 mean 0.413, SD 0.136; GSE20164 mean 0.600, SD 0.123; GSE20292 mean 0.474, SD 0.302; GSE49036 mean 0.478, SD 0.126
+      QUBO optimum    GSE8397 mean 0.424, SD 0.115; GSE20141 mean 0.523, SD 0.134; GSE20163 mean 0.372, SD 0.059; GSE20164 mean 0.583, SD 0.184; GSE20292 mean 0.279, SD 0.226; GSE49036 mean 0.488, SD 0.066
+      greedy mRMR     GSE8397 mean 0.398, SD 0.120; GSE20141 mean 0.609, SD 0.123; GSE20163 mean 0.409, SD 0.146; GSE20164 mean 0.560, SD 0.106; GSE20292 mean 0.441, SD 0.274; GSE49036 mean 0.489, SD 0.110
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE20141: GSE7621 0.708 / 0.757 / 0.679; GSE8397 0.410 / 0.362 / 0.359; GSE20163 0.519 / 0.537 / 0.616; GSE20164 1.000 / 0.833 / 0.604; GSE20292 0.564 / 0.538 / 0.382; GSE49036 0.583 / 0.692 / 0.550
+      discovery GSE49036: GSE7621 0.576 / 0.667 / 0.490; GSE8397 0.590 / 0.581 / 0.513; GSE20141 0.325 / 0.650 / 0.450; GSE20163 0.574 / 0.481 / 0.540; GSE20164 0.700 / 0.533 / 0.632; GSE20292 0.641 / 0.615 / 0.730
+
+  --- arm: normalised  (decision arm)
+    discovery GSE7621: 16 case / 9 control; 13055 genes shared by all cohorts of the task; mean |r| inside the pool 0.37
+      relevance only  FUT1, GP6, JAG1, MUTYH, MYH1, PDPK1, STX2, TFDP1
+      QUBO optimum    ERVMER34-1, FUT1, JAG1, LOC100293211, MCCC1, TFDP1, XPC
+      greedy mRMR     FUT1, GP6, MUTYH, MYH1, PDPK1, STX2, TFDP1, VGLL1
+      LASSO           CCND2, EFCAB1, EFCAB2, GP6, ITIH2, MUTYH, MYH1, VGLL1
+      RQAOA: 1 of 2 seeds reach the certified optimum; 2 distinct panels; 20.8 s per seed; genes in at least half of the seeds: FUT1, JAG1, MCCC1, TFDP1, XPC, EFCAB1, GP6, ERVMER34-1, LOC100293211
+    GSE8397 (15 case / 7 control): relevance only 0.524 [0.219, 0.785] (p 0.4515); QUBO optimum 0.390 [0.178, 0.591]; greedy mRMR 0.505 [0.238, 0.734]; LASSO 0.457 [0.214, 0.708]
+      random 8-gene panels: genome 0.504, pool 0.484 (0.380-0.581); gap -0.020 [-0.180, +0.107];  percentile among pool panels: relevance only 71, QUBO optimum 11, greedy mRMR 66, LASSO 37
+      QUBO optimum minus relevance only -0.133 [-0.344, +0.124] -> inconclusive;  RQAOA 2 seeds: mean 0.395, SD 0.007, range 0.390-0.400; mean minus relevance only -0.129 [-0.381, +0.146] -> inconclusive; median percentile among pool panels 12
+    GSE20141 (10 case / 8 control): relevance only 0.625 [0.325, 0.863] (p 0.2148); QUBO optimum 0.562 [0.284, 0.831]; greedy mRMR 0.562 [0.247, 0.850]; LASSO 0.875 [0.662, 1.000]
+      random 8-gene panels: genome 0.528, pool 0.605 (0.388-0.801); gap +0.077 [-0.048, +0.210];  percentile among pool panels: relevance only 56, QUBO optimum 48, greedy mRMR 39, LASSO 100
+      QUBO optimum minus relevance only -0.062 [-0.364, +0.286] -> inconclusive;  RQAOA 2 seeds: mean 0.569, SD 0.009, range 0.562-0.575; mean minus relevance only -0.056 [-0.292, +0.188] -> inconclusive; median percentile among pool panels 50
+    GSE20163 (6 case / 9 control): relevance only 0.481 [0.204, 0.815] (p 0.5554); QUBO optimum 0.500 [0.222, 0.909]; greedy mRMR 0.407 [0.114, 0.760]; LASSO 0.241 [0.019, 0.546]
+      random 8-gene panels: genome 0.512, pool 0.360 (0.148-0.574); gap -0.152 [-0.289, +0.014];  percentile among pool panels: relevance only 84, QUBO optimum 82, greedy mRMR 66, LASSO 22
+      QUBO optimum minus relevance only +0.019 [-0.339, +0.417] -> inconclusive;  RQAOA 2 seeds: mean 0.583, SD 0.118, range 0.500-0.667; mean minus relevance only +0.102 [-0.179, +0.364] -> inconclusive; median percentile among pool panels 90
+    GSE20164 (6 case / 5 control): relevance only 0.533 [0.143, 0.929] (p 0.4655); QUBO optimum 0.667 [0.232, 1.000]; greedy mRMR 0.500 [0.107, 0.835]; LASSO 0.633 [0.200, 1.000]
+      random 8-gene panels: genome 0.512, pool 0.543 (0.300-0.767); gap +0.031 [-0.163, +0.202];  percentile among pool panels: relevance only 50, QUBO optimum 80, greedy mRMR 41, LASSO 81
+      QUBO optimum minus relevance only +0.133 [-0.167, +0.536] -> inconclusive;  RQAOA 2 seeds: mean 0.733, SD 0.094, range 0.667-0.800; mean minus relevance only +0.200 [-0.067, +0.584] -> inconclusive; median percentile among pool panels 89
+    GSE20292 (3 case / 13 control): relevance only 0.615 [0.332, 0.868] (p 0.2937); QUBO optimum 0.436 [0.046, 0.945]; greedy mRMR 0.692 [0.397, 0.936]; LASSO 0.667 [0.250, 0.968]
+      random 8-gene panels: genome 0.519, pool 0.608 (0.231-0.872); gap +0.088 [-0.077, +0.200];  percentile among pool panels: relevance only 46, QUBO optimum 20, greedy mRMR 66, LASSO 58
+      QUBO optimum minus relevance only -0.179 [-0.534, +0.203] -> inconclusive;  RQAOA 2 seeds: mean 0.231, SD 0.290, range 0.026-0.436; mean minus relevance only -0.385 [-0.647, -0.154] -> lower; median percentile among pool panels 10
+    GSE49036 (15 case / 8 control): relevance only 0.517 [0.199, 0.765] (p 0.4725); QUBO optimum 0.267 [0.063, 0.554]; greedy mRMR 0.525 [0.210, 0.750]; LASSO 0.542 [0.288, 0.788]
+      random 8-gene panels: genome 0.526, pool 0.465 (0.308-0.642); gap -0.061 [-0.194, +0.084];  percentile among pool panels: relevance only 70, QUBO optimum 4, greedy mRMR 73, LASSO 80
+      QUBO optimum minus relevance only -0.250 [-0.548, +0.068] -> inconclusive;  RQAOA 2 seeds: mean 0.350, SD 0.118, range 0.267-0.433; mean minus relevance only -0.167 [-0.425, +0.142] -> inconclusive; median percentile among pool panels 20
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE8397: 5: +0.17
+      GSE20141: 5: -0.01
+      GSE20163: 5: -0.17
+      GSE20164: 5: -0.16
+      GSE20292: 5: +0.14
+      GSE49036: 5: -0.07
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.30
+      relevance only  GSE8397 mean 0.492, SD 0.087; GSE20141 mean 0.620, SD 0.080; GSE20163 mean 0.428, SD 0.158; GSE20164 mean 0.573, SD 0.212; GSE20292 mean 0.564, SD 0.273; GSE49036 mean 0.527, SD 0.093
+      QUBO optimum    GSE8397 mean 0.493, SD 0.053; GSE20141 mean 0.568, SD 0.151; GSE20163 mean 0.452, SD 0.181; GSE20164 mean 0.520, SD 0.174; GSE20292 mean 0.621, SD 0.144; GSE49036 mean 0.517, SD 0.136
+      greedy mRMR     GSE8397 mean 0.478, SD 0.114; GSE20141 mean 0.634, SD 0.089; GSE20163 mean 0.419, SD 0.155; GSE20164 mean 0.530, SD 0.192; GSE20292 mean 0.569, SD 0.264; GSE49036 mean 0.515, SD 0.129
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE20141: GSE7621 0.500 / 0.472 / 0.518; GSE8397 0.333 / 0.505 / 0.444; GSE20163 0.778 / 0.778 / 0.662; GSE20164 0.433 / 0.333 / 0.406; GSE20292 0.410 / 0.564 / 0.367; GSE49036 0.517 / 0.592 / 0.497
+      discovery GSE49036: GSE7621 0.458 / 0.257 / 0.386; GSE8397 0.476 / 0.514 / 0.493; GSE20141 0.412 / 0.463 / 0.415; GSE20163 0.741 / 0.778 / 0.724; GSE20164 0.400 / 0.700 / 0.640; GSE20292 0.205 / 0.308 / 0.346
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE8397: +0.067 [-0.264, +0.283]
+    GSE20141: +0.025 [-0.334, +0.339]
+    GSE20163: +0.000 [-0.361, +0.381]
+    GSE20164: -0.267 [-0.708, +0.144]
+    GSE20292: +0.308 [-0.021, +0.585]
+    GSE49036: -0.067 [-0.321, +0.162]
+
+  task-level statistics use: GSE20141, GSE49036   (reported only, fewer than 8 samples in a class: GSE8397, GSE20163, GSE20164, GSE20292)
+  task level, QUBO optimum minus relevance only: -0.168 [-0.380, +0.060] -> inconclusive
+  task level, RQAOA mean minus relevance only: -0.118 [-0.298, +0.068] -> inconclusive
+  task level, RQAOA mean minus QUBO optimum: +0.049 [-0.055, +0.141] -> inconclusive
+
+  (Parkinson disease: 1.6 min)
+
+####################################################################################################
+### ulcerative colitis: active ulcerative colitis against control without inflammatory bowel disease, colonic mucosal biopsy
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE13367    53.3%  (log2 scale 53.3%); AUC of the sample median 0.562
+    GSE38713    54.3%  (log2 scale 54.3%); AUC of the sample median 0.518
+    GSE59071    50.0%  (log2 scale 50.0%); AUC of the sample median 0.575
+    GSE87466    55.9%  (log2 scale 55.9%); AUC of the sample median 0.435
+
+  --- arm: deposited
+    discovery GSE13367: 8 case / 10 control; 17560 genes shared by all cohorts of the task; mean |r| inside the pool 0.49
+      relevance only  ATF7, FAM118A, HTRA3, PCDHB15, PRDM16, REM2, SUN3, ZPBP2
+      QUBO optimum    ATF7, CFAP45, DDA1, FAM118A, LOC643406, NEUROG3, SUN3
+      greedy mRMR     ATF7, CFAP45, FAM118A, LOC643406, PCDHB15, PRDM16, SUN3, ZPBP2
+      LASSO           CFAP45, DDA1, FAM118A, HTRA3, IQCC, PRDM16, SUN3, ZPBP2
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.7 s per seed; genes in at least half of the seeds: FAM118A, HMP19, MAPK8IP2, NEUROG3, RMDN1, REM2, ZPBP2, LOC643406, PRDM16
+    GSE38713 (15 case / 13 control): relevance only 0.441 [0.251, 0.641] (p 0.6973); QUBO optimum 0.374 [0.176, 0.591]; greedy mRMR 0.523 [0.306, 0.728]; LASSO 0.415 [0.224, 0.634]
+      random 8-gene panels: genome 0.444, pool 0.342 (0.189-0.539); gap -0.102 [-0.209, +0.012];  percentile among pool panels: relevance only 82, QUBO optimum 58, greedy mRMR 94, LASSO 79
+      QUBO optimum minus relevance only -0.067 [-0.294, +0.112] -> inconclusive;  RQAOA 2 seeds: mean 0.269, SD 0.011, range 0.262-0.277; mean minus relevance only -0.172 [-0.362, +0.039] -> inconclusive; median percentile among pool panels 22
+    GSE59071 (74 case / 11 control): relevance only 0.466 [0.263, 0.636] (p 0.6424); QUBO optimum 0.611 [0.378, 0.757]; greedy mRMR 0.521 [0.306, 0.731]; LASSO 0.458 [0.226, 0.653]
+      random 8-gene panels: genome 0.468, pool 0.453 (0.366-0.576); gap -0.015 [-0.117, +0.079];  percentile among pool panels: relevance only 62, QUBO optimum 96, greedy mRMR 84, LASSO 60
+      QUBO optimum minus relevance only +0.145 [-0.019, +0.301] -> inconclusive;  RQAOA 2 seeds: mean 0.436, SD 0.042, range 0.407-0.466; mean minus relevance only -0.029 [-0.188, +0.112] -> inconclusive; median percentile among pool panels 43
+    GSE87466 (87 case / 21 control): relevance only 0.517 [0.396, 0.648] (p 0.4216); QUBO optimum 0.442 [0.325, 0.568]; greedy mRMR 0.504 [0.372, 0.634]; LASSO 0.468 [0.346, 0.601]
+      random 8-gene panels: genome 0.509, pool 0.464 (0.392-0.522); gap -0.045 [-0.130, +0.038];  percentile among pool panels: relevance only 92, QUBO optimum 22, greedy mRMR 84, LASSO 53
+      QUBO optimum minus relevance only -0.075 [-0.238, +0.055] -> inconclusive;  RQAOA 2 seeds: mean 0.398, SD 0.014, range 0.388-0.408; mean minus relevance only -0.120 [-0.236, -0.001] -> lower; median percentile among pool panels 4
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE38713: 5: -0.14
+      GSE59071: 5: -0.20
+      GSE87466: 5: +0.12
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.12
+      relevance only  GSE38713 mean 0.435, SD 0.145; GSE59071 mean 0.487, SD 0.127; GSE87466 mean 0.468, SD 0.035
+      QUBO optimum    GSE38713 mean 0.432, SD 0.102; GSE59071 mean 0.523, SD 0.079; GSE87466 mean 0.459, SD 0.056
+      greedy mRMR     GSE38713 mean 0.470, SD 0.125; GSE59071 mean 0.490, SD 0.097; GSE87466 mean 0.460, SD 0.036
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE38713: GSE13367 0.275 / 0.212 / 0.309; GSE59071 0.544 / 0.609 / 0.553; GSE87466 0.438 / 0.429 / 0.437
+      discovery GSE59071: GSE13367 0.525 / 0.362 / 0.457; GSE38713 0.636 / 0.662 / 0.573; GSE87466 0.478 / 0.419 / 0.487
+      discovery GSE87466: GSE13367 0.662 / 0.562 / 0.678; GSE38713 0.287 / 0.379 / 0.415; GSE59071 0.475 / 0.489 / 0.398
+
+  --- arm: normalised  (decision arm)
+    discovery GSE13367: 8 case / 10 control; 17560 genes shared by all cohorts of the task; mean |r| inside the pool 0.46
+      relevance only  CNTN6, DDA1, FAM118A, PCDHB15, PSPC1, RBX1, SDHAF2, TRPC3
+      QUBO optimum    ARMC3, ATF7, CNTN6, FAM118A, GAS8-AS1, IRX2, SAYSD1
+      greedy mRMR     ARMC3, ATF7, CNTN6, FAM118A, GAS8-AS1, IRX2, PSPC1, TRPC3
+      LASSO           ARMC3, DDA1, HPCAL4, IRX2, PAGE4, PCDHB15, SAYSD1, WFDC6
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.2 s per seed; genes in at least half of the seeds: ATF7, CNTN6, IRX2, WFDC6, FAM118A, SAYSD1, ZNF764, ARMC3, SDHAF2, TRPC3
+    GSE38713 (15 case / 13 control): relevance only 0.395 [0.198, 0.605] (p 0.8322); QUBO optimum 0.400 [0.217, 0.657]; greedy mRMR 0.492 [0.275, 0.698]; LASSO 0.446 [0.246, 0.692]
+      random 8-gene panels: genome 0.466, pool 0.370 (0.220-0.565); gap -0.096 [-0.201, +0.025];  percentile among pool panels: relevance only 62, QUBO optimum 72, greedy mRMR 86, LASSO 77
+      QUBO optimum minus relevance only +0.005 [-0.252, +0.269] -> inconclusive;  RQAOA 2 seeds: mean 0.408, SD 0.062, range 0.364-0.451; mean minus relevance only +0.013 [-0.223, +0.264] -> inconclusive; median percentile among pool panels 72
+    GSE59071 (74 case / 11 control): relevance only 0.572 [0.383, 0.749] (p 0.2138); QUBO optimum 0.527 [0.268, 0.760]; greedy mRMR 0.495 [0.263, 0.707]; LASSO 0.496 [0.225, 0.779]
+      random 8-gene panels: genome 0.476, pool 0.507 (0.386-0.593); gap +0.031 [-0.101, +0.171];  percentile among pool panels: relevance only 88, QUBO optimum 54, greedy mRMR 36, LASSO 36
+      QUBO optimum minus relevance only -0.045 [-0.309, +0.158] -> inconclusive;  RQAOA 2 seeds: mean 0.491, SD 0.059, range 0.450-0.533; mean minus relevance only -0.081 [-0.284, +0.134] -> inconclusive; median percentile among pool panels 39
+    GSE87466 (87 case / 21 control): relevance only 0.562 [0.426, 0.689] (p 0.1958); QUBO optimum 0.534 [0.415, 0.669]; greedy mRMR 0.506 [0.390, 0.643]; LASSO 0.499 [0.382, 0.643]
+      random 8-gene panels: genome 0.503, pool 0.527 (0.452-0.601); gap +0.024 [-0.042, +0.101];  percentile among pool panels: relevance only 78, QUBO optimum 58, greedy mRMR 34, LASSO 29
+      QUBO optimum minus relevance only -0.028 [-0.162, +0.107] -> inconclusive;  RQAOA 2 seeds: mean 0.523, SD 0.005, range 0.519-0.527; mean minus relevance only -0.039 [-0.156, +0.069] -> inconclusive; median percentile among pool panels 50
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE38713: 5: -0.23
+      GSE59071: 5: -0.03
+      GSE87466: 5: -0.12
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.16
+      relevance only  GSE38713 mean 0.363, SD 0.097; GSE59071 mean 0.516, SD 0.070; GSE87466 mean 0.474, SD 0.086
+      QUBO optimum    GSE38713 mean 0.419, SD 0.080; GSE59071 mean 0.517, SD 0.092; GSE87466 mean 0.489, SD 0.053
+      greedy mRMR     GSE38713 mean 0.371, SD 0.078; GSE59071 mean 0.534, SD 0.073; GSE87466 mean 0.499, SD 0.063
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE38713: GSE13367 0.500 / 0.300 / 0.349; GSE59071 0.635 / 0.469 / 0.549; GSE87466 0.518 / 0.541 / 0.495
+      discovery GSE59071: GSE13367 0.487 / 0.300 / 0.480; GSE38713 0.251 / 0.692 / 0.464; GSE87466 0.531 / 0.440 / 0.464
+      discovery GSE87466: GSE13367 0.575 / 0.600 / 0.593; GSE38713 0.446 / 0.477 / 0.445; GSE59071 0.510 / 0.608 / 0.444
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE38713: -0.046 [-0.302, +0.190]
+    GSE59071: +0.107 [-0.127, +0.336]
+    GSE87466: +0.045 [-0.083, +0.179]
+
+  task-level statistics use: GSE38713, GSE59071, GSE87466
+  task level, QUBO optimum minus relevance only: -0.030 [-0.158, +0.091] -> inconclusive
+  task level, RQAOA mean minus relevance only: -0.049 [-0.153, +0.060] -> inconclusive
+  task level, RQAOA mean minus QUBO optimum: -0.018 [-0.097, +0.057] -> inconclusive
+
+  (ulcerative colitis: 1.6 min)
+
+####################################################################################################
+### Alzheimer disease: Alzheimer's disease against control, post-mortem hippocampus
+  offset diagnostic, values as deposited (share of genes lower in cases; flagged outside 35-65%):
+    GSE1297     42.8%  (log2 scale 50.4%); AUC of the sample median 0.505
+    GSE5281     53.5%  (log2 scale 48.7%); AUC of the sample median 0.454
+    GSE36980    44.4%  (log2 scale 44.4%); AUC of the sample median 0.300
+    GSE48350    63.8%  (log2 scale 63.8%); AUC of the sample median 0.482
+
+  --- arm: deposited
+    discovery GSE1297: 22 case / 9 control; 12339 genes shared by all cohorts of the task; mean |r| inside the pool 0.34
+      relevance only  BAG6, ELP5, GLTP, MAGEA9B, MPDU1, SIN3B, TENM3, UGT2A3
+      QUBO optimum    BAG6, IFIH1, MAGEA9B, NUDT6, PROX1, RDH16, TENM3
+      greedy mRMR     BAG6, MAGEA9B, MPDU1, NUDT6, RDH16, SIN3B, TENM3, TRAPPC13
+      LASSO           GLE1, GLTP, MAGEA9B, PROX1, RDH16, SLC38A1, TRAPPC13, UGT2A3
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.3 s per seed; genes in at least half of the seeds: BAG6, HPCAL1, PROX1, TRAPPC13, IFIH1, MAGEA9B, UGT2A3, NUDT6, RDH16, SLC16A10
+    GSE5281 (10 case / 13 control): relevance only 0.731 [0.536, 0.923] (p 0.0290); QUBO optimum 0.700 [0.473, 0.948]; greedy mRMR 0.600 [0.364, 0.833]; LASSO 0.700 [0.492, 0.917]
+      random 8-gene panels: genome 0.492, pool 0.536 (0.400-0.692); gap +0.044 [-0.093, +0.190];  percentile among pool panels: relevance only 99, QUBO optimum 96, greedy mRMR 79, LASSO 97
+      QUBO optimum minus relevance only -0.031 [-0.238, +0.230] -> inconclusive;  RQAOA 2 seeds: mean 0.638, SD 0.218, range 0.485-0.792; mean minus relevance only -0.092 [-0.270, +0.147] -> inconclusive; median percentile among pool panels 66
+    GSE36980 (8 case / 10 control): relevance only 0.650 [0.374, 0.865] (p 0.1628); QUBO optimum 0.650 [0.338, 0.901]; greedy mRMR 0.588 [0.271, 0.838]; LASSO 0.662 [0.333, 0.889]
+      random 8-gene panels: genome 0.514, pool 0.607 (0.449-0.751); gap +0.092 [-0.051, +0.216];  percentile among pool panels: relevance only 72, QUBO optimum 74, greedy mRMR 46, LASSO 76
+      QUBO optimum minus relevance only +0.000 [-0.320, +0.371] -> inconclusive;  RQAOA 2 seeds: mean 0.744, SD 0.027, range 0.725-0.762; mean minus relevance only +0.094 [-0.188, +0.397] -> inconclusive; median percentile among pool panels 96
+    GSE48350 (19 case / 25 control): relevance only 0.499 [0.320, 0.689] (p 0.4965); QUBO optimum 0.446 [0.265, 0.656]; greedy mRMR 0.408 [0.241, 0.614]; LASSO 0.503 [0.329, 0.692]
+      random 8-gene panels: genome 0.494, pool 0.453 (0.360-0.526); gap -0.040 [-0.152, +0.069];  percentile among pool panels: relevance only 86, QUBO optimum 40, greedy mRMR 18, LASSO 86
+      QUBO optimum minus relevance only -0.053 [-0.281, +0.163] -> inconclusive;  RQAOA 2 seeds: mean 0.391, SD 0.022, range 0.375-0.406; mean minus relevance only -0.108 [-0.302, +0.094] -> inconclusive; median percentile among pool panels 12
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE5281: 5: -0.22
+      GSE36980: 5: -0.05
+      GSE48350: 5: +0.12
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.21
+      relevance only  GSE5281 mean 0.562, SD 0.089; GSE36980 mean 0.569, SD 0.091; GSE48350 mean 0.531, SD 0.065
+      QUBO optimum    GSE5281 mean 0.512, SD 0.124; GSE36980 mean 0.554, SD 0.106; GSE48350 mean 0.484, SD 0.041
+      greedy mRMR     GSE5281 mean 0.563, SD 0.081; GSE36980 mean 0.566, SD 0.078; GSE48350 mean 0.525, SD 0.065
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE5281: GSE1297 0.561 / 0.520 / 0.523; GSE36980 0.637 / 0.525 / 0.487; GSE48350 0.537 / 0.617 / 0.588
+      discovery GSE36980: GSE1297 0.621 / 0.525 / 0.502; GSE5281 0.285 / 0.523 / 0.489; GSE48350 0.463 / 0.375 / 0.489
+      discovery GSE48350: GSE1297 0.636 / 0.556 / 0.541; GSE5281 0.569 / 0.392 / 0.513; GSE36980 0.375 / 0.500 / 0.452
+
+  --- arm: normalised  (decision arm)
+    discovery GSE1297: 22 case / 9 control; 12339 genes shared by all cohorts of the task; mean |r| inside the pool 0.29
+      relevance only  CCKAR, GLTP, MAGEA9B, NIPAL3, PGA4, RRS1, SIN3B, ZMAT4
+      QUBO optimum    CCKAR, FOSB, MAGEA9B, NIPAL3, PGA4, PLXDC2, SIN3B
+      greedy mRMR     CCKAR, FOSB, GLTP, MAGEA9B, NIPAL3, PGA4, RRS1, SIN3B
+      LASSO           FAM13C, GLTP, LILRA2, MAGEA9B, PLXDC2, SERPINB6, SLC38A1, UGT2A3
+      RQAOA: 0 of 2 seeds reach the certified optimum; 2 distinct panels; 22.0 s per seed; genes in at least half of the seeds: FOSB, NIPAL3, PLXDC2, HPCAL1, MAGEA9B, PGA4, SLC38A1, CCKAR, NPL, PROX1, SERPINB6
+    GSE5281 (10 case / 13 control): relevance only 0.662 [0.375, 0.892] (p 0.0839); QUBO optimum 0.638 [0.408, 0.834]; greedy mRMR 0.731 [0.484, 0.925]; LASSO 0.515 [0.258, 0.793]
+      random 8-gene panels: genome 0.485, pool 0.545 (0.362-0.715); gap +0.060 [-0.062, +0.168];  percentile among pool panels: relevance only 86, QUBO optimum 86, greedy mRMR 96, LASSO 40
+      QUBO optimum minus relevance only -0.023 [-0.255, +0.182] -> inconclusive;  RQAOA 2 seeds: mean 0.577, SD 0.022, range 0.562-0.592; mean minus relevance only -0.085 [-0.362, +0.192] -> inconclusive; median percentile among pool panels 68
+    GSE36980 (8 case / 10 control): relevance only 0.463 [0.197, 0.738] (p 0.6354); QUBO optimum 0.450 [0.181, 0.713]; greedy mRMR 0.512 [0.236, 0.767]; LASSO 0.650 [0.333, 0.900]
+      random 8-gene panels: genome 0.513, pool 0.604 (0.462-0.763); gap +0.091 [+0.001, +0.160];  percentile among pool panels: relevance only 7, QUBO optimum 6, greedy mRMR 16, LASSO 73
+      QUBO optimum minus relevance only -0.013 [-0.211, +0.264] -> inconclusive;  RQAOA 2 seeds: mean 0.506, SD 0.009, range 0.500-0.512; mean minus relevance only +0.044 [-0.334, +0.356] -> inconclusive; median percentile among pool panels 18
+    GSE48350 (19 case / 25 control): relevance only 0.516 [0.315, 0.713] (p 0.4326); QUBO optimum 0.402 [0.224, 0.590]; greedy mRMR 0.480 [0.294, 0.684]; LASSO 0.385 [0.207, 0.568]
+      random 8-gene panels: genome 0.488, pool 0.410 (0.288-0.529); gap -0.078 [-0.156, +0.006];  percentile among pool panels: relevance only 92, QUBO optimum 52, greedy mRMR 86, LASSO 37
+      QUBO optimum minus relevance only -0.114 [-0.224, -0.006] -> lower;  RQAOA 2 seeds: mean 0.366, SD 0.009, range 0.360-0.373; mean minus relevance only -0.149 [-0.271, -0.035] -> lower; median percentile among pool panels 29
+    enumeration of 42,504 panels (0.0 min): Spearman(energy, external AUC) within panel size
+      GSE5281: 5: -0.15
+      GSE36980: 5: +0.09
+      GSE48350: 5: +0.02
+    10 discovery subsamples: pool overlap with the full-cohort pool (Jaccard) 0.16
+      relevance only  GSE5281 mean 0.597, SD 0.107; GSE36980 mean 0.541, SD 0.085; GSE48350 mean 0.542, SD 0.064
+      QUBO optimum    GSE5281 mean 0.545, SD 0.105; GSE36980 mean 0.508, SD 0.103; GSE48350 mean 0.479, SD 0.103
+      greedy mRMR     GSE5281 mean 0.569, SD 0.105; GSE36980 mean 0.549, SD 0.093; GSE48350 mean 0.513, SD 0.073
+    rotation (other cohorts as discovery; AUC relevance only / QUBO optimum / mean of random pool panels):
+      discovery GSE5281: GSE1297 0.500 / 0.556 / 0.494; GSE36980 0.600 / 0.338 / 0.543; GSE48350 0.554 / 0.554 / 0.534
+      discovery GSE36980: GSE1297 0.444 / 0.480 / 0.537; GSE5281 0.500 / 0.254 / 0.411; GSE48350 0.528 / 0.531 / 0.539
+      discovery GSE48350: GSE1297 0.545 / 0.722 / 0.517; GSE5281 0.615 / 0.408 / 0.481; GSE36980 0.463 / 0.575 / 0.486
+
+  normalised minus deposited arm, relevance-only panel of each arm:
+    GSE5281: -0.069 [-0.311, +0.152]
+    GSE36980: -0.188 [-0.450, +0.169]
+    GSE48350: +0.017 [-0.196, +0.245]
+
+  task-level statistics use: GSE5281, GSE36980, GSE48350
+  task level, QUBO optimum minus relevance only: -0.068 [-0.158, +0.028] -> inconclusive
+  task level, RQAOA mean minus relevance only: -0.091 [-0.206, +0.035] -> inconclusive
+  task level, RQAOA mean minus QUBO optimum: -0.023 [-0.112, +0.048] -> inconclusive
+
+  (Alzheimer disease: 1.6 min)
+
+====================================================================================================
+### Synthesis across tasks, normalised arm   *** PRETEST: pretend labels ***
+  task                    cohort        AUC             pool - genome                     optimum - relevance                    RQAOA mean - relevance   SD seeds / subsamples
+  osteoarthritis          GSE55235    0.470  +0.001 [-0.167, +0.177]    +0.020 [-0.227, +0.229] inconclusive      -0.040 [-0.323, +0.185] inconclusive  0.085 / 0.096
+  osteoarthritis          GSE82107*   0.629  +0.128 [+0.001, +0.258]    -0.086 [-0.540, +0.350] inconclusive      -0.043 [-0.491, +0.389] inconclusive  0.061 / 0.121
+  psoriasis               GSE13355    0.496  -0.004 [-0.052, +0.044]    -0.038 [-0.162, +0.050] inconclusive      -0.039 [-0.134, +0.060] inconclusive  0.009 / 0.027
+  psoriasis               GSE14905    0.418  -0.013 [-0.075, +0.048]    +0.095 [-0.014, +0.197] inconclusive      +0.047 [-0.041, +0.150] inconclusive  0.018 / 0.066
+  psoriasis               GSE30999    0.480  -0.035 [-0.070, -0.000]    +0.011 [-0.060, +0.079] inconclusive      -0.024 [-0.081, +0.040] inconclusive  0.007 / 0.027
+  psoriasis               GSE34248    0.352  -0.070 [-0.179, +0.060]    +0.092 [-0.071, +0.266] inconclusive      +0.156 [-0.023, +0.378] inconclusive  0.061 / 0.089
+  psoriasis               GSE41662    0.429  +0.021 [-0.058, +0.112]    +0.097 [-0.044, +0.257] inconclusive      +0.058 [-0.045, +0.175] inconclusive  0.045 / 0.032
+  sarcopenia              GSE111016   0.515  +0.037 [-0.069, +0.151]    -0.135 [-0.305, +0.050] inconclusive      -0.176 [-0.356, +0.019] inconclusive  0.055 / 0.087
+  sarcopenia              GSE111006*  0.410  -0.031 [-0.198, +0.120]    +0.111 [-0.145, +0.379] inconclusive      +0.194 [-0.026, +0.443] inconclusive  0.069 / 0.127
+  bone mineral density    GSE56814    0.492  -0.007 [-0.084, +0.090]    +0.041 [-0.047, +0.116] inconclusive      +0.025 [-0.092, +0.126] inconclusive  0.012 / 0.042
+  bone mineral density    GSE56815    0.458  -0.019 [-0.106, +0.060]    +0.097 [-0.029, +0.230] inconclusive      +0.067 [-0.042, +0.186] inconclusive  0.008 / 0.036
+  breast cancer response  GSE32646    0.509  -0.012 [-0.085, +0.046]    -0.014 [-0.080, +0.049] inconclusive      -0.042 [-0.135, +0.063] inconclusive  0.028 / 0.038
+  breast cancer response  GSE41998    0.496  -0.010 [-0.054, +0.043]  +0.009 [-0.020, +0.045] equivalent within 0.05      +0.002 [-0.049, +0.068] inconclusive  0.013 / 0.019
+  breast cancer response  GSE50948    0.448  -0.013 [-0.077, +0.039]  +0.003 [-0.043, +0.044] equivalent within 0.05      +0.003 [-0.083, +0.098] inconclusive  0.023 / 0.039
+  Parkinson disease       GSE8397*    0.524  -0.020 [-0.180, +0.107]    -0.133 [-0.344, +0.124] inconclusive      -0.129 [-0.381, +0.146] inconclusive  0.007 / 0.087
+  Parkinson disease       GSE20141    0.625  +0.077 [-0.048, +0.210]    -0.062 [-0.364, +0.286] inconclusive      -0.056 [-0.292, +0.188] inconclusive  0.009 / 0.080
+  Parkinson disease       GSE20163*   0.481  -0.152 [-0.289, +0.014]    +0.019 [-0.339, +0.417] inconclusive      +0.102 [-0.179, +0.364] inconclusive  0.118 / 0.158
+  Parkinson disease       GSE20164*   0.533  +0.031 [-0.163, +0.202]    +0.133 [-0.167, +0.536] inconclusive      +0.200 [-0.067, +0.584] inconclusive  0.094 / 0.212
+  Parkinson disease       GSE20292*   0.615  +0.088 [-0.077, +0.200]    -0.179 [-0.534, +0.203] inconclusive             -0.385 [-0.647, -0.154] lower  0.290 / 0.273
+  Parkinson disease       GSE49036    0.517  -0.061 [-0.194, +0.084]    -0.250 [-0.548, +0.068] inconclusive      -0.167 [-0.425, +0.142] inconclusive  0.118 / 0.093
+  ulcerative colitis      GSE38713    0.395  -0.096 [-0.201, +0.025]    +0.005 [-0.252, +0.269] inconclusive      +0.013 [-0.223, +0.264] inconclusive  0.062 / 0.097
+  ulcerative colitis      GSE59071    0.572  +0.031 [-0.101, +0.171]    -0.045 [-0.309, +0.158] inconclusive      -0.081 [-0.284, +0.134] inconclusive  0.059 / 0.070
+  ulcerative colitis      GSE87466    0.562  +0.024 [-0.042, +0.101]    -0.028 [-0.162, +0.107] inconclusive      -0.039 [-0.156, +0.069] inconclusive  0.005 / 0.086
+  Alzheimer disease       GSE5281     0.662  +0.060 [-0.062, +0.168]    -0.023 [-0.255, +0.182] inconclusive      -0.085 [-0.362, +0.192] inconclusive  0.022 / 0.107
+  Alzheimer disease       GSE36980    0.463  +0.091 [+0.001, +0.160]    -0.013 [-0.211, +0.264] inconclusive      +0.044 [-0.334, +0.356] inconclusive  0.009 / 0.085
+  Alzheimer disease       GSE48350    0.516  -0.078 [-0.156, +0.006]           -0.114 [-0.224, -0.006] lower             -0.149 [-0.271, -0.035] lower  0.009 / 0.064
+  * fewer than 8 samples in a class: reported, but not part of the task-level statistics
+
+  tasks in which random pool panels average 0.95 or more in some cohort (near the ceiling): none
+
+  QUBO optimum minus relevance only, by task: osteoarthritis +0.020 [-0.227, +0.229] inconclusive; psoriasis +0.025 [-0.022, +0.076] inconclusive; sarcopenia -0.135 [-0.305, +0.050] inconclusive; bone mineral density +0.070 [-0.007, +0.152] inconclusive; breast cancer response +0.002 [-0.021, +0.028] equivalent within 0.05; Parkinson disease -0.168 [-0.380, +0.060] inconclusive; ulcerative colitis -0.030 [-0.158, +0.091] inconclusive; Alzheimer disease -0.068 [-0.158, +0.028] inconclusive
+    all tasks (8): random-effects mean -0.001 [-0.036, +0.033], tau2 0.0007; unweighted mean -0.035 [-0.105, +0.034] (t interval, sensitivity)
+    B1 (no benefit over the relevance-only ranking): supported; random-effects interval -0.036 to +0.033, margin +0.05
+
+  RQAOA mean minus relevance only, by task: osteoarthritis -0.040 [-0.323, +0.185] inconclusive; psoriasis +0.003 [-0.041, +0.058] inconclusive; sarcopenia -0.176 [-0.356, +0.019] inconclusive; bone mineral density +0.047 [-0.034, +0.123] inconclusive; breast cancer response -0.007 [-0.047, +0.037] equivalent within 0.05; Parkinson disease -0.118 [-0.298, +0.068] inconclusive; ulcerative colitis -0.049 [-0.153, +0.060] inconclusive; Alzheimer disease -0.091 [-0.206, +0.035] inconclusive
+    all tasks (8): random-effects mean -0.014 [-0.047, +0.019], tau2 0.0004; unweighted mean -0.054 [-0.114, +0.006] (t interval, sensitivity)
+    B2 (no benefit over the relevance-only ranking): supported; random-effects interval -0.047 to +0.019, margin +0.05
+
+  RQAOA mean minus QUBO optimum, by task: osteoarthritis -0.060 [-0.138, +0.017] inconclusive; psoriasis -0.021 [-0.059, +0.020] inconclusive; sarcopenia -0.041 [-0.125, +0.042] inconclusive; bone mineral density -0.024 [-0.095, +0.045] inconclusive; breast cancer response -0.009 [-0.050, +0.030] equivalent within 0.05; Parkinson disease +0.049 [-0.055, +0.141] inconclusive; ulcerative colitis -0.018 [-0.097, +0.057] inconclusive; Alzheimer disease -0.023 [-0.112, +0.048] inconclusive
+    all tasks (8): random-effects mean -0.019 [-0.041, +0.003], tau2 0.0000; unweighted mean -0.018 [-0.045, +0.008] (t interval, sensitivity)
+
+*** PRETEST finished: pretend labels. AUCs scatter around 0.5; any verdict above is produced by chance. ***
+
+written: prereg_out/null14s_20/partB_PRETEST.json and prereg_out/null14s_20/partB_PRETEST.log   (13.8 min)

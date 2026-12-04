@@ -1,0 +1,4 @@
+package: /mlsteam/lab/sarcopenia_qaoa/src/sarcopenia_qaoa/__init__.py
+rqaoa seed 0: panel 001000000010001100011001 energy 0.4629515959
+rqaoa seed 1: panel 100000100010011001010001 energy -1.2227989512
+correlations: 1701602d1586c5bf

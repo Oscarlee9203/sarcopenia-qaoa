@@ -1,0 +1,217 @@
+====================================================================================================
+Part B, plan B-1.4   mode: LABELS_ONLY   2026-12-03 12:17 (system clock)
+commit d4bd54498aff736ac2ff427daa01c62eb7667e2f   tags at HEAD: prereg-v1-result   tracked files modified: 0
+    settings: pretend-label seed 20261203, pool 24, k 8, RQAOA seeds 20 (cudaq), bootstrap 2000, permutations 10000, null panels 2000, subsamples 200, enumerated sizes (5, 6, 7, 8, 9), tasks ['osteoarthritis', 'psoriasis', 'sarcopenia', 'bone mineral density', 'breast cancer response', 'Parkinson disease', 'ulcerative colitis', 'Alzheimer disease']
+====================================================================================================
+
+### 1. Label maps and file layout (annotation only)
+
+osteoarthritis: osteoarthritis against normal synovial membrane
+
+  GSE12021  (GPL96, 31 samples): case 10 (expected 10), control 9 (expected 9), excluded 12 (expected 12), not recognised 0   -> OK
+    [control] GSM302859: Normal, synovial membrane patient EB 125 (U133A) ; sex: m | age: 61 | normal control
+    [excluded] GSM302872: Rheumatoid arthritis, synovial membrane patient EB20 (U133A) ; sex: m | age: 75 | disease:rheumatoid arthritis
+    [case] GSM302876: Osteoarthrisits, synovial membrane patient EB21 (U133A) ; sex: f | age: 77 | disease: osteoarthritis
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE55235  (GPL96, 30 samples): case 10 (expected 10), control 10 (expected 10), excluded 10 (expected 10), not recognised 0   -> OK
+    [control] GSM1332201: Synovial tisssue from healthy joint 1  (ND_1) ; disease state: healthy control | tissue: synovial tissue isolated from joint
+    [case] GSM1332211: Synovial tissue from osteoarthritic joint 1  (OA_1) ; disease state: osteoarthritis | tissue: synovial tissue isolated from joint
+    [excluded] GSM1332221: Synovial tissue from rheumatoid arthritis joint 1  (RA_1) ; disease state: rheumatoid arthritis | tissue: synovial tissue isolated from joint
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE82107  (GPL570, 17 samples): case 10 (expected 10), control 7 (expected 7), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM2183532: HC-1 ; disease state: Healthy control | tissue: synovium
+    [case] GSM2183539: OA-1 ; disease state: Osteoarthritis | tissue: synovium
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+psoriasis: lesional against non-lesional skin of patients with psoriasis
+
+  GSE6710  (GPL96, 26 samples): case 13 (expected 13), control 13 (expected 13), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 13; with both a case and a control sample 13
+    [case] GSM154768: Patient B, lesional skin ; Patient identifyier: B | Sex: male | Age of patient: 34 years | Duration of psoriasis: 15 years | Body surface
+    [control] GSM154769: Patient B, uninvolved skin ; Patient identifyier: B | Sex: male | Age of patient: 34 years | Duration of psoriasis: 15 years | Body surface
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE13355  (GPL570, 180 samples): case 58 (expected 58), control 58 (expected 58), excluded 64 (expected 64), not recognised 0   -> OK
+    patients 58; with both a case and a control sample 58
+    [excluded] GSM337197: Individual_4288_NN_sample ; normal skin from controls
+    [control] GSM337261: Individual_582_PN_sample ; uninvolved skin from cases
+    [case] GSM337319: Individual_582_PP_sample ; involved skin from cases
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE14905  (GPL570, 82 samples): case 33 (expected 33), control 28 (expected 28), excluded 21 (expected 21), not recognised 0   -> OK
+    patients 33; with both a case and a control sample 28
+    [excluded] GSM372286: Normal Skin, Normal-1 ; skin: normal
+    [control] GSM372307: Uninvolved Skin, NS-1 ; disease: psoriasis | skin: non-lesional
+    [case] GSM372308: Lesion Skin, LS-1 ; disease: psoriasis | skin: lesional
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE30999  (GPL570, 170 samples): case 85 (expected 85), control 85 (expected 85), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 89; with both a case and a control sample 81
+    [control] GSM767976: 1019-00001_NL ; subject: 1019-00001 | disease state: moderate-to-severe psoriasis | tissue: skin | biopsy type: non-lesion (NL
+    [case] GSM767977: 1019-00001_LS ; subject: 1019-00001 | disease state: moderate-to-severe psoriasis | tissue: skin | biopsy type: psoriasis lesi
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE34248  (GPL570, 28 samples): case 14 (expected 14), control 14 (expected 14), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 14; with both a case and a control sample 14
+    [case] GSM845740: Skin-Psoriasis-42949-LS ; tissue type: Lesional skin | gender: Male
+    [control] GSM845741: Skin-Psoriasis-42949-NL ; tissue type: Non-lesional skin | gender: Male
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE41662  (GPL570, 48 samples): case 24 (expected 24), control 24 (expected 24), excluded 0 (expected 0), not recognised 0   -> OK
+    patients 24; with both a case and a control sample 24
+    [case] GSM1021248: 1134 lesional ; tissue type: Lesional skin
+    [control] GSM1021249: 1134 non-lesional ; tissue type: Non-lesional skin
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+sarcopenia: sarcopenia against no sarcopenia, vastus lateralis RNA-seq of older men
+
+  GSE111010  (GPL16791, 39 samples): case 9 (expected 9), control 30 (expected 30), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM3020155: Sample 1 [jss] ; population: Afro-Caribbean descent | sarcopenia status: no | low muscle mass: no | low muscle strength and/or 
+    [case] GSM3020167: Sample 13 [jss] ; population: Afro-Caribbean descent | sarcopenia status: yes | low muscle mass: yes | low muscle strength and/o
+    count file: 39 sample columns; samples not found among the columns: 0
+
+  GSE111016  (GPL16791, 40 samples): case 20 (expected 20), control 20 (expected 20), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM3020405: Sample 1 [sss] ; population: Chinese descent | sarcopenia status: no | Sex: male | age (yr): 69 | tissue: vastus lateralis musc
+    [case] GSM3020407: Sample 3 [sss] ; population: Chinese descent | sarcopenia status: yes | Sex: male | age (yr): 69 | tissue: vastus lateralis mus
+    count file: 40 sample columns; samples not found among the columns: 0
+
+  GSE111006  (GPL16791, 40 samples): case 4 (expected 4), control 36 (expected 36), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM3020021: Sample 1 [hss] ; population: Caucasian descent | sarcopenia status: no | low muscle mass: yes | low muscle strength and/or low 
+    [case] GSM3020023: Sample 3 [hss] ; population: Caucasian descent | sarcopenia status: yes | low muscle mass: yes | low muscle strength and/or low
+    count file: 40 sample columns; samples not found among the columns: 0
+
+bone mineral density: low against high bone mineral density, circulating monocytes
+
+  GSE7158  (GPL570, 26 samples): case 12 (expected 12), control 14 (expected 14), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM172405: Monocyte High PBM 1 ; Monocyte-High-PBM 1
+    [case] GSM172419: Monocyte Low PBM 1 ; Monocyte-Low-PBM 1
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE56814  (GPL5175, 73 samples): case 31 (expected 31), control 42 (expected 42), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM1369683: Monocytes from a postmenopausal high BMD woman (DS09 PostH.CEL) ; gender: Female | bone mineral density: high BMD | state: postmenopausal | cell type: monocytes
+    [case] GSM1369687: Monocytes from a postmenopausal low BMD woman (DS36 PostL.CEL) ; gender: Female | bone mineral density: low BMD | state: postmenopausal | cell type: monocytes
+    platform annotation: 33475 probes mapped to 22255 gene symbols
+
+  GSE56815  (GPL96, 80 samples): case 40 (expected 40), control 40 (expected 40), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM1369756: Monocytes from a postmonopausal high BMD woman (H-GE-01M.CEL) ; gender: Female | bone mineral density: high BMD | state: postmenopausal | cell type: monocytes
+    [case] GSM1369796: Monocytes from a premonopausal low BMD woman (L-GE-21M.CEL) ; gender: Female | bone mineral density: low BMD | state: premenopausal | cell type: monocytes
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+breast cancer response: pathological complete response against residual disease after neoadjuvant chemotherapy, pre-treatment tumour
+
+  GSE20194  (GPL96, 278 samples): case 50 (expected 50), control 198 (expected 198), excluded 30 (expected 30), not recognised 0   -> OK
+    [control] GSM505327: BR_FNA_M157 ; tissue: breast cancer cells | age: 57 | race: white | er_status: P | pcr_vs_rd: RD | pr_status: P | tbefore: 2
+    [case] GSM505335: BR_FNA_M212 ; tissue: breast cancer cells | age: 42 | race: asian | er_status: N | pcr_vs_rd: pCR | pr_status: N | tbefore: 
+    [excluded] GSM505377: BR_FNA_M230R1 ; tissue: breast cancer cells | age: 58 | race: white | er_status: N | pcr_vs_rd: RD | pr_status: N | tbefore: 4
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE32646  (GPL570, 115 samples): case 27 (expected 27), control 88 (expected 88), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM809184: Breast cancer tumor OU-1 ; tissue: breast cancer tumor | age: 46 | clinical t stage: 3 | lymph node status: positive | clinical stage: II
+    [case] GSM809185: Breast cancer tumor OU-2 ; tissue: breast cancer tumor | age: 56 | clinical t stage: 3 | lymph node status: positive | clinical stage: II
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE41998  (GPL571, 279 samples): case 69 (expected 69), control 184 (expected 184), excluded 26 (expected 26), not recognised 0   -> OK
+    [excluded] GSM1030079: Br Ca Pt sample #S1178752-1 ; specimen name: S1178752-1 | gender: female | age: 41 | treatment arm: none | ac response: progressive disease 
+    [control] GSM1030085: Br Ca Pt sample #E3800109-1 ; specimen name: E3800109-1 | gender: female | age: 34 | treatment arm: Ixabepilone | ac response: partial respo
+    [case] GSM1030087: Br Ca Pt sample #A6997531-1 ; specimen name: A6997531-1 | gender: female | age: 45 | treatment arm: Ixabepilone | ac response: partial respo
+    platform annotation: 22277 probes mapped to 13300 gene symbols
+
+  GSE50948  (GPL570, 156 samples): case 53 (expected 53), control 103 (expected 103), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM1232992: BreastCancer_S002 ; centerid: 40 | patid: 161 | size_dissected_area: 40 | percentage_tumor_cells: 70 | cell_number_dissected: 2240
+    [case] GSM1232995: BreastCancer_S005 ; centerid: 40 | patid: 141 | size_dissected_area: 40 | percentage_tumor_cells: 90 | cell_number_dissected: 2880
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+Parkinson disease: Parkinson's disease against control, post-mortem substantia nigra
+
+  GSE7621  (GPL570, 25 samples): case 16 (expected 16), control 9 (expected 9), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM184354: Substantia nigra normal rep1 ; Old Control | female
+    [case] GSM184363: Substantia nigra PD rep1 ; Parkinson's Disease | male
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE8397  (GPL96, 47 samples): case 15 (expected 15), control 7 (expected 7), excluded 25 (expected 25), not recognised 0   -> OK
+    [excluded] GSM208622: Superior frontal gyrus control case 2 - A chip ; age: 77; gender: M
+    [control] GSM208646: Medial substantia nigra control case 10 - A chip ; age: 71; gender: M
+    [case] GSM208653: Medial substantia nigra Parkinson's disease case 01 - A chip ; age: 87; gender: F
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE20141  (GPL570, 18 samples): case 10 (expected 10), control 8 (expected 8), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM503950: C-1074p-SNc ; disease state: control | tissue: Substantia Nigra pars compacta
+    [case] GSM503958: PD-1364-SNc ; disease state: Parkinson's disease | tissue: Substantia Nigra pars compacta
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE20163  (GPL96, 17 samples): case 6 (expected 6), control 9 (expected 9), excluded 2 (expected 2), not recognised 0   -> OK
+    [control] GSM505996: 114_U133A ; age: 59 | tissue: substantia nigra | sample type: control
+    [excluded] GSM506002: 2515_U133A ; age: 70 | tissue: substantia nigra | diagnosis: Parkinson's disease
+    [case] GSM506005: 2721_U133A ; age: 84 | tissue: substantia nigra | diagnosis: Parkinson's disease
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE20164  (GPL96, 11 samples): case 6 (expected 6), control 5 (expected 5), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM506013: HS1035 ; age: 72.4 | tissue: substantia nigra | diagnosis: normal | sample type: control | gender: F
+    [case] GSM506015: HS154 ; age: 74 | tissue: substantia nigra | diagnosis: Parkinson's disease | gender: M
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE20292  (GPL96, 29 samples): case 3 (expected 3), control 13 (expected 13), excluded 13 (expected 13), not recognised 0   -> OK
+    [control] GSM508708: 1206 SN Cm ; disease state: Control | age: 57 | gender: male | brain region: Whole substantia nigra from postmortem brain
+    [excluded] GSM508710: 1364 SN Pm ; disease state: Parkinsons disease | age: 73 | gender: male | brain region: Whole substantia nigra from postmor
+    [case] GSM508715: 2685 SN Pm ; disease state: Parkinsons disease | age: 70 | gender: male | brain region: Whole substantia nigra from postmor
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE49036  (GPL570, 28 samples): case 15 (expected 15), control 8 (expected 8), excluded 5 (expected 5), not recognised 0   -> OK
+    [control] GSM1192691: Control Braak α- synuclein Stage 0 C1SN ; braak stage: CTRL | rin: 74 | tissue: substantia nigra | disease state: control
+    [excluded] GSM1192699: Braak α-synuclein stage 1-2 BR12_1SN ; braak stage: BR12 | rin: 58 | tissue: substantia nigra | disease state: incidental Lewy body disease
+    [case] GSM1192704: Braak α-synuclein 3-4 BR34_1SN ; braak stage: BR34 | rin: 65 | tissue: substantia nigra | disease state: Parkinson's disease
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+ulcerative colitis: active ulcerative colitis against control without inflammatory bowel disease, colonic mucosal biopsy
+
+  GSE13367  (GPL570, 56 samples): case 8 (expected 8), control 10 (expected 10), excluded 38 (expected 38), not recognised 0   -> OK
+    [case] GSM337490: Patient 1, biopsy; UC inflamed ; UC inflamed
+    [excluded] GSM337491: Patient 2, biopsy; UC non-inflamed ; UC non-inflamed
+    [control] GSM337492: Patient 3, biopsy; Control ; Control
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE38713  (GPL570, 43 samples): case 15 (expected 15), control 13 (expected 13), excluded 15 (expected 15), not recognised 0   -> OK
+    [control] GSM948550: b72 ; gender: male | age (years): 20 | evolution time (years): -- | disease extension: -- | treatment: --
+    [excluded] GSM948563: b2.2 ; gender: female | age (years): 40 | evolution time (years): 13 | disease extension: Left-sided colitis | treatm
+    [case] GSM948571: b36+ ; gender: female | age (years): 40 | evolution time (years): 13 | disease extension: Left-sided colitis | treatm
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE59071  (GPL6244, 116 samples): case 74 (expected 74), control 11 (expected 11), excluded 31 (expected 31), not recognised 0   -> OK
+    [excluded] GSM1426071: CD_colon_active_1 ; tissue: colon | disease: Crohn's disease | disease activity: active
+    [control] GSM1426079: control_colon_76 ; tissue: colon | disease: control | disease activity: normal
+    [case] GSM1426090: UC_colon_active_105 ; tissue: colon | disease: ulcerative colitis | disease activity: active
+    platform annotation: 33297 probes mapped to 20359 gene symbols
+
+  GSE87466  (GPL13158, 108 samples): case 87 (expected 87), control 21 (expected 21), excluded 0 (expected 0), not recognised 0   -> OK
+    [control] GSM2332098: CO6_670606M ; subject: CO6_670606M | diseaseextent: -- | disease: Normal | age: -- | tissue: Colon
+    [case] GSM2332119: A8595463-1 ; subject: 7755-00004 | diseaseextent: Limited | disease: Ulcerative Colitis (UC) | age: 51 | tissue: Colon
+    platform annotation: 54715 probes mapped to 21915 gene symbols
+
+Alzheimer disease: Alzheimer's disease against control, post-mortem hippocampus
+
+  GSE1297  (GPL96, 31 samples): case 22 (expected 22), control 9 (expected 9), excluded 0 (expected 0), not recognised 0   -> OK
+    [case] GSM21203: Severe 701 ; ref #: 701 | group: Severe | nft: 21 | braak: 6 | age: 85 | mmse: 4 | Sex: M | pmi: 2.5
+    [control] GSM21215: Control  976 ; ref #: 976 | group: Control | nft: 8 | braak: 3 | age: 85 | mmse: 30 | Sex: M | pmi: 2
+    platform annotation: 22283 probes mapped to 13300 gene symbols
+
+  GSE5281  (GPL570, 161 samples): case 10 (expected 10), control 13 (expected 13), excluded 138 (expected 138), not recognised 0   -> OK
+    [excluded] GSM119615: EC control 1 ; Sample Amount: 10 ug | Bio-Source Name: EC control 1 | Organism: Human  | Organ/Tissue Type: brain  | Organ Re
+    [control] GSM119628: HIP control 1 ; Sample Amount: 10 ug | Bio-Source Name: HIP control 1 | Organism: Human  | Organ/Tissue Type: brain  | Organ R
+    [case] GSM238799: HIP_affected_1 ; sample amount: 10 ng | bio-source name: HIP_affected_1 | organism: Human  | organ/tissue type: brain  | organ 
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+  GSE36980  (GPL6244, 80 samples): case 8 (expected 8), control 10 (expected 10), excluded 62 (expected 62), not recognised 0   -> OK
+    [excluded] GSM907792: AD_FC, biological rep1 ; tissue: Frontal cortex | age: 84 | Sex: M
+    [case] GSM907854: AD_HI, biological rep1 ; tissue: Hippocampus | age: 88 | Sex: F
+    [control] GSM907861: non-AD_HI, biological rep1 ; tissue: Hippocampus | age: 87 | Sex: F
+    platform annotation: 33297 probes mapped to 20359 gene symbols
+
+  GSE48350  (GPL570, 253 samples): case 19 (expected 19), control 25 (expected 25), excluded 209 (expected 209), not recognised 0   -> OK
+    [excluded] GSM300166: PostcentralGyrus_female_91yrs_indiv10 ; individual: 10, C | brain region: postcentral gyrus | gender: female | age (yrs): 91
+    [control] GSM300168: Hippocampus_female_96yrs_indiv105 ; individual: 105, C | brain region: hippocampus | gender: female | age (yrs): 96
+    [case] GSM1176211: hippocampus_female_60_AD_20 ; gender: female | age (yrs): 60 | brain region: hippocampus | braak stage: VI | apoe genotype: 3,4 | mmse: 12
+    platform annotation: 54675 probes mapped to 22190 gene symbols
+
+LABELS_ONLY: stopping before any expression value is analysed.
