@@ -1,0 +1,45 @@
+  GSE1428: per-sample normalisation = quantile
+  GSE1428: 22 samples x 13101 genes (12 case / 10 control)
+  GSE1428: per-sample normalisation = quantile
+  GSE1428: 22 samples x 13101 genes (12 case / 10 control)
+
+### rank by |Welch t| among all genes and t (older minus young) of the 24 frozen pool genes
+         deposited rank  deposited t  RMA rank  RMA t
+FEZ2                  3         7.05         2   6.28
+DAAM2                 9        -5.98         3  -6.24
+TPI1                 13        -5.03         4  -6.09
+CEBPB                10         5.40         7   5.89
+CHCHD3                5        -6.71        11  -5.17
+MYL6B                24         4.73        14   4.99
+MDH2                 20        -4.84        18  -4.93
+SLIT2                12         5.07        25   4.76
+AIMP2                19        -4.86        31  -4.64
+SLC38A1               7        -6.41        33  -4.56
+PCNT                 14         5.01        37   4.50
+SUCLG1                1        -7.80        42  -4.43
+TBC1D1               11        -5.30        63  -4.14
+MRPS33                6        -6.66        87  -3.91
+ATP5C1                4        -7.00        89  -3.90
+HOXB2                 2        -7.09       134  -3.67
+C1QA                  8         6.30       166   3.56
+PCDHGA1              21         4.82       204   3.40
+H3F3AP4              22         4.82       245   3.30
+HMGXB4               16         4.90       447   2.90
+TMX2                 15        -4.99       642  -2.64
+COX5A                17        -4.90      1933  -1.89
+ATG5                 23        -4.81      2481  -1.70
+FAM69A               18        -4.87      5611  -1.00
+
+### raw perfect-match intensity (median log2) by scan date and group: mean (arrays)
+                 mean  count
+date     group              
+07/01/03 older  8.804      7
+         young  9.257      6
+07/10/03 older  8.491      5
+         young  8.812      1
+07/11/03 young  8.781      3
+           mean  count
+date                  
+07/01/03  9.013     13
+07/10/03  8.544      6
+07/11/03  8.781      3
