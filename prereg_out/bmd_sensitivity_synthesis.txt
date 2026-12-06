@@ -1,0 +1,22 @@
+
+### QUBO optimum minus relevance only
+  bootstrap standard error / (interval width / 3.92), eight task-level differences: 0.98 to 1.04
+  all tasks (8): as run -0.0119 [-0.0282, +0.0044]   stored result reproduced: yes
+      bone mineral density from GSE56814 alone (-0.058 [-0.260, +0.147]): -0.0081 [-0.0217, +0.0055]; unweighted mean -0.0356
+      bone mineral density from GSE56815 alone (-0.209 [-0.384, -0.037]): -0.0128 [-0.0302, +0.0046]; unweighted mean -0.0546
+      bone mineral density omitted (7 tasks): -0.0084 [-0.0226, +0.0059]; unweighted mean -0.0324
+  without tasks near the ceiling (6): as run -0.0547 [-0.1035, -0.0058]   stored result reproduced: yes
+      bone mineral density from GSE56814 alone (-0.058 [-0.260, +0.147]): -0.0386 [-0.0744, -0.0027]; unweighted mean -0.0474
+      bone mineral density from GSE56815 alone (-0.209 [-0.384, -0.037]): -0.0607 [-0.1176, -0.0037]; unweighted mean -0.0727
+      bone mineral density omitted (5 tasks): -0.0426 [-0.0879, +0.0026]; unweighted mean -0.0453
+
+### RQAOA mean minus relevance only
+  bootstrap standard error / (interval width / 3.92), eight task-level differences: 0.97 to 1.02
+  all tasks (8): as run -0.0163 [-0.0341, +0.0015]   stored result reproduced: yes
+      bone mineral density from GSE56814 alone (-0.062 [-0.241, +0.115]): -0.0131 [-0.0292, +0.0031]; unweighted mean -0.0332
+      bone mineral density from GSE56815 alone (-0.172 [-0.333, -0.014]): -0.0163 [-0.0345, +0.0019]; unweighted mean -0.0469
+      bone mineral density omitted (7 tasks): -0.0130 [-0.0296, +0.0036]; unweighted mean -0.0290
+  without tasks near the ceiling (6): as run -0.0503 [-0.0994, -0.0012]   stored result reproduced: yes
+      bone mineral density from GSE56814 alone (-0.062 [-0.241, +0.115]): -0.0421 [-0.0883, +0.0042]; unweighted mean -0.0435
+      bone mineral density from GSE56815 alone (-0.172 [-0.333, -0.014]): -0.0522 [-0.1049, +0.0004]; unweighted mean -0.0618
+      bone mineral density omitted (5 tasks): -0.0412 [-0.0922, +0.0097]; unweighted mean -0.0398
