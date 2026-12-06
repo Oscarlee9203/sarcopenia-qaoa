@@ -1,0 +1,96 @@
+=== series
+GSE1428 | n 22 | GPL96 | May 24 2004 | Boston University | PMID 15687482 | Skeletal muscle sarcopenia
+GSE9103 | n 40 | GPL570 | Sep 19 2007 | Mayo Clinic | PMID 18716044 | Skeletal Muscle Transcript Profiles in Trained or Sedentary Young and 
+GSE28422 | n 110 | GPL570 | Apr 06 2011 | Eli Lilly and Company | PMID 22302958 | Effects of resistance exercise and resistance training on the skeletal
+GSE164471 | not in geo_cache
+GSE8479 | n 65 | GPL2700 | Jul 13 2007 | Buck Institute for Research on Aging | PMID 17520024 | Resistance Exercise Reverses Aging in Human Skeletal Muscle
+GSE362 | n 30 | GPL96,GPL97 | Apr 01 2003 | University of Rochester | PMID 12783983 | Normal human muscle - U133 arrays
+GSE674 | n 30 | GPL96,GPL97 | Sep 19 2003 | University of Rochester | PMID 15036396 | Normal Muscle - Female , Effect of Age
+GSE25941 | n 36 | GPL570 | Dec 08 2010 | Eli Lilly and Company | PMID 22302958 | Effects of age on the skeletal muscle transcriptome
+GSE5086 | n 81 | GPL570 | Jun 15 2006 | Stanford University | PMID 16789832 | Transcriptional profile of aging human muscle
+GSE12021 | n 57 | GPL96,GPL97 | Jul 07 2008 | Hannover Medical School | PMID 18721452 | Identification of inter-individual and gene-specific variances in mRNA
+GSE55235 | n 30 | GPL96 | Feb 21 2014 | Charité | PMID 24690414 | Identification of rheumatoid arthritis and osteoarthritis patients by 
+GSE82107 | n 17 | GPL570 | Jun 01 2016 | Radboudumc | PMID 27870898 | Synovial biopsies of osteoarthritis patients
+GSE6710 | n 26 | GPL96 | Jan 11 2007 | Bayer Schering Pharma | PMID 16858420 | Expression data from human skin biposies (lesional and uninvolved) fro
+GSE13355 | n 180 | GPL570 | Oct 27 2008 | University of Michigan | PMID 19169254,21483750,21129726 | Gene expression data of skin from psoriatic patients and normal contro
+GSE14905 | n 82 | GPL570 | Feb 19 2009 | MedImmune, LLC | PMID 18648529 | Type I Interferon: Potential Therapeutic Target for Psoriasis?
+GSE30999 | n 170 | GPL570 | Jul 27 2011 | Janssen R&D | PMID 22763790,27667537 | Expression data from skin biopsy samples from patients with moderate-t
+GSE34248 | n 28 | GPL570 | Dec 08 2011 | BJ Group, LLC | PMID 23308107 | Gene expression profiling in psoriatic lesional and non-lesional skin 
+GSE41662 | n 48 | GPL570 | Oct 17 2012 | BJ Group, LLC | PMID 23308107 | Gene expression profiling in psoriatic lesional and non-lesional skin 
+GSE111010 | n 39 | GPL16791 | Feb 22 2018 | Nestle Institute Of Health Sciences | PMID 31862890 | Study of sarcopenia in human muscle biopsies of elderly individuals, J
+GSE111016 | n 40 | GPL16791 | Feb 22 2018 | Nestle Institute Of Health Sciences | PMID 31862890,38504132 | Study of sarcopenia in human muscle biopsies of elderly individuals, S
+GSE111006 | n 40 | GPL16791 | Feb 22 2018 | Nestle Institute Of Health Sciences | PMID 31862890 | Study of sarcopenia in human muscle biopsies of elderly individuals, H
+GSE7158 | n 26 | GPL570 | Feb 28 2007 | Hunan Normal University | PMID 19223260 | Genome Wide Gene Expression Study of Circulating Monocytes in human wi
+GSE56814 | n 73 | GPL5175 | Apr 15 2014 | Tulane University School of Public Health | PMID 30056508,31073748,29330445 | Gene expression study of blood monocytes in pre- and postmenopausal fe
+GSE56815 | n 80 | GPL96 | Apr 15 2014 | Tulane University School of Public Health | PMID 29330445 | Gene expression study of blood monocytes in pre- and postmenopausal fe
+GSE20194 | n 278 | GPL96 | Feb 04 2010 | Fudan University | PMID 20064235,20676074 | MAQC-II Project: human breast cancer (BR) data set
+GSE32646 | n 115 | GPL570 | Oct 05 2011 | Osaka University, Graduate School of Medicine | PMID 22320227 | GSTP1 expression predicts poor pathological complete response to neoad
+GSE41998 | n 279 | GPL571 | Nov 02 2012 | Bristol-Myers Squibb | PMID 23340299 | Biomarker analysis of neoadjuvant Doxorubicin/Cyclophosphamide followe
+GSE50948 | n 156 | GPL570 | Sep 17 2013 | Roche | PMID 24443618 | Expression Data from transNOAH breast cancer trial
+GSE7621 | n 25 | GPL570 | Apr 25 2007 | GeneLogic, Inc. | PMID 17571925 | Expression data of substantia nigra from postmortem human brain of Par
+GSE8397 | n 94 | GPL96,GPL97 | Jul 06 2007 | Imperial College London | PMID 16344956,17211632 | Expression profiling of the Parkinsonian Brain
+GSE20141 | n 18 | GPL570 | Feb 01 2010 | SUNY Upstate Medical Univ | PMID 20926834 | Expression analysis of laser-dissected SNpc neurons in Parkinson's dis
+GSE20163 | n 17 | GPL96 | Feb 02 2010 | Brigham and Women's hospital | PMID 20926834 | Systematic meta-analysis and replication of genome-wide expression stu
+GSE20164 | n 11 | GPL96 | Feb 02 2010 | Brigham and Women's hospital | PMID 20926834 | Systematic meta-analysis and replication of genome-wide expression stu
+GSE20292 | n 29 | GPL96 | Feb 11 2010 | SUNY Upstate Medical Univ | PMID 15965975,20926834 | Transcriptional analysis of whole substantia nigra in Parkinson's dise
+GSE49036 | n 28 | GPL570 | Jul 19 2013 | Vu Medical center | PMID 26087293 | Evidence for immune response, axonal dysfunction and reduced endocytos
+GSE13367 | n 56 | GPL570 | Oct 27 2008 | Faculty of Health Sciences | PMID 19834973 | Genome-wide gene expression analysis of mucosal colonic biopsies and i
+GSE38713 | n 43 | GPL570 | Jun 14 2012 | IDIBAPS | PMID 23135761 | Expression data from intestinal mucosa of patients with UC
+GSE59071 | n 116 | GPL6244 | Jul 03 2014 | KULeuven | PMID 26313692 | Mucosal gene expression profiling in patients with inflammatory bowel 
+GSE87466 | n 108 | GPL13158 | Sep 29 2016 | Janssen R&D | PMID 29401083 | Gene expression profiling of mucosal biopsies from adult patients with
+GSE1297 | n 31 | GPL96 | Apr 08 2004 | University of Kentucky | PMID 14769913 | Incipient Alzheimer's Disease: Microarray Correlation Analyses
+GSE5281 | n 161 | GPL570 | Jul 10 2006 | Translational Genomics | PMID 17077275,18332434,29937276,18270320 | Alzheimer's disease and the normal aged brain (steph-affy-human-433773
+GSE36980 | n 80 | GPL6244 | Apr 02 2012 | Medical Institute of Bioregulation, Kyushu Un | PMID 23595620 | Expression data from post mortem Alzheimer's disease brains
+GSE48350 | n 253 | GPL570 | Jun 27 2013 | UC Irvine | PMID 18832152,23273601,22824372,20838618,23999428,23206327 | Alzheimer's Disease Dataset
+=== citations
+12783983 | Welle S, Brooks AI, Delehanty JM et al. (5 authors) | 2003 | Physiol Genomics 14:149-59 | 10.1152/physiolgenomics.00049.2003 | Gene expression profile of aging in human muscle.
+14769913 | Blalock EM, Geddes JW, Chen KC et al. (6 authors) | 2004 | Proc Natl Acad Sci U S A 101:2173-8 | 10.1073/pnas.0308512100 | Incipient Alzheimer's disease: microarray correlation analyses reveal major transcriptional and tumor suppress
+15036396 | Welle S, Brooks AI, Delehanty JM et al. (7 authors) | 2004 | Exp Gerontol 39:369-77 | 10.1016/j.exger.2003.11.011 | Skeletal muscle gene expression profiles in 20-29 year old and 65-71 year old women.
+15687482 | Giresi PG, Stevenson EJ, Theilhaber J et al. (7 authors) | 2005 | Physiol Genomics 21:253-63 | 10.1152/physiolgenomics.00249.2004 | Identification of a molecular signature of sarcopenia.
+15965975 | Zhang Y, James M, Middleton FA et al. (4 authors) | 2005 | Am J Med Genet B Neuropsychiatr Genet 137B:5-16 | 10.1002/ajmg.b.30195 | Transcriptional analysis of multiple brain regions in Parkinson's disease supports the involvement of specific
+16344956 | Moran LB, Duke DC, Deprez M et al. (6 authors) | 2006 | Neurogenetics 7:1-11 | 10.1007/s10048-005-0020-2 | Whole genome expression profiling of the medial and lateral substantia nigra in Parkinson's disease.
+16789832 | Zahn JM, Sonu R, Vogel H et al. (10 authors) | 2006 | PLoS Genet 2:e115 | 10.1371/journal.pgen.0020115.eor | Transcriptional profiling of aging in human muscle reveals a common aging signature.
+16858420 | Reischl J, Schwenke S, Beekman JM et al. (6 authors) | 2007 | J Invest Dermatol 127:163-9 | 10.1038/sj.jid.5700488 | Increased expression of Wnt5a in psoriatic plaques.
+17077275 | Liang WS, Dunckley T, Beach TG et al. (16 authors) | 2007 | Physiol Genomics 28:311-22 | 10.1152/physiolgenomics.00208.2006 | Gene expression profiles in anatomically and functionally distinct regions of the normal aged human brain.
+17211632 | Duke DC, Moran LB, Pearce RK et al. (4 authors) | 2007 | Neurogenetics 8:83-94 | 10.1007/s10048-006-0077-6 | The medial and lateral substantia nigra in Parkinson's disease: mRNA profiles associated with higher brain tis
+17520024 | Melov S, Tarnopolsky MA, Beckman K et al. (5 authors) | 2007 | PLoS One 2:e465 | 10.1371/journal.pone.0000465 | Resistance exercise reverses aging in human skeletal muscle.
+17571925 | Lesnick TG, Papapetropoulos S, Mash DC et al. (10 authors) | 2007 | PLoS Genet 3:e98 | 10.1371/journal.pgen.0030098 | A genomic pathway approach to a complex disease: axon guidance and Parkinson disease.
+18270320 | Liang WS, Dunckley T, Beach TG et al. (15 authors) | 2008 | Physiol Genomics 33:240-56 | 10.1152/physiolgenomics.00242.2007 | Altered neuronal gene expression in brain regions differentially affected by Alzheimer's disease: a reference 
+18332434 | Liang WS, Reiman EM, Valla J et al. (16 authors) | 2008 | Proc Natl Acad Sci U S A 105:4441-6 | 10.1073/pnas.0709259105 | Alzheimer's disease is associated with reduced expression of energy metabolism genes in posterior cingulate ne
+18648529 | Yao Y, Richman L, Morehouse C et al. (11 authors) | 2008 | PLoS One 3:e2737 | 10.1371/journal.pone.0002737 | Type I interferon: potential therapeutic target for psoriasis?
+18716044 | Lanza IR, Short DK, Short KR et al. (8 authors) | 2008 | Diabetes 57:2933-42 | 10.2337/db08-0349 | Endurance exercise as a countermeasure for aging.
+18721452 | Huber R, Hummert C, Gausmann U et al. (7 authors) | 2008 | Arthritis Res Ther 10:R98 | 10.1186/ar2485 | Identification of intra-group, inter-individual, and gene-specific variances in mRNA expression profiles in th
+18832152 | Berchtold NC, Cribbs DH, Coleman PD et al. (12 authors) | 2008 | Proc Natl Acad Sci U S A 105:15605-10 | 10.1073/pnas.0806883105 | Gene expression changes in the course of normal brain aging are sexually dimorphic.
+19169254 | Nair RP, Duffin KC, Helms C et al. (31 authors) | 2009 | Nat Genet 41:199-204 | 10.1038/ng.311 | Genome-wide scan reveals association of psoriasis with IL-23 and NF-kappaB pathways.
+19223260 | Lei SF, Wu S, Li LM et al. (16 authors) | 2009 | Bone 44:1010-4 | 10.1016/j.bone.2008.05.016 | An in vivo genome wide gene expression study of circulating monocytes suggested GBP1, STAT1 and CXCL10 as nove
+19834973 | Bjerrum JT, Hansen M, Olsen J et al. (4 authors) | 2010 | Inflamm Bowel Dis 16:999-1007 | 10.1002/ibd.21142 | Genome-wide gene expression analysis of mucosal colonic biopsies and isolated colonocytes suggests a continuou
+20064235 | Popovici V, Chen W, Gallas BG et al. (18 authors) | 2010 | Breast Cancer Res 12:R5 | 10.1186/bcr2468 | Effect of training-sample size and classification difficulty on the accuracy of genomic predictors.
+20676074 | Shi L, Campbell G, Jones WD et al. (203 authors) | 2010 | Nat Biotechnol 28:827-38 | 10.1038/nbt.1665 | The MicroArray Quality Control (MAQC)-II study of common practices for the development and validation of micro
+20838618 | Astarita G, Jung KM, Berchtold NC et al. (8 authors) | 2010 | PLoS One 5:e12538 | 10.1371/journal.pone.0012538 | Deficient liver biosynthesis of docosahexaenoic acid correlates with cognitive impairment in Alzheimer's disea
+20926834 | Zheng B, Liao Z, Locascio JJ et al. (31 authors) | 2010 | Sci Transl Med 2:52ra73 | 10.1126/scitranslmed.3001059 | PGC-1α, a potential therapeutic target for early intervention in Parkinson's disease.
+21129726 | Ding J, Gudjonsson JE, Liang L et al. (13 authors) | 2010 | Am J Hum Genet 87:779-89 | 10.1016/j.ajhg.2010.10.024 | Gene expression in skin and lymphoblastoid cells: Refined statistical method reveals extensive overlap in cis-
+21483750 | Swindell WR, Johnston A, Carbajal S et al. (17 authors) | 2011 | PLoS One 6:e18266 | 10.1371/journal.pone.0018266 | Genome-wide expression profiling of five mouse models identifies similarities and differences with human psori
+22302958 | Raue U, Trappe TA, Estrem ST et al. (7 authors) | 2012 | J Appl Physiol (1985) 112:1625-36 | 10.1152/japplphysiol.00435.2011 | Transcriptome signature of resistance exercise adaptations: mixed muscle and fiber type specific profiles in y
+22320227 | Miyake T, Nakayama T, Naoi Y et al. (11 authors) | 2012 | Cancer Sci 103:913-20 | 10.1111/j.1349-7006.2012.02231.x | GSTP1 expression predicts poor pathological complete response to neoadjuvant chemotherapy in ER-negative breas
+22763790 | Suárez-Fariñas M, Li K, Fuentes-Duculan J et al. (6 authors) | 2012 | J Invest Dermatol 132:2552-64 | 10.1038/jid.2012.184 | Expanding the psoriasis disease profile: interrogation of the skin and serum of patients with moderate-to-seve
+22824372 | Cribbs DH, Berchtold NC, Perreau V et al. (7 authors) | 2012 | J Neuroinflammation 9:179 | 10.1186/1742-2094-9-179 | Extensive innate immune gene activation accompanies brain aging, increasing vulnerability to cognitive decline
+23135761 | Planell N, Lozano JJ, Mora-Buch R et al. (11 authors) | 2013 | Gut 62:967-76 | 10.1136/gutjnl-2012-303333 | Transcriptional analysis of the intestinal mucosa of patients with ulcerative colitis in remission reveals las
+23206327 | Sárvári M, Hrabovszky E, Kalló I et al. (8 authors) | 2012 | J Neuroinflammation 9:264 | 10.1186/1742-2094-9-264 | Menopause leads to elevated expression of macrophage-associated genes in the aging frontal cortex: rat and hum
+23273601 | Berchtold NC, Coleman PD, Cribbs DH et al. (6 authors) | 2013 | Neurobiol Aging 34:1653-61 | 10.1016/j.neurobiolaging.2012.11.024 | Synaptic genes are extensively downregulated across multiple brain regions in normal human aging and Alzheimer
+23308107 | Bigler J, Rand HA, Kerkof K et al. (5 authors) | 2013 | PLoS One 8:e52242 | 10.1371/journal.pone.0052242 | Cross-study homogeneity of psoriasis gene expression in skin across a large expression range.
+23340299 | Horak CE, Pusztai L, Xing G et al. (9 authors) | 2013 | Clin Cancer Res 19:1587-95 | 10.1158/1078-0432.CCR-12-1359 | Biomarker analysis of neoadjuvant doxorubicin/cyclophosphamide followed by ixabepilone or Paclitaxel in early-
+23595620 | Hokama M, Oka S, Leon J et al. (12 authors) | 2014 | Cereb Cortex 24:2476-88 | 10.1093/cercor/bht101 | Altered expression of diabetes-related genes in Alzheimer's disease brains: the Hisayama study.
+23999428 | Blair LJ, Nordhues BA, Hill SE et al. (20 authors) | 2013 | J Clin Invest 123:4158-69 | 10.1172/JCI69003 | Accelerated neurodegeneration through chaperone-mediated oligomerization of tau.
+24443618 | Prat A, Bianchini G, Thomas M et al. (16 authors) | 2014 | Clin Cancer Res 20:511-21 | 10.1158/1078-0432.CCR-13-0239 | Research-based PAM50 subtype predictor identifies higher responses and improved survival outcomes in HER2-posi
+24690414 | Woetzel D, Huber R, Kupfer P et al. (11 authors) | 2014 | Arthritis Res Ther 16:R84 | 10.1186/ar4526 | Identification of rheumatoid arthritis and osteoarthritis patients by transcriptome-based rule set generation.
+26087293 | Dijkstra AA, Ingrassia A, de Menezes RX et al. (7 authors) | 2015 | PLoS One 10:e0128651 | 10.1371/journal.pone.0128651 | Evidence for Immune Response, Axonal Dysfunction and Reduced Endocytosis in the Substantia Nigra in Early Stag
+26313692 | Vanhove W, Peeters PM, Staelens D et al. (18 authors) | 2015 | Inflamm Bowel Dis 21:2673-82 | 10.1097/MIB.0000000000000535 | Strong Upregulation of AIM2 and IFI16 Inflammasomes in the Mucosa of Patients with Active Inflammatory Bowel D
+27667537 | Correa da Rosa J, Kim J, Tian S et al. (6 authors) | 2017 | J Invest Dermatol 137:305-312 | 10.1016/j.jid.2016.09.015 | Shrinking the Psoriasis Assessment Gap: Early Gene-Expression Profiling Accurately Predicts Response to Long-T
+27870898 | Broeren MG, de Vries M, Bennink MB et al. (8 authors) | 2016 | PLoS One 11:e0167076 | 10.1371/journal.pone.0167076 | Functional Tissue Analysis Reveals Successful Cryopreservation of Human Osteoarthritic Synovium.
+29330445 | Zhou Y, Gao Y, Xu C et al. (6 authors) | 2018 | Sci Rep 8:668 | 10.1038/s41598-018-19196-2 | A novel approach for correction of crosstalk effects in pathway analysis and its application in osteoporosis r
+29401083 | Li K, Strauss R, Ouahed J et al. (10 authors) | 2018 | J Pediatr Gastroenterol Nutr 67:45-52 | 10.1097/MPG.0000000000001898 | Molecular Comparison of Adult and Pediatric Ulcerative Colitis Indicates Broad Similarity of Molecular Pathway
+29937276 | Readhead B, Haure-Mirande JV, Funk CC et al. (15 authors) | 2018 | Neuron 99:64-82.e7 | 10.1016/j.neuron.2018.05.023 | Multiscale Analysis of Independent Alzheimer's Cohorts Finds Disruption of Molecular, Genetic, and Clinical Ne
+30056508 | Zhou Y, Zhu W, Zhang L et al. (7 authors) | 2018 | Calcif Tissue Int 103:581-588 | 10.1007/s00223-018-0457-6 | Transcriptomic Data Identified Key Transcription Factors for Osteoporosis in Caucasian Women.
+31073748 | Zhou Y, Xu C, Zhu W et al. (9 authors) | 2019 | Calcif Tissue Int 105:183-192 | 10.1007/s00223-019-00555-8 | Long Noncoding RNA Analyses for Osteoporosis Risk in Caucasian Women.
+31862890 | Migliavacca E, Tay SKH, Patel HP et al. (43 authors) | 2019 | Nat Commun 10:5808 | 10.1038/s41467-019-13694-1 | Mitochondrial oxidative capacity and NAD(+) biosynthesis are reduced in human sarcopenia across ethnicities.
+38504132 | Membrez M, Migliavacca E, Christen S et al. (35 authors) | 2024 | Nat Metab 6:433-447 | 10.1038/s42255-024-00997-x | Trigonelline is an NAD(+) precursor that improves muscle function during ageing and is reduced in human sarcop

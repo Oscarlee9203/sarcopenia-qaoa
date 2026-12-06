@@ -1,0 +1,13 @@
+
+Warning messages:
+1: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘hgu133acdf’ 
+2: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘hgu133acdf’ 
+CEL files: 22 
+chip: HG-U133A | arrays: 22 | R 4.5.3 | affy 1.88.0 
+  written prereg_out/rma/GSE1428_rma.tsv | 22283 probe sets x 22 arrays
+  written prereg_out/rma/GSE1428_rma_no_normalisation.tsv | 22283 probe sets x 22 arrays
+22283 ids to be processed
+|                    |
+|####################|
+  written prereg_out/rma/GSE1428_mas5.tsv | 22283 probe sets x 22 arrays
+done

@@ -1,0 +1,1831 @@
+{
+ "series": {
+  "GSE1428": {
+   "pmid": [
+    "15687482"
+   ],
+   "title": "Skeletal muscle sarcopenia",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 22,
+   "date": "May 24 2004",
+   "inst": "Boston University"
+  },
+  "GSE9103": {
+   "pmid": [
+    "18716044"
+   ],
+   "title": "Skeletal Muscle Transcript Profiles in Trained or Sedentary Young and Old Subjects",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 40,
+   "date": "Sep 19 2007",
+   "inst": "Mayo Clinic"
+  },
+  "GSE28422": {
+   "pmid": [
+    "22302958"
+   ],
+   "title": "Effects of resistance exercise and resistance training on the skeletal muscle transcriptome in young and old adults",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 110,
+   "date": "Apr 06 2011",
+   "inst": "Eli Lilly and Company"
+  },
+  "GSE164471": null,
+  "GSE8479": {
+   "pmid": [
+    "17520024"
+   ],
+   "title": "Resistance Exercise Reverses Aging in Human Skeletal Muscle",
+   "platform": [
+    "GPL2700"
+   ],
+   "n": 65,
+   "date": "Jul 13 2007",
+   "inst": "Buck Institute for Research on Aging"
+  },
+  "GSE362": {
+   "pmid": [
+    "12783983"
+   ],
+   "title": "Normal human muscle - U133 arrays",
+   "platform": [
+    "GPL96",
+    "GPL97"
+   ],
+   "n": 30,
+   "date": "Apr 01 2003",
+   "inst": "University of Rochester"
+  },
+  "GSE674": {
+   "pmid": [
+    "15036396"
+   ],
+   "title": "Normal Muscle - Female , Effect of Age",
+   "platform": [
+    "GPL96",
+    "GPL97"
+   ],
+   "n": 30,
+   "date": "Sep 19 2003",
+   "inst": "University of Rochester"
+  },
+  "GSE25941": {
+   "pmid": [
+    "22302958"
+   ],
+   "title": "Effects of age on the skeletal muscle transcriptome",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 36,
+   "date": "Dec 08 2010",
+   "inst": "Eli Lilly and Company"
+  },
+  "GSE5086": {
+   "pmid": [
+    "16789832"
+   ],
+   "title": "Transcriptional profile of aging human muscle",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 81,
+   "date": "Jun 15 2006",
+   "inst": "Stanford University"
+  },
+  "GSE12021": {
+   "pmid": [
+    "18721452"
+   ],
+   "title": "Identification of inter-individual and gene-specific variances in mRNA expression profiles in the RA SM",
+   "platform": [
+    "GPL96",
+    "GPL97"
+   ],
+   "n": 57,
+   "date": "Jul 07 2008",
+   "inst": "Hannover Medical School"
+  },
+  "GSE55235": {
+   "pmid": [
+    "24690414"
+   ],
+   "title": "Identification of rheumatoid arthritis and osteoarthritis patients by transcriptome-based rule set generation",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 30,
+   "date": "Feb 21 2014",
+   "inst": "Charit\u00e9"
+  },
+  "GSE82107": {
+   "pmid": [
+    "27870898"
+   ],
+   "title": "Synovial biopsies of osteoarthritis patients",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 17,
+   "date": "Jun 01 2016",
+   "inst": "Radboudumc"
+  },
+  "GSE6710": {
+   "pmid": [
+    "16858420"
+   ],
+   "title": "Expression data from human skin biposies (lesional and uninvolved) from psoriatic patients",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 26,
+   "date": "Jan 11 2007",
+   "inst": "Bayer Schering Pharma"
+  },
+  "GSE13355": {
+   "pmid": [
+    "19169254",
+    "21483750",
+    "21129726"
+   ],
+   "title": "Gene expression data of skin from psoriatic patients and normal controls",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 180,
+   "date": "Oct 27 2008",
+   "inst": "University of Michigan"
+  },
+  "GSE14905": {
+   "pmid": [
+    "18648529"
+   ],
+   "title": "Type I Interferon: Potential Therapeutic Target for Psoriasis?",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 82,
+   "date": "Feb 19 2009",
+   "inst": "MedImmune, LLC"
+  },
+  "GSE30999": {
+   "pmid": [
+    "22763790",
+    "27667537"
+   ],
+   "title": "Expression data from skin biopsy samples from patients with moderate-to-severe psoriasis",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 170,
+   "date": "Jul 27 2011",
+   "inst": "Janssen R&D"
+  },
+  "GSE34248": {
+   "pmid": [
+    "23308107"
+   ],
+   "title": "Gene expression profiling in psoriatic lesional and non-lesional skin [Set 1]",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 28,
+   "date": "Dec 08 2011",
+   "inst": "BJ Group, LLC"
+  },
+  "GSE41662": {
+   "pmid": [
+    "23308107"
+   ],
+   "title": "Gene expression profiling in psoriatic lesional and non-lesional skin [Set 2]",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 48,
+   "date": "Oct 17 2012",
+   "inst": "BJ Group, LLC"
+  },
+  "GSE111010": {
+   "pmid": [
+    "31862890"
+   ],
+   "title": "Study of sarcopenia in human muscle biopsies of elderly individuals, Jamaica Sarcopenia Study",
+   "platform": [
+    "GPL16791"
+   ],
+   "n": 39,
+   "date": "Feb 22 2018",
+   "inst": "Nestle Institute Of Health Sciences"
+  },
+  "GSE111016": {
+   "pmid": [
+    "31862890",
+    "38504132"
+   ],
+   "title": "Study of sarcopenia in human muscle biopsies of elderly individuals, Singapore Sarcopenia Study",
+   "platform": [
+    "GPL16791"
+   ],
+   "n": 40,
+   "date": "Feb 22 2018",
+   "inst": "Nestle Institute Of Health Sciences"
+  },
+  "GSE111006": {
+   "pmid": [
+    "31862890"
+   ],
+   "title": "Study of sarcopenia in human muscle biopsies of elderly individuals, Hertfordshire Sarcopenia Study",
+   "platform": [
+    "GPL16791"
+   ],
+   "n": 40,
+   "date": "Feb 22 2018",
+   "inst": "Nestle Institute Of Health Sciences"
+  },
+  "GSE7158": {
+   "pmid": [
+    "19223260"
+   ],
+   "title": "Genome Wide Gene Expression Study of Circulating Monocytes in human with extremely high vs. low bone mass",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 26,
+   "date": "Feb 28 2007",
+   "inst": "Hunan Normal University"
+  },
+  "GSE56814": {
+   "pmid": [
+    "30056508",
+    "31073748",
+    "29330445"
+   ],
+   "title": "Gene expression study of blood monocytes in pre- and postmenopausal females with low or high bone mineral density (HuEx-1_0-st-v2)",
+   "platform": [
+    "GPL5175"
+   ],
+   "n": 73,
+   "date": "Apr 15 2014",
+   "inst": "Tulane University School of Public Health"
+  },
+  "GSE56815": {
+   "pmid": [
+    "29330445"
+   ],
+   "title": "Gene expression study of blood monocytes in pre- and postmenopausal females with low or high bone mineral density (HG-U133A)",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 80,
+   "date": "Apr 15 2014",
+   "inst": "Tulane University School of Public Health"
+  },
+  "GSE20194": {
+   "pmid": [
+    "20064235",
+    "20676074"
+   ],
+   "title": "MAQC-II Project: human breast cancer (BR) data set",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 278,
+   "date": "Feb 04 2010",
+   "inst": "Fudan University"
+  },
+  "GSE32646": {
+   "pmid": [
+    "22320227"
+   ],
+   "title": "GSTP1 expression predicts poor pathological complete response to neoadjuvant chemotherapy in ER-negative breast cancer",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 115,
+   "date": "Oct 05 2011",
+   "inst": "Osaka University, Graduate School of Medicine"
+  },
+  "GSE41998": {
+   "pmid": [
+    "23340299"
+   ],
+   "title": "Biomarker analysis of neoadjuvant Doxorubicin/Cyclophosphamide followed by Ixabepilone or Paclitaxel in early-stage breast cancer",
+   "platform": [
+    "GPL571"
+   ],
+   "n": 279,
+   "date": "Nov 02 2012",
+   "inst": "Bristol-Myers Squibb"
+  },
+  "GSE50948": {
+   "pmid": [
+    "24443618"
+   ],
+   "title": "Expression Data from transNOAH breast cancer trial",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 156,
+   "date": "Sep 17 2013",
+   "inst": "Roche"
+  },
+  "GSE7621": {
+   "pmid": [
+    "17571925"
+   ],
+   "title": "Expression data of substantia nigra from postmortem human brain of Parkinson's disease patients (PD)",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 25,
+   "date": "Apr 25 2007",
+   "inst": "GeneLogic, Inc."
+  },
+  "GSE8397": {
+   "pmid": [
+    "16344956",
+    "17211632"
+   ],
+   "title": "Expression profiling of the Parkinsonian Brain",
+   "platform": [
+    "GPL96",
+    "GPL97"
+   ],
+   "n": 94,
+   "date": "Jul 06 2007",
+   "inst": "Imperial College London"
+  },
+  "GSE20141": {
+   "pmid": [
+    "20926834"
+   ],
+   "title": "Expression analysis of laser-dissected SNpc neurons in Parkinson's disease",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 18,
+   "date": "Feb 01 2010",
+   "inst": "SUNY Upstate Medical Univ"
+  },
+  "GSE20163": {
+   "pmid": [
+    "20926834"
+   ],
+   "title": "Systematic meta-analysis and replication of genome-wide expression studies of Parkinson's disease: 2",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 17,
+   "date": "Feb 02 2010",
+   "inst": "Brigham and Women's hospital"
+  },
+  "GSE20164": {
+   "pmid": [
+    "20926834"
+   ],
+   "title": "Systematic meta-analysis and replication of genome-wide expression studies of Parkinson's disease: 3",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 11,
+   "date": "Feb 02 2010",
+   "inst": "Brigham and Women's hospital"
+  },
+  "GSE20292": {
+   "pmid": [
+    "15965975",
+    "20926834"
+   ],
+   "title": "Transcriptional analysis of whole substantia nigra in Parkinson's disease",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 29,
+   "date": "Feb 11 2010",
+   "inst": "SUNY Upstate Medical Univ"
+  },
+  "GSE49036": {
+   "pmid": [
+    "26087293"
+   ],
+   "title": "Evidence for immune response, axonal dysfunction and reduced endocytosis preceding Lewy body pathology in the substantia nigra in Parkinson\u2019s disease",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 28,
+   "date": "Jul 19 2013",
+   "inst": "Vu Medical center"
+  },
+  "GSE13367": {
+   "pmid": [
+    "19834973"
+   ],
+   "title": "Genome-wide gene expression analysis of mucosal colonic biopsies and isolated colonocytes...",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 56,
+   "date": "Oct 27 2008",
+   "inst": "Faculty of Health Sciences"
+  },
+  "GSE38713": {
+   "pmid": [
+    "23135761"
+   ],
+   "title": "Expression data from intestinal mucosa of patients with UC",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 43,
+   "date": "Jun 14 2012",
+   "inst": "IDIBAPS"
+  },
+  "GSE59071": {
+   "pmid": [
+    "26313692"
+   ],
+   "title": "Mucosal gene expression profiling in patients with inflammatory bowel disease",
+   "platform": [
+    "GPL6244"
+   ],
+   "n": 116,
+   "date": "Jul 03 2014",
+   "inst": "KULeuven"
+  },
+  "GSE87466": {
+   "pmid": [
+    "29401083"
+   ],
+   "title": "Gene expression profiling of mucosal biopsies from adult patients with moderately to severely active ulcerative colitis",
+   "platform": [
+    "GPL13158"
+   ],
+   "n": 108,
+   "date": "Sep 29 2016",
+   "inst": "Janssen R&D"
+  },
+  "GSE1297": {
+   "pmid": [
+    "14769913"
+   ],
+   "title": "Incipient Alzheimer's Disease: Microarray Correlation Analyses",
+   "platform": [
+    "GPL96"
+   ],
+   "n": 31,
+   "date": "Apr 08 2004",
+   "inst": "University of Kentucky"
+  },
+  "GSE5281": {
+   "pmid": [
+    "17077275",
+    "18332434",
+    "29937276",
+    "18270320"
+   ],
+   "title": "Alzheimer's disease and the normal aged brain (steph-affy-human-433773)",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 161,
+   "date": "Jul 10 2006",
+   "inst": "Translational Genomics"
+  },
+  "GSE36980": {
+   "pmid": [
+    "23595620"
+   ],
+   "title": "Expression data from post mortem Alzheimer's disease brains",
+   "platform": [
+    "GPL6244"
+   ],
+   "n": 80,
+   "date": "Apr 02 2012",
+   "inst": "Medical Institute of Bioregulation, Kyushu University"
+  },
+  "GSE48350": {
+   "pmid": [
+    "18832152",
+    "23273601",
+    "22824372",
+    "20838618",
+    "23999428",
+    "23206327"
+   ],
+   "title": "Alzheimer's Disease Dataset",
+   "platform": [
+    "GPL570"
+   ],
+   "n": 253,
+   "date": "Jun 27 2013",
+   "inst": "UC Irvine"
+  }
+ },
+ "citations": {
+  "12783983": {
+   "authors": [
+    "Welle S",
+    "Brooks AI",
+    "Delehanty JM",
+    "Needler N",
+    "Thornton CA"
+   ],
+   "year": "2003",
+   "journal": "Physiol Genomics",
+   "volume": "14",
+   "pages": "149-59",
+   "doi": "10.1152/physiolgenomics.00049.2003",
+   "title": "Gene expression profile of aging in human muscle."
+  },
+  "14769913": {
+   "authors": [
+    "Blalock EM",
+    "Geddes JW",
+    "Chen KC",
+    "Porter NM",
+    "Markesbery WR",
+    "Landfield PW"
+   ],
+   "year": "2004",
+   "journal": "Proc Natl Acad Sci U S A",
+   "volume": "101",
+   "pages": "2173-8",
+   "doi": "10.1073/pnas.0308512100",
+   "title": "Incipient Alzheimer's disease: microarray correlation analyses reveal major transcriptional and tumor suppressor responses."
+  },
+  "15036396": {
+   "authors": [
+    "Welle S",
+    "Brooks AI",
+    "Delehanty JM",
+    "Needler N",
+    "Bhatt K",
+    "Shah B",
+    "Thornton CA"
+   ],
+   "year": "2004",
+   "journal": "Exp Gerontol",
+   "volume": "39",
+   "pages": "369-77",
+   "doi": "10.1016/j.exger.2003.11.011",
+   "title": "Skeletal muscle gene expression profiles in 20-29 year old and 65-71 year old women."
+  },
+  "15687482": {
+   "authors": [
+    "Giresi PG",
+    "Stevenson EJ",
+    "Theilhaber J",
+    "Koncarevic A",
+    "Parkington J",
+    "Fielding RA",
+    "Kandarian SC"
+   ],
+   "year": "2005",
+   "journal": "Physiol Genomics",
+   "volume": "21",
+   "pages": "253-63",
+   "doi": "10.1152/physiolgenomics.00249.2004",
+   "title": "Identification of a molecular signature of sarcopenia."
+  },
+  "15965975": {
+   "authors": [
+    "Zhang Y",
+    "James M",
+    "Middleton FA",
+    "Davis RL"
+   ],
+   "year": "2005",
+   "journal": "Am J Med Genet B Neuropsychiatr Genet",
+   "volume": "137B",
+   "pages": "5-16",
+   "doi": "10.1002/ajmg.b.30195",
+   "title": "Transcriptional analysis of multiple brain regions in Parkinson's disease supports the involvement of specific protein processing, energy metabolism, and signaling pathways, and suggests novel disease mechanisms."
+  },
+  "16344956": {
+   "authors": [
+    "Moran LB",
+    "Duke DC",
+    "Deprez M",
+    "Dexter DT",
+    "Pearce RK",
+    "Graeber MB"
+   ],
+   "year": "2006",
+   "journal": "Neurogenetics",
+   "volume": "7",
+   "pages": "1-11",
+   "doi": "10.1007/s10048-005-0020-2",
+   "title": "Whole genome expression profiling of the medial and lateral substantia nigra in Parkinson's disease."
+  },
+  "16789832": {
+   "authors": [
+    "Zahn JM",
+    "Sonu R",
+    "Vogel H",
+    "Crane E",
+    "Mazan-Mamczarz K",
+    "Rabkin R",
+    "Davis RW",
+    "Becker KG",
+    "Owen AB",
+    "Kim SK"
+   ],
+   "year": "2006",
+   "journal": "PLoS Genet",
+   "volume": "2",
+   "pages": "e115",
+   "doi": "10.1371/journal.pgen.0020115.eor",
+   "title": "Transcriptional profiling of aging in human muscle reveals a common aging signature."
+  },
+  "16858420": {
+   "authors": [
+    "Reischl J",
+    "Schwenke S",
+    "Beekman JM",
+    "Mrowietz U",
+    "St\u00fcrzebecher S",
+    "Heubach JF"
+   ],
+   "year": "2007",
+   "journal": "J Invest Dermatol",
+   "volume": "127",
+   "pages": "163-9",
+   "doi": "10.1038/sj.jid.5700488",
+   "title": "Increased expression of Wnt5a in psoriatic plaques."
+  },
+  "17077275": {
+   "authors": [
+    "Liang WS",
+    "Dunckley T",
+    "Beach TG",
+    "Grover A",
+    "Mastroeni D",
+    "Walker DG",
+    "Caselli RJ",
+    "Kukull WA",
+    "McKeel D",
+    "Morris JC",
+    "Hulette C",
+    "Schmechel D",
+    "Alexander GE",
+    "Reiman EM",
+    "Rogers J",
+    "Stephan DA"
+   ],
+   "year": "2007",
+   "journal": "Physiol Genomics",
+   "volume": "28",
+   "pages": "311-22",
+   "doi": "10.1152/physiolgenomics.00208.2006",
+   "title": "Gene expression profiles in anatomically and functionally distinct regions of the normal aged human brain."
+  },
+  "17211632": {
+   "authors": [
+    "Duke DC",
+    "Moran LB",
+    "Pearce RK",
+    "Graeber MB"
+   ],
+   "year": "2007",
+   "journal": "Neurogenetics",
+   "volume": "8",
+   "pages": "83-94",
+   "doi": "10.1007/s10048-006-0077-6",
+   "title": "The medial and lateral substantia nigra in Parkinson's disease: mRNA profiles associated with higher brain tissue vulnerability."
+  },
+  "17520024": {
+   "authors": [
+    "Melov S",
+    "Tarnopolsky MA",
+    "Beckman K",
+    "Felkey K",
+    "Hubbard A"
+   ],
+   "year": "2007",
+   "journal": "PLoS One",
+   "volume": "2",
+   "pages": "e465",
+   "doi": "10.1371/journal.pone.0000465",
+   "title": "Resistance exercise reverses aging in human skeletal muscle."
+  },
+  "17571925": {
+   "authors": [
+    "Lesnick TG",
+    "Papapetropoulos S",
+    "Mash DC",
+    "Ffrench-Mullen J",
+    "Shehadeh L",
+    "de Andrade M",
+    "Henley JR",
+    "Rocca WA",
+    "Ahlskog JE",
+    "Maraganore DM"
+   ],
+   "year": "2007",
+   "journal": "PLoS Genet",
+   "volume": "3",
+   "pages": "e98",
+   "doi": "10.1371/journal.pgen.0030098",
+   "title": "A genomic pathway approach to a complex disease: axon guidance and Parkinson disease."
+  },
+  "18270320": {
+   "authors": [
+    "Liang WS",
+    "Dunckley T",
+    "Beach TG",
+    "Grover A",
+    "Mastroeni D",
+    "Ramsey K",
+    "Caselli RJ",
+    "Kukull WA",
+    "McKeel D",
+    "Morris JC",
+    "Hulette CM",
+    "Schmechel D",
+    "Reiman EM",
+    "Rogers J",
+    "Stephan DA"
+   ],
+   "year": "2008",
+   "journal": "Physiol Genomics",
+   "volume": "33",
+   "pages": "240-56",
+   "doi": "10.1152/physiolgenomics.00242.2007",
+   "title": "Altered neuronal gene expression in brain regions differentially affected by Alzheimer's disease: a reference data set."
+  },
+  "18332434": {
+   "authors": [
+    "Liang WS",
+    "Reiman EM",
+    "Valla J",
+    "Dunckley T",
+    "Beach TG",
+    "Grover A",
+    "Niedzielko TL",
+    "Schneider LE",
+    "Mastroeni D",
+    "Caselli R",
+    "Kukull W",
+    "Morris JC",
+    "Hulette CM",
+    "Schmechel D",
+    "Rogers J",
+    "Stephan DA"
+   ],
+   "year": "2008",
+   "journal": "Proc Natl Acad Sci U S A",
+   "volume": "105",
+   "pages": "4441-6",
+   "doi": "10.1073/pnas.0709259105",
+   "title": "Alzheimer's disease is associated with reduced expression of energy metabolism genes in posterior cingulate neurons."
+  },
+  "18648529": {
+   "authors": [
+    "Yao Y",
+    "Richman L",
+    "Morehouse C",
+    "de los Reyes M",
+    "Higgs BW",
+    "Boutrin A",
+    "White B",
+    "Coyle A",
+    "Krueger J",
+    "Kiener PA",
+    "Jallal B"
+   ],
+   "year": "2008",
+   "journal": "PLoS One",
+   "volume": "3",
+   "pages": "e2737",
+   "doi": "10.1371/journal.pone.0002737",
+   "title": "Type I interferon: potential therapeutic target for psoriasis?"
+  },
+  "18716044": {
+   "authors": [
+    "Lanza IR",
+    "Short DK",
+    "Short KR",
+    "Raghavakaimal S",
+    "Basu R",
+    "Joyner MJ",
+    "McConnell JP",
+    "Nair KS"
+   ],
+   "year": "2008",
+   "journal": "Diabetes",
+   "volume": "57",
+   "pages": "2933-42",
+   "doi": "10.2337/db08-0349",
+   "title": "Endurance exercise as a countermeasure for aging."
+  },
+  "18721452": {
+   "authors": [
+    "Huber R",
+    "Hummert C",
+    "Gausmann U",
+    "Pohlers D",
+    "Koczan D",
+    "Guthke R",
+    "Kinne RW"
+   ],
+   "year": "2008",
+   "journal": "Arthritis Res Ther",
+   "volume": "10",
+   "pages": "R98",
+   "doi": "10.1186/ar2485",
+   "title": "Identification of intra-group, inter-individual, and gene-specific variances in mRNA expression profiles in the rheumatoid arthritis synovial membrane."
+  },
+  "18832152": {
+   "authors": [
+    "Berchtold NC",
+    "Cribbs DH",
+    "Coleman PD",
+    "Rogers J",
+    "Head E",
+    "Kim R",
+    "Beach T",
+    "Miller C",
+    "Troncoso J",
+    "Trojanowski JQ",
+    "Zielke HR",
+    "Cotman CW"
+   ],
+   "year": "2008",
+   "journal": "Proc Natl Acad Sci U S A",
+   "volume": "105",
+   "pages": "15605-10",
+   "doi": "10.1073/pnas.0806883105",
+   "title": "Gene expression changes in the course of normal brain aging are sexually dimorphic."
+  },
+  "19169254": {
+   "authors": [
+    "Nair RP",
+    "Duffin KC",
+    "Helms C",
+    "Ding J",
+    "Stuart PE",
+    "Goldgar D",
+    "Gudjonsson JE",
+    "Li Y",
+    "Tejasvi T",
+    "Feng BJ",
+    "Ruether A",
+    "Schreiber S",
+    "Weichenthal M",
+    "Gladman D",
+    "Rahman P",
+    "Schrodi SJ",
+    "Prahalad S",
+    "Guthery SL",
+    "Fischer J",
+    "Liao W",
+    "Kwok PY",
+    "Menter A",
+    "Lathrop GM",
+    "Wise CA",
+    "Begovich AB",
+    "Voorhees JJ",
+    "Elder JT",
+    "Krueger GG",
+    "Bowcock AM",
+    "Abecasis GR",
+    "Collaborative Association Study of Psoriasis"
+   ],
+   "year": "2009",
+   "journal": "Nat Genet",
+   "volume": "41",
+   "pages": "199-204",
+   "doi": "10.1038/ng.311",
+   "title": "Genome-wide scan reveals association of psoriasis with IL-23 and NF-kappaB pathways."
+  },
+  "19223260": {
+   "authors": [
+    "Lei SF",
+    "Wu S",
+    "Li LM",
+    "Deng FY",
+    "Xiao SM",
+    "Jiang C",
+    "Chen Y",
+    "Jiang H",
+    "Yang F",
+    "Tan LJ",
+    "Sun X",
+    "Zhu XZ",
+    "Liu MY",
+    "Liu YZ",
+    "Chen XD",
+    "Deng HW"
+   ],
+   "year": "2009",
+   "journal": "Bone",
+   "volume": "44",
+   "pages": "1010-4",
+   "doi": "10.1016/j.bone.2008.05.016",
+   "title": "An in vivo genome wide gene expression study of circulating monocytes suggested GBP1, STAT1 and CXCL10 as novel risk genes for the differentiation of peak bone mass."
+  },
+  "19834973": {
+   "authors": [
+    "Bjerrum JT",
+    "Hansen M",
+    "Olsen J",
+    "Nielsen OH"
+   ],
+   "year": "2010",
+   "journal": "Inflamm Bowel Dis",
+   "volume": "16",
+   "pages": "999-1007",
+   "doi": "10.1002/ibd.21142",
+   "title": "Genome-wide gene expression analysis of mucosal colonic biopsies and isolated colonocytes suggests a continuous inflammatory state in the lamina propria of patients with quiescent ulcerative colitis."
+  },
+  "20064235": {
+   "authors": [
+    "Popovici V",
+    "Chen W",
+    "Gallas BG",
+    "Hatzis C",
+    "Shi W",
+    "Samuelson FW",
+    "Nikolsky Y",
+    "Tsyganova M",
+    "Ishkin A",
+    "Nikolskaya T",
+    "Hess KR",
+    "Valero V",
+    "Booser D",
+    "Delorenzi M",
+    "Hortobagyi GN",
+    "Shi L",
+    "Symmans WF",
+    "Pusztai L"
+   ],
+   "year": "2010",
+   "journal": "Breast Cancer Res",
+   "volume": "12",
+   "pages": "R5",
+   "doi": "10.1186/bcr2468",
+   "title": "Effect of training-sample size and classification difficulty on the accuracy of genomic predictors."
+  },
+  "20676074": {
+   "authors": [
+    "Shi L",
+    "Campbell G",
+    "Jones WD",
+    "Campagne F",
+    "Wen Z",
+    "Walker SJ",
+    "Su Z",
+    "Chu TM",
+    "Goodsaid FM",
+    "Pusztai L",
+    "Shaughnessy JD Jr",
+    "Oberthuer A",
+    "Thomas RS",
+    "Paules RS",
+    "Fielden M",
+    "Barlogie B",
+    "Chen W",
+    "Du P",
+    "Fischer M",
+    "Furlanello C",
+    "Gallas BD",
+    "Ge X",
+    "Megherbi DB",
+    "Symmans WF",
+    "Wang MD",
+    "Zhang J",
+    "Bitter H",
+    "Brors B",
+    "Bushel PR",
+    "Bylesjo M",
+    "Chen M",
+    "Cheng J",
+    "Cheng J",
+    "Chou J",
+    "Davison TS",
+    "Delorenzi M",
+    "Deng Y",
+    "Devanarayan V",
+    "Dix DJ",
+    "Dopazo J",
+    "Dorff KC",
+    "Elloumi F",
+    "Fan J",
+    "Fan S",
+    "Fan X",
+    "Fang H",
+    "Gonzaludo N",
+    "Hess KR",
+    "Hong H",
+    "Huan J",
+    "Irizarry RA",
+    "Judson R",
+    "Juraeva D",
+    "Lababidi S",
+    "Lambert CG",
+    "Li L",
+    "Li Y",
+    "Li Z",
+    "Lin SM",
+    "Liu G",
+    "Lobenhofer EK",
+    "Luo J",
+    "Luo W",
+    "McCall MN",
+    "Nikolsky Y",
+    "Pennello GA",
+    "Perkins RG",
+    "Philip R",
+    "Popovici V",
+    "Price ND",
+    "Qian F",
+    "Scherer A",
+    "Shi T",
+    "Shi W",
+    "Sung J",
+    "Thierry-Mieg D",
+    "Thierry-Mieg J",
+    "Thodima V",
+    "Trygg J",
+    "Vishnuvajjala L",
+    "Wang SJ",
+    "Wu J",
+    "Wu Y",
+    "Xie Q",
+    "Yousef WA",
+    "Zhang L",
+    "Zhang X",
+    "Zhong S",
+    "Zhou Y",
+    "Zhu S",
+    "Arasappan D",
+    "Bao W",
+    "Lucas AB",
+    "Berthold F",
+    "Brennan RJ",
+    "Buness A",
+    "Catalano JG",
+    "Chang C",
+    "Chen R",
+    "Cheng Y",
+    "Cui J",
+    "Czika W",
+    "Demichelis F",
+    "Deng X",
+    "Dosymbekov D",
+    "Eils R",
+    "Feng Y",
+    "Fostel J",
+    "Fulmer-Smentek S",
+    "Fuscoe JC",
+    "Gatto L",
+    "Ge W",
+    "Goldstein DR",
+    "Guo L",
+    "Halbert DN",
+    "Han J",
+    "Harris SC",
+    "Hatzis C",
+    "Herman D",
+    "Huang J",
+    "Jensen RV",
+    "Jiang R",
+    "Johnson CD",
+    "Jurman G",
+    "Kahlert Y",
+    "Khuder SA",
+    "Kohl M",
+    "Li J",
+    "Li L",
+    "Li M",
+    "Li QZ",
+    "Li S",
+    "Li Z",
+    "Liu J",
+    "Liu Y",
+    "Liu Z",
+    "Meng L",
+    "Madera M",
+    "Martinez-Murillo F",
+    "Medina I",
+    "Meehan J",
+    "Miclaus K",
+    "Moffitt RA",
+    "Montaner D",
+    "Mukherjee P",
+    "Mulligan GJ",
+    "Neville P",
+    "Nikolskaya T",
+    "Ning B",
+    "Page GP",
+    "Parker J",
+    "Parry RM",
+    "Peng X",
+    "Peterson RL",
+    "Phan JH",
+    "Quanz B",
+    "Ren Y",
+    "Riccadonna S",
+    "Roter AH",
+    "Samuelson FW",
+    "Schumacher MM",
+    "Shambaugh JD",
+    "Shi Q",
+    "Shippy R",
+    "Si S",
+    "Smalter A",
+    "Sotiriou C",
+    "Soukup M",
+    "Staedtler F",
+    "Steiner G",
+    "Stokes TH",
+    "Sun Q",
+    "Tan PY",
+    "Tang R",
+    "Tezak Z",
+    "Thorn B",
+    "Tsyganova M",
+    "Turpaz Y",
+    "Vega SC",
+    "Visintainer R",
+    "von Frese J",
+    "Wang C",
+    "Wang E",
+    "Wang J",
+    "Wang W",
+    "Westermann F",
+    "Willey JC",
+    "Woods M",
+    "Wu S",
+    "Xiao N",
+    "Xu J",
+    "Xu L",
+    "Yang L",
+    "Zeng X",
+    "Zhang J",
+    "Zhang L",
+    "Zhang M",
+    "Zhao C",
+    "Puri RK",
+    "Scherf U",
+    "Tong W",
+    "Wolfinger RD",
+    "MAQC Consortium"
+   ],
+   "year": "2010",
+   "journal": "Nat Biotechnol",
+   "volume": "28",
+   "pages": "827-38",
+   "doi": "10.1038/nbt.1665",
+   "title": "The MicroArray Quality Control (MAQC)-II study of common practices for the development and validation of microarray-based predictive models."
+  },
+  "20838618": {
+   "authors": [
+    "Astarita G",
+    "Jung KM",
+    "Berchtold NC",
+    "Nguyen VQ",
+    "Gillen DL",
+    "Head E",
+    "Cotman CW",
+    "Piomelli D"
+   ],
+   "year": "2010",
+   "journal": "PLoS One",
+   "volume": "5",
+   "pages": "e12538",
+   "doi": "10.1371/journal.pone.0012538",
+   "title": "Deficient liver biosynthesis of docosahexaenoic acid correlates with cognitive impairment in Alzheimer's disease."
+  },
+  "20926834": {
+   "authors": [
+    "Zheng B",
+    "Liao Z",
+    "Locascio JJ",
+    "Lesniak KA",
+    "Roderick SS",
+    "Watt ML",
+    "Eklund AC",
+    "Zhang-James Y",
+    "Kim PD",
+    "Hauser MA",
+    "Gr\u00fcnblatt E",
+    "Moran LB",
+    "Mandel SA",
+    "Riederer P",
+    "Miller RM",
+    "Federoff HJ",
+    "W\u00fcllner U",
+    "Papapetropoulos S",
+    "Youdim MB",
+    "Cantuti-Castelvetri I",
+    "Young AB",
+    "Vance JM",
+    "Davis RL",
+    "Hedreen JC",
+    "Adler CH",
+    "Beach TG",
+    "Graeber MB",
+    "Middleton FA",
+    "Rochet JC",
+    "Scherzer CR",
+    "Global PD Gene Expression (GPEX) Consortium"
+   ],
+   "year": "2010",
+   "journal": "Sci Transl Med",
+   "volume": "2",
+   "pages": "52ra73",
+   "doi": "10.1126/scitranslmed.3001059",
+   "title": "PGC-1\u03b1, a potential therapeutic target for early intervention in Parkinson's disease."
+  },
+  "21129726": {
+   "authors": [
+    "Ding J",
+    "Gudjonsson JE",
+    "Liang L",
+    "Stuart PE",
+    "Li Y",
+    "Chen W",
+    "Weichenthal M",
+    "Ellinghaus E",
+    "Franke A",
+    "Cookson W",
+    "Nair RP",
+    "Elder JT",
+    "Abecasis GR"
+   ],
+   "year": "2010",
+   "journal": "Am J Hum Genet",
+   "volume": "87",
+   "pages": "779-89",
+   "doi": "10.1016/j.ajhg.2010.10.024",
+   "title": "Gene expression in skin and lymphoblastoid cells: Refined statistical method reveals extensive overlap in cis-eQTL signals."
+  },
+  "21483750": {
+   "authors": [
+    "Swindell WR",
+    "Johnston A",
+    "Carbajal S",
+    "Han G",
+    "Wohn C",
+    "Lu J",
+    "Xing X",
+    "Nair RP",
+    "Voorhees JJ",
+    "Elder JT",
+    "Wang XJ",
+    "Sano S",
+    "Prens EP",
+    "DiGiovanni J",
+    "Pittelkow MR",
+    "Ward NL",
+    "Gudjonsson JE"
+   ],
+   "year": "2011",
+   "journal": "PLoS One",
+   "volume": "6",
+   "pages": "e18266",
+   "doi": "10.1371/journal.pone.0018266",
+   "title": "Genome-wide expression profiling of five mouse models identifies similarities and differences with human psoriasis."
+  },
+  "22302958": {
+   "authors": [
+    "Raue U",
+    "Trappe TA",
+    "Estrem ST",
+    "Qian HR",
+    "Helvering LM",
+    "Smith RC",
+    "Trappe S"
+   ],
+   "year": "2012",
+   "journal": "J Appl Physiol (1985)",
+   "volume": "112",
+   "pages": "1625-36",
+   "doi": "10.1152/japplphysiol.00435.2011",
+   "title": "Transcriptome signature of resistance exercise adaptations: mixed muscle and fiber type specific profiles in young and old adults."
+  },
+  "22320227": {
+   "authors": [
+    "Miyake T",
+    "Nakayama T",
+    "Naoi Y",
+    "Yamamoto N",
+    "Otani Y",
+    "Kim SJ",
+    "Shimazu K",
+    "Shimomura A",
+    "Maruyama N",
+    "Tamaki Y",
+    "Noguchi S"
+   ],
+   "year": "2012",
+   "journal": "Cancer Sci",
+   "volume": "103",
+   "pages": "913-20",
+   "doi": "10.1111/j.1349-7006.2012.02231.x",
+   "title": "GSTP1 expression predicts poor pathological complete response to neoadjuvant chemotherapy in ER-negative breast cancer."
+  },
+  "22763790": {
+   "authors": [
+    "Su\u00e1rez-Fari\u00f1as M",
+    "Li K",
+    "Fuentes-Duculan J",
+    "Hayden K",
+    "Brodmerkel C",
+    "Krueger JG"
+   ],
+   "year": "2012",
+   "journal": "J Invest Dermatol",
+   "volume": "132",
+   "pages": "2552-64",
+   "doi": "10.1038/jid.2012.184",
+   "title": "Expanding the psoriasis disease profile: interrogation of the skin and serum of patients with moderate-to-severe psoriasis."
+  },
+  "22824372": {
+   "authors": [
+    "Cribbs DH",
+    "Berchtold NC",
+    "Perreau V",
+    "Coleman PD",
+    "Rogers J",
+    "Tenner AJ",
+    "Cotman CW"
+   ],
+   "year": "2012",
+   "journal": "J Neuroinflammation",
+   "volume": "9",
+   "pages": "179",
+   "doi": "10.1186/1742-2094-9-179",
+   "title": "Extensive innate immune gene activation accompanies brain aging, increasing vulnerability to cognitive decline and neurodegeneration: a microarray study."
+  },
+  "23135761": {
+   "authors": [
+    "Planell N",
+    "Lozano JJ",
+    "Mora-Buch R",
+    "Masamunt MC",
+    "Jimeno M",
+    "Ord\u00e1s I",
+    "Esteller M",
+    "Ricart E",
+    "Piqu\u00e9 JM",
+    "Pan\u00e9s J",
+    "Salas A"
+   ],
+   "year": "2013",
+   "journal": "Gut",
+   "volume": "62",
+   "pages": "967-76",
+   "doi": "10.1136/gutjnl-2012-303333",
+   "title": "Transcriptional analysis of the intestinal mucosa of patients with ulcerative colitis in remission reveals lasting epithelial cell alterations."
+  },
+  "23206327": {
+   "authors": [
+    "S\u00e1rv\u00e1ri M",
+    "Hrabovszky E",
+    "Kall\u00f3 I",
+    "Solymosi N",
+    "Lik\u00f3 I",
+    "Berchtold N",
+    "Cotman C",
+    "Liposits Z"
+   ],
+   "year": "2012",
+   "journal": "J Neuroinflammation",
+   "volume": "9",
+   "pages": "264",
+   "doi": "10.1186/1742-2094-9-264",
+   "title": "Menopause leads to elevated expression of macrophage-associated genes in the aging frontal cortex: rat and human studies identify strikingly similar changes."
+  },
+  "23273601": {
+   "authors": [
+    "Berchtold NC",
+    "Coleman PD",
+    "Cribbs DH",
+    "Rogers J",
+    "Gillen DL",
+    "Cotman CW"
+   ],
+   "year": "2013",
+   "journal": "Neurobiol Aging",
+   "volume": "34",
+   "pages": "1653-61",
+   "doi": "10.1016/j.neurobiolaging.2012.11.024",
+   "title": "Synaptic genes are extensively downregulated across multiple brain regions in normal human aging and Alzheimer's disease."
+  },
+  "23308107": {
+   "authors": [
+    "Bigler J",
+    "Rand HA",
+    "Kerkof K",
+    "Timour M",
+    "Russell CB"
+   ],
+   "year": "2013",
+   "journal": "PLoS One",
+   "volume": "8",
+   "pages": "e52242",
+   "doi": "10.1371/journal.pone.0052242",
+   "title": "Cross-study homogeneity of psoriasis gene expression in skin across a large expression range."
+  },
+  "23340299": {
+   "authors": [
+    "Horak CE",
+    "Pusztai L",
+    "Xing G",
+    "Trifan OC",
+    "Saura C",
+    "Tseng LM",
+    "Chan S",
+    "Welcher R",
+    "Liu D"
+   ],
+   "year": "2013",
+   "journal": "Clin Cancer Res",
+   "volume": "19",
+   "pages": "1587-95",
+   "doi": "10.1158/1078-0432.CCR-12-1359",
+   "title": "Biomarker analysis of neoadjuvant doxorubicin/cyclophosphamide followed by ixabepilone or Paclitaxel in early-stage breast cancer."
+  },
+  "23595620": {
+   "authors": [
+    "Hokama M",
+    "Oka S",
+    "Leon J",
+    "Ninomiya T",
+    "Honda H",
+    "Sasaki K",
+    "Iwaki T",
+    "Ohara T",
+    "Sasaki T",
+    "LaFerla FM",
+    "Kiyohara Y",
+    "Nakabeppu Y"
+   ],
+   "year": "2014",
+   "journal": "Cereb Cortex",
+   "volume": "24",
+   "pages": "2476-88",
+   "doi": "10.1093/cercor/bht101",
+   "title": "Altered expression of diabetes-related genes in Alzheimer's disease brains: the Hisayama study."
+  },
+  "23999428": {
+   "authors": [
+    "Blair LJ",
+    "Nordhues BA",
+    "Hill SE",
+    "Scaglione KM",
+    "O'Leary JC 3rd",
+    "Fontaine SN",
+    "Breydo L",
+    "Zhang B",
+    "Li P",
+    "Wang L",
+    "Cotman C",
+    "Paulson HL",
+    "Muschol M",
+    "Uversky VN",
+    "Klengel T",
+    "Binder EB",
+    "Kayed R",
+    "Golde TE",
+    "Berchtold N",
+    "Dickey CA"
+   ],
+   "year": "2013",
+   "journal": "J Clin Invest",
+   "volume": "123",
+   "pages": "4158-69",
+   "doi": "10.1172/JCI69003",
+   "title": "Accelerated neurodegeneration through chaperone-mediated oligomerization of tau."
+  },
+  "24443618": {
+   "authors": [
+    "Prat A",
+    "Bianchini G",
+    "Thomas M",
+    "Belousov A",
+    "Cheang MC",
+    "Koehler A",
+    "G\u00f3mez P",
+    "Semiglazov V",
+    "Eiermann W",
+    "Tjulandin S",
+    "Byakhow M",
+    "Bermejo B",
+    "Zambetti M",
+    "Vazquez F",
+    "Gianni L",
+    "Baselga J"
+   ],
+   "year": "2014",
+   "journal": "Clin Cancer Res",
+   "volume": "20",
+   "pages": "511-21",
+   "doi": "10.1158/1078-0432.CCR-13-0239",
+   "title": "Research-based PAM50 subtype predictor identifies higher responses and improved survival outcomes in HER2-positive breast cancer in the NOAH study."
+  },
+  "24690414": {
+   "authors": [
+    "Woetzel D",
+    "Huber R",
+    "Kupfer P",
+    "Pohlers D",
+    "Pfaff M",
+    "Driesch D",
+    "H\u00e4upl T",
+    "Koczan D",
+    "Stiehl P",
+    "Guthke R",
+    "Kinne RW"
+   ],
+   "year": "2014",
+   "journal": "Arthritis Res Ther",
+   "volume": "16",
+   "pages": "R84",
+   "doi": "10.1186/ar4526",
+   "title": "Identification of rheumatoid arthritis and osteoarthritis patients by transcriptome-based rule set generation."
+  },
+  "26087293": {
+   "authors": [
+    "Dijkstra AA",
+    "Ingrassia A",
+    "de Menezes RX",
+    "van Kesteren RE",
+    "Rozemuller AJ",
+    "Heutink P",
+    "van de Berg WD"
+   ],
+   "year": "2015",
+   "journal": "PLoS One",
+   "volume": "10",
+   "pages": "e0128651",
+   "doi": "10.1371/journal.pone.0128651",
+   "title": "Evidence for Immune Response, Axonal Dysfunction and Reduced Endocytosis in the Substantia Nigra in Early Stage Parkinson's Disease."
+  },
+  "26313692": {
+   "authors": [
+    "Vanhove W",
+    "Peeters PM",
+    "Staelens D",
+    "Schraenen A",
+    "Van der Goten J",
+    "Cleynen I",
+    "De Schepper S",
+    "Van Lommel L",
+    "Reynaert NL",
+    "Schuit F",
+    "Van Assche G",
+    "Ferrante M",
+    "De Hertogh G",
+    "Wouters EF",
+    "Rutgeerts P",
+    "Vermeire S",
+    "Nys K",
+    "Arijs I"
+   ],
+   "year": "2015",
+   "journal": "Inflamm Bowel Dis",
+   "volume": "21",
+   "pages": "2673-82",
+   "doi": "10.1097/MIB.0000000000000535",
+   "title": "Strong Upregulation of AIM2 and IFI16 Inflammasomes in the Mucosa of Patients with Active Inflammatory Bowel Disease."
+  },
+  "27667537": {
+   "authors": [
+    "Correa da Rosa J",
+    "Kim J",
+    "Tian S",
+    "Tomalin LE",
+    "Krueger JG",
+    "Su\u00e1rez-Fari\u00f1as M"
+   ],
+   "year": "2017",
+   "journal": "J Invest Dermatol",
+   "volume": "137",
+   "pages": "305-312",
+   "doi": "10.1016/j.jid.2016.09.015",
+   "title": "Shrinking the Psoriasis Assessment Gap: Early Gene-Expression Profiling Accurately Predicts Response to Long-Term Treatment."
+  },
+  "27870898": {
+   "authors": [
+    "Broeren MG",
+    "de Vries M",
+    "Bennink MB",
+    "van Lent PL",
+    "van der Kraan PM",
+    "Koenders MI",
+    "Thurlings RM",
+    "van de Loo FA"
+   ],
+   "year": "2016",
+   "journal": "PLoS One",
+   "volume": "11",
+   "pages": "e0167076",
+   "doi": "10.1371/journal.pone.0167076",
+   "title": "Functional Tissue Analysis Reveals Successful Cryopreservation of Human Osteoarthritic Synovium."
+  },
+  "29330445": {
+   "authors": [
+    "Zhou Y",
+    "Gao Y",
+    "Xu C",
+    "Shen H",
+    "Tian Q",
+    "Deng HW"
+   ],
+   "year": "2018",
+   "journal": "Sci Rep",
+   "volume": "8",
+   "pages": "668",
+   "doi": "10.1038/s41598-018-19196-2",
+   "title": "A novel approach for correction of crosstalk effects in pathway analysis and its application in osteoporosis research."
+  },
+  "29401083": {
+   "authors": [
+    "Li K",
+    "Strauss R",
+    "Ouahed J",
+    "Chan D",
+    "Telesco SE",
+    "Shouval DS",
+    "Canavan JB",
+    "Brodmerkel C",
+    "Snapper SB",
+    "Friedman JR"
+   ],
+   "year": "2018",
+   "journal": "J Pediatr Gastroenterol Nutr",
+   "volume": "67",
+   "pages": "45-52",
+   "doi": "10.1097/MPG.0000000000001898",
+   "title": "Molecular Comparison of Adult and Pediatric Ulcerative Colitis Indicates Broad Similarity of Molecular Pathways in Disease Tissue."
+  },
+  "29937276": {
+   "authors": [
+    "Readhead B",
+    "Haure-Mirande JV",
+    "Funk CC",
+    "Richards MA",
+    "Shannon P",
+    "Haroutunian V",
+    "Sano M",
+    "Liang WS",
+    "Beckmann ND",
+    "Price ND",
+    "Reiman EM",
+    "Schadt EE",
+    "Ehrlich ME",
+    "Gandy S",
+    "Dudley JT"
+   ],
+   "year": "2018",
+   "journal": "Neuron",
+   "volume": "99",
+   "pages": "64-82.e7",
+   "doi": "10.1016/j.neuron.2018.05.023",
+   "title": "Multiscale Analysis of Independent Alzheimer's Cohorts Finds Disruption of Molecular, Genetic, and Clinical Networks by Human Herpesvirus."
+  },
+  "30056508": {
+   "authors": [
+    "Zhou Y",
+    "Zhu W",
+    "Zhang L",
+    "Zeng Y",
+    "Xu C",
+    "Tian Q",
+    "Deng HW"
+   ],
+   "year": "2018",
+   "journal": "Calcif Tissue Int",
+   "volume": "103",
+   "pages": "581-588",
+   "doi": "10.1007/s00223-018-0457-6",
+   "title": "Transcriptomic Data Identified Key Transcription Factors for Osteoporosis in Caucasian Women."
+  },
+  "31073748": {
+   "authors": [
+    "Zhou Y",
+    "Xu C",
+    "Zhu W",
+    "He H",
+    "Zhang L",
+    "Tang B",
+    "Zeng Y",
+    "Tian Q",
+    "Deng HW"
+   ],
+   "year": "2019",
+   "journal": "Calcif Tissue Int",
+   "volume": "105",
+   "pages": "183-192",
+   "doi": "10.1007/s00223-019-00555-8",
+   "title": "Long Noncoding RNA Analyses for Osteoporosis Risk in Caucasian Women."
+  },
+  "31862890": {
+   "authors": [
+    "Migliavacca E",
+    "Tay SKH",
+    "Patel HP",
+    "Sonntag T",
+    "Civiletto G",
+    "McFarlane C",
+    "Forrester T",
+    "Barton SJ",
+    "Leow MK",
+    "Antoun E",
+    "Charpagne A",
+    "Seng Chong Y",
+    "Descombes P",
+    "Feng L",
+    "Francis-Emmanuel P",
+    "Garratt ES",
+    "Giner MP",
+    "Green CO",
+    "Karaz S",
+    "Kothandaraman N",
+    "Marquis J",
+    "Metairon S",
+    "Moco S",
+    "Nelson G",
+    "Ngo S",
+    "Pleasants T",
+    "Raymond F",
+    "Sayer AA",
+    "Ming Sim C",
+    "Slater-Jefferies J",
+    "Syddall HE",
+    "Fang Tan P",
+    "Titcombe P",
+    "Vaz C",
+    "Westbury LD",
+    "Wong G",
+    "Yonghui W",
+    "Cooper C",
+    "Sheppard A",
+    "Godfrey KM",
+    "Lillycrop KA",
+    "Karnani N",
+    "Feige JN"
+   ],
+   "year": "2019",
+   "journal": "Nat Commun",
+   "volume": "10",
+   "pages": "5808",
+   "doi": "10.1038/s41467-019-13694-1",
+   "title": "Mitochondrial oxidative capacity and NAD(+) biosynthesis are reduced in human sarcopenia across ethnicities."
+  },
+  "38504132": {
+   "authors": [
+    "Membrez M",
+    "Migliavacca E",
+    "Christen S",
+    "Yaku K",
+    "Trieu J",
+    "Lee AK",
+    "Morandini F",
+    "Giner MP",
+    "Stiner J",
+    "Makarov MV",
+    "Garratt ES",
+    "Vasiloglou MF",
+    "Chanvillard L",
+    "Dalbram E",
+    "Ehrlich AM",
+    "Sanchez-Garcia JL",
+    "Canto C",
+    "Karagounis LG",
+    "Treebak JT",
+    "Migaud ME",
+    "Heshmat R",
+    "Razi F",
+    "Karnani N",
+    "Ostovar A",
+    "Farzadfar F",
+    "Tay SKH",
+    "Sanders MJ",
+    "Lillycrop KA",
+    "Godfrey KM",
+    "Nakagawa T",
+    "Moco S",
+    "Koopman R",
+    "Lynch GS",
+    "Sorrentino V",
+    "Feige JN"
+   ],
+   "year": "2024",
+   "journal": "Nat Metab",
+   "volume": "6",
+   "pages": "433-447",
+   "doi": "10.1038/s42255-024-00997-x",
+   "title": "Trigonelline is an NAD(+) precursor that improves muscle function during ageing and is reduced in human sarcopenia."
+  }
+ }
+}

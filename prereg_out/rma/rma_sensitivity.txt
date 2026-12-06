@@ -1,0 +1,57 @@
+### 1. Offset between the age groups in GSE1428 (12 older / 10 young), probe-set level
+  deposited matrix: 22283 probe sets, linear scale; RMA: 22283 probe sets
+  CEL files, perfect-match probes (no processing)                                  | array median: older  8.673, young  9.069 | AUC of a lower median 0.733
+  scan dates (arrays per date and group):
+               older  young
+    scan date              
+    07/01/03       7      6
+    07/10/03       5      1
+    07/11/03       0      3
+  RMA without the normalisation step                         lower in older  98.9% | array median: older  7.076, young  7.514 | AUC of a lower median 0.792
+  MAS5 from the CEL files (log2)                             lower in older  56.6% | array median: older  7.929, young  7.955 | AUC of a lower median 0.592
+  deposited values (log2)                                    lower in older  90.2% | array median: older  5.779, young  6.193 | AUC of a lower median 0.733
+  deposited values, log2 + quantile normalisation            lower in older  51.5% | array median: older  5.967, young  5.967 | AUC of a lower median 0.500
+  RMA                                                        lower in older  50.0% | array median: older  7.352, young  7.355 | AUC of a lower median 0.617
+
+  agreement on 22283 probe sets present in both:
+    within an array, deposited (log2) against RMA: Pearson r median 0.749 (range 0.701 to 0.769)
+    within an array, deposited (log2) against MAS5: Pearson r median 1.000 (range 0.999 to 1.000); median log2 difference per array: older -2.150, young -1.761
+    Welch t per probe set, deposited + quantile normalisation against RMA: Spearman 0.473
+      top 24 by |t|: 2 shared
+      top 100 by |t|: 20 shared
+      top 500 by |t|: 128 shared
+
+### 2. Pre-screen and relevance-only panel, pipeline functions, normalised arm
+  GSE1428: per-sample normalisation = quantile
+  GSE1428: 22 samples x 13101 genes (12 case / 10 control)
+  GSE1428: per-sample normalisation = quantile
+  GSE1428: 22 samples x 13101 genes (12 case / 10 control)
+  GSE1428: 22 samples x 13101 genes (12 case / 10 control)
+  GSE9103: per-sample normalisation = quantile
+  GSE9103: 20 samples x 21754 genes (10 case / 10 control)
+  GSE28422: per-sample normalisation = quantile
+  GSE28422: 54 samples x 21754 genes (24 case / 30 control)
+  genes shared by the discovery matrices and the two validation cohorts: 13101
+  anchor: deposited matrix reproduces the frozen pool: yes; the frozen relevance-only panel: yes
+  deposited + quantile normalisation: genes lower in older 51.1%; pool shares 24 of 24 genes with the frozen pool; relevance-only panel shares 8 of 8
+      rank by |t| of the frozen pool genes: median 12, 24 within the top 100, 24 within the top 500
+      pool: AIMP2 ATG5 ATP5C1 C1QA CEBPB CHCHD3 COX5A DAAM2 FAM69A FEZ2 H3F3AP4 HMGXB4 HOXB2 MDH2 MRPS33 MYL6B PCDHGA1 PCNT SLC38A1 SLIT2 SUCLG1 TBC1D1 TMX2 TPI1
+      relevance only: ATP5C1 CHCHD3 FEZ2 HOXB2 MRPS33 SLC38A1 SUCLG1 TBC1D1
+  RMA (then the same arm): genes lower in older 53.8%; pool shares 7 of 24 genes with the frozen pool; relevance-only panel shares 0 of 8
+      rank by |t| of the frozen pool genes: median 52, 15 within the top 100, 20 within the top 500
+      pool: ATP6V1G2-DDX39B CEBPB CHCHD3 COX5B CYC1 DAAM2 DEXI DYNC2LI1 FAM162A FEZ2 GOT2 ING3 MDH2 MYL6B OR7E37P PGM1 RNF5P1 SERPINA5 SMAD3 SNRNP25 TPI1 TPR TRA2A WDR12
+      relevance only: ATP6V1G2-DDX39B CEBPB DEXI ING3 MDH2 SMAD3 TPI1 WDR12
+  RMA, no further normalisation: genes lower in older 51.1%; pool shares 5 of 24 genes with the frozen pool; relevance-only panel shares 1 of 8
+      rank by |t| of the frozen pool genes: median 155, 8 within the top 100, 17 within the top 500
+      pool: CIRBP COL21A1 CYB5R3 DAAM2 DHRS4L2 DYNC2LI1 FEZ2 ING3 MIR15A MYL6B OR7E37P OR7E47P PCDHGA8 SEC22A SERPINA5 SKAP2 SLC25A16 SLC38A1 SLIT2 SMAD3 TPR TRA2A UCHL3 ZNF701
+      relevance only: CYB5R3 DAAM2 DYNC2LI1 ING3 MIR15A OR7E37P SLC38A1 SMAD3
+
+### 3. External AUC (classifier trained on the discovery matrix named in the row, applied without refitting)
+  frozen relevance-only panel, trained on deposited + QN (anchor)    GSE9103 0.980 (0.906 to 1.000) GSE28422 0.988 (0.956 to 1.000)
+  frozen relevance-only panel, trained on RMA                        GSE9103 0.990 (0.939 to 1.000) GSE28422 0.981 (0.945 to 1.000)
+  RMA relevance-only panel, trained on RMA                           GSE9103 0.930 (0.781 to 1.000) GSE28422 0.936 (0.858 to 0.993)
+  mean of 500 random 8-gene panels from the pool of: deposited + quantile normalisation   GSE9103 0.943 GSE28422 0.957
+  mean of 500 random 8-gene panels from the pool of: RMA (then the same arm)              GSE9103 0.918 GSE28422 0.888
+  intervals: percentile bootstrap over test arrays; GSE28422 holds two biopsies of most participants, so its interval is too narrow.
+
+written: prereg_out/rma/rma_sensitivity.json

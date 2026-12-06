@@ -1,0 +1,330 @@
+{
+ "cel_pm_median": {
+  "older": 8.673416666666666,
+  "young": 9.06941,
+  "auc_lower_median": 0.7333333333333333
+ },
+ "scan_dates": {
+  "07/01/03": {
+   "older": 7,
+   "young": 6
+  },
+  "07/10/03": {
+   "older": 5,
+   "young": 1
+  },
+  "07/11/03": {
+   "older": 0,
+   "young": 3
+  }
+ },
+ "offset": {
+  "RMA without the normalisation step": {
+   "share_lower_in_older": 98.91845801732262,
+   "median_older": 7.0757425000000005,
+   "median_young": 7.5140329999999995,
+   "auc_lower_median": 0.7916666666666666,
+   "features": 22283
+  },
+  "MAS5 from the CEL files (log2)": {
+   "share_lower_in_older": 56.58125028048288,
+   "median_older": 7.929251621762266,
+   "median_young": 7.954657438974775,
+   "auc_lower_median": 0.5916666666666667,
+   "features": 22283
+  },
+  "deposited values (log2)": {
+   "share_lower_in_older": 90.16290445631199,
+   "median_older": 5.779094469572784,
+   "median_young": 6.193494721633447,
+   "auc_lower_median": 0.7333333333333333,
+   "features": 22283
+  },
+  "deposited values, log2 + quantile normalisation": {
+   "share_lower_in_older": 51.51011982228605,
+   "median_older": 5.967458220509447,
+   "median_young": 5.967458220509448,
+   "auc_lower_median": 0.5,
+   "features": 22283
+  },
+  "RMA": {
+   "share_lower_in_older": 50.0022438630346,
+   "median_older": 7.351795833333333,
+   "median_young": 7.355127,
+   "auc_lower_median": 0.6166666666666667,
+   "features": 22283
+  }
+ },
+ "deposited_vs_mas5": {
+  "r_median": 0.9999583356311218,
+  "shift_older": -2.1504260084347058,
+  "shift_young": -1.7612773507258261
+ },
+ "probe_level_t_spearman": 0.47318296371998914,
+ "within_array_r_rma_median": 0.7494535154130626,
+ "anchor": {
+  "pool": true,
+  "relevance_only": true
+ },
+ "selection": {
+  "deposited + quantile normalisation": {
+   "share_lower_in_older": 51.13350125944584,
+   "pool": [
+    "AIMP2",
+    "ATG5",
+    "ATP5C1",
+    "C1QA",
+    "CEBPB",
+    "CHCHD3",
+    "COX5A",
+    "DAAM2",
+    "FAM69A",
+    "FEZ2",
+    "H3F3AP4",
+    "HMGXB4",
+    "HOXB2",
+    "MDH2",
+    "MRPS33",
+    "MYL6B",
+    "PCDHGA1",
+    "PCNT",
+    "SLC38A1",
+    "SLIT2",
+    "SUCLG1",
+    "TBC1D1",
+    "TMX2",
+    "TPI1"
+   ],
+   "relevance_only": [
+    "ATP5C1",
+    "CHCHD3",
+    "FEZ2",
+    "HOXB2",
+    "MRPS33",
+    "SLC38A1",
+    "SUCLG1",
+    "TBC1D1"
+   ],
+   "pool_shared_with_frozen": 24,
+   "relevance_shared_with_frozen": 8,
+   "frozen_pool_ranks": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "RMA (then the same arm)": {
+   "share_lower_in_older": 53.82031905961377,
+   "pool": [
+    "ATP6V1G2-DDX39B",
+    "CEBPB",
+    "CHCHD3",
+    "COX5B",
+    "CYC1",
+    "DAAM2",
+    "DEXI",
+    "DYNC2LI1",
+    "FAM162A",
+    "FEZ2",
+    "GOT2",
+    "ING3",
+    "MDH2",
+    "MYL6B",
+    "OR7E37P",
+    "PGM1",
+    "RNF5P1",
+    "SERPINA5",
+    "SMAD3",
+    "SNRNP25",
+    "TPI1",
+    "TPR",
+    "TRA2A",
+    "WDR12"
+   ],
+   "relevance_only": [
+    "ATP6V1G2-DDX39B",
+    "CEBPB",
+    "DEXI",
+    "ING3",
+    "MDH2",
+    "SMAD3",
+    "TPI1",
+    "WDR12"
+   ],
+   "pool_shared_with_frozen": 7,
+   "relevance_shared_with_frozen": 0,
+   "frozen_pool_ranks": [
+    2,
+    3,
+    4,
+    7,
+    11,
+    14,
+    18,
+    25,
+    31,
+    33,
+    37,
+    42,
+    63,
+    87,
+    89,
+    134,
+    166,
+    204,
+    245,
+    447,
+    642,
+    1933,
+    2481,
+    5611
+   ]
+  },
+  "RMA, no further normalisation": {
+   "share_lower_in_older": 51.11060224410351,
+   "pool": [
+    "CIRBP",
+    "COL21A1",
+    "CYB5R3",
+    "DAAM2",
+    "DHRS4L2",
+    "DYNC2LI1",
+    "FEZ2",
+    "ING3",
+    "MIR15A",
+    "MYL6B",
+    "OR7E37P",
+    "OR7E47P",
+    "PCDHGA8",
+    "SEC22A",
+    "SERPINA5",
+    "SKAP2",
+    "SLC25A16",
+    "SLC38A1",
+    "SLIT2",
+    "SMAD3",
+    "TPR",
+    "TRA2A",
+    "UCHL3",
+    "ZNF701"
+   ],
+   "relevance_only": [
+    "CYB5R3",
+    "DAAM2",
+    "DYNC2LI1",
+    "ING3",
+    "MIR15A",
+    "OR7E37P",
+    "SLC38A1",
+    "SMAD3"
+   ],
+   "pool_shared_with_frozen": 5,
+   "relevance_shared_with_frozen": 1,
+   "frozen_pool_ranks": [
+    3,
+    6,
+    8,
+    9,
+    17,
+    34,
+    41,
+    68,
+    106,
+    124,
+    139,
+    142,
+    168,
+    189,
+    391,
+    438,
+    463,
+    681,
+    710,
+    766,
+    790,
+    917,
+    2482,
+    5384
+   ]
+  }
+ },
+ "auc": {
+  "frozen relevance-only panel, trained on deposited + QN (anchor)": {
+   "GSE9103": {
+    "auc": 0.98,
+    "ci": [
+     0.90625,
+     1.0
+    ]
+   },
+   "GSE28422": {
+    "auc": 0.9875,
+    "ci": [
+     0.9560399159663866,
+     1.0
+    ]
+   }
+  },
+  "frozen relevance-only panel, trained on RMA": {
+   "GSE9103": {
+    "auc": 0.99,
+    "ci": [
+     0.9393939393939394,
+     1.0
+    ]
+   },
+   "GSE28422": {
+    "auc": 0.9805555555555555,
+    "ci": [
+     0.9452949245541837,
+     1.0
+    ]
+   }
+  },
+  "RMA relevance-only panel, trained on RMA": {
+   "GSE9103": {
+    "auc": 0.93,
+    "ci": [
+     0.78125,
+     1.0
+    ]
+   },
+   "GSE28422": {
+    "auc": 0.9361111111111111,
+    "ci": [
+     0.8579545454545454,
+     0.9926533255347594
+    ]
+   }
+  },
+  "random pool panels | deposited + quantile normalisation": {
+   "GSE9103": 0.94324,
+   "GSE28422": 0.956538888888889
+  },
+  "random pool panels | RMA (then the same arm)": {
+   "GSE9103": 0.91822,
+   "GSE28422": 0.8876555555555555
+  }
+ }
+}

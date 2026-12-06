@@ -1,0 +1,44 @@
+nohup: ignoring input
+  up to GDS250: 119 data sets read, 0 eligible, 6 min
+  up to GDS500: 284 data sets read, 1 eligible, 9 min
+  up to GDS750: 455 data sets read, 11 eligible, 13 min
+  up to GDS1000: 628 data sets read, 15 eligible, 16 min
+  up to GDS1250: 738 data sets read, 19 eligible, 19 min
+  up to GDS1500: 933 data sets read, 27 eligible, 23 min
+  up to GDS1750: 1116 data sets read, 32 eligible, 27 min
+  up to GDS2000: 1292 data sets read, 34 eligible, 31 min
+  up to GDS2250: 1510 data sets read, 40 eligible, 35 min
+  up to GDS2500: 1711 data sets read, 42 eligible, 39 min
+  up to GDS2750: 1935 data sets read, 50 eligible, 43 min
+  up to GDS3000: 2147 data sets read, 60 eligible, 48 min
+  up to GDS3250: 2348 data sets read, 71 eligible, 53 min
+  up to GDS3500: 2547 data sets read, 80 eligible, 57 min
+  up to GDS3750: 2772 data sets read, 88 eligible, 61 min
+  up to GDS4000: 3003 data sets read, 108 eligible, 66 min
+  up to GDS4250: 3223 data sets read, 119 eligible, 71 min
+  up to GDS4500: 3470 data sets read, 135 eligible, 75 min
+  up to GDS4750: 3595 data sets read, 146 eligible, 79 min
+  up to GDS5000: 3836 data sets read, 164 eligible, 84 min
+  up to GDS5250: 4018 data sets read, 174 eligible, 88 min
+  up to GDS5500: 4220 data sets read, 179 eligible, 92 min
+  up to GDS5750: 4304 data sets read, 179 eligible, 95 min
+  up to GDS6000: 4337 data sets read, 179 eligible, 97 min
+  up to GDS6250: 4348 data sets read, 179 eligible, 100 min
+  up to GDS6500: 4348 data sets read, 179 eligible, 102 min
+  up to GDS6750: 4348 data sets read, 179 eligible, 105 min
+  up to GDS7000: 4348 data sets read, 179 eligible, 107 min
+
+=== GDS offset survey
+data sets read: 4348 | eligible: 179 | errors: 0
+ineligible, by reason: {'ineligible: not human': 2593, 'ineligible: no eligible subset': 1250, 'ineligible: group below 8': 202, 'ineligible: value type log2 ratio': 60, 'ineligible: value type log ratio': 51, 'ineligible: value type log10 ratio': 9, 'ineligible: value type log e ratio': 3, 'ineligible: channels': 1}
+  all eligible   n  179 | share_raw: outside 35-65 7.8%, outside 20-80 0.6%, outside 10-90 0.0% | share_log2: outside 35-65 7.3%, outside 20-80 0.6%, outside 10-90 0.0% | share_qn: outside 35-65 1.1%, outside 20-80 0.0%, outside 10-90 0.0% | sample-median AUC at most 0.2 or at least 0.8: 9.5%
+      share_log2 quantiles (5, 25, 50, 75, 95): [34.4, 43.7, 48.9, 54.0, 60.9];  median |share - 50|: 5.4
+      of 13 flagged on the log2 scale, still flagged after quantile normalisation: 2
+  disease state  n  167 | share_raw: outside 35-65 8.4%, outside 20-80 0.6%, outside 10-90 0.0% | share_log2: outside 35-65 7.2%, outside 20-80 0.6%, outside 10-90 0.0% | share_qn: outside 35-65 1.2%, outside 20-80 0.0%, outside 10-90 0.0% | sample-median AUC at most 0.2 or at least 0.8: 8.4%
+      share_log2 quantiles (5, 25, 50, 75, 95): [34.6, 43.7, 48.7, 54.0, 61.1];  median |share - 50|: 5.4
+      of 12 flagged on the log2 scale, still flagged after quantile normalisation: 2
+  age            n   12 | share_raw: outside 35-65 0.0%, outside 20-80 0.0%, outside 10-90 0.0% | share_log2: outside 35-65 8.3%, outside 20-80 0.0%, outside 10-90 0.0% | share_qn: outside 35-65 0.0%, outside 20-80 0.0%, outside 10-90 0.0% | sample-median AUC at most 0.2 or at least 0.8: 25.0%
+      share_log2 quantiles (5, 25, 50, 75, 95): [36.0, 43.4, 49.8, 54.0, 58.0];  median |share - 50|: 5.4
+      of 1 flagged on the log2 scale, still flagged after quantile normalisation: 0
+index case (reference series GSE1428): not among the eligible data sets
+written: prereg_out/gds_offset_survey.jsonl and gds_offset_survey_eligible.json

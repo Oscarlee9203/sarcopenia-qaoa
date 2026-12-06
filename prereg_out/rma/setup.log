@@ -1,0 +1,15 @@
+micromamba 2.10.0
+creating the R environment (a few minutes) ...
+** testing if installed package keeps a record of temporary installation path
+* creating tarball
+packaged installation of ‘hgu133acdf’ as ‘hgu133acdf_2.18.0_R_x86_64-conda-linux-gnu.tar.gz’
+* DONE (hgu133acdf)
+* installing *binary* package ‘hgu133acdf’ ...
+* DONE (hgu133acdf)
+preprocessCore fails with threads in this container; rebuilding it without threading ...
+
+R 4.5.3 | affy 1.88.0 | preprocessCore 1.72.0 | hgu133acdf installed: TRUE 
+Warning messages:
+1: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘hgu133acdf’ 
+2: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘hgu133acdf’ 
+R environment ready

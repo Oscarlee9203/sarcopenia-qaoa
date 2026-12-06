@@ -1,0 +1,68 @@
+### 1. GSE1428: processing of the deposited values
+  summary: This series includes the global gene expression profile of the vastus lateralis muscle for 10 young (19-25 years old) and 12 older (70-80 years old) male subjects. || Keywords: other
+  supplementary_file: ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE1nnn/GSE1428/suppl/GSE1428_RAW.tar
+  title (22 distinct of 22): 413B || 413C || 413E
+  description (2 distinct of 22): Older (70-80 years old) male subject. Muscle biopsies were performed on the vastus lateralis.  RNA was extracted using T || Young (18-25 years old) male subject. Muscle biopsies were performed on the vastus lateralis.  RNA was extracted using T
+  description (1 distinct of 22): Keywords = Human, vastus lateralis, molecular mechanisms of sarcopenia
+  supplementary_file (22 distinct of 22): ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM23nnn/GSM23735/suppl/GSM23735.CEL.gz || ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM23nnn/GSM23736/suppl/GSM23736.CEL.gz || ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM23nnn/GSM23737/suppl/GSM23737.CEL.gz
+  submission_date (1 distinct of 22): May 24 2004
+
+### 2. GSE164471: GEO record
+  title: Skeletal Muscle Transcriptome in Healthy Aging
+  pubmed_id: 33795677
+  platform_id: GPL16791
+  submission_date: Jan 08 2021
+  contact_institute: NIA-IRP, NIH
+  samples: 53
+
+### 3. Validation series that list the same source publication
+
+  GSE56814
+  title: Gene expression study of blood monocytes in pre- and postmenopausal females with low or high bone mineral density (HuEx-1_0-st-v2)
+  relation: SubSeries of: GSE56816 || BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA244673
+  overall_design: Microarray analyses of monocytes were performed using Affymetrix 1.0 ST arrays in 73 Caucasian females (age: 47-56) with extremely high (mean ZBMD =1.38, n=42, 16 pre- and 26 postmenopausal subjects) or low hip BMD (mean ZBMD=-1.05, n=31, 15 pre- and 16 postmenopausal subjects). Differential gene expression analysis in high vs. low BMD subjects was conducted in the total cohort as well as pre- and post-menopausal subjects.
+  summary: Comparison of circulating monocytes from pre- and postmenopausal females with low or high bone mineral density (BMD). Circulating monocytes are progenitors of osteoclasts, and produce factors important to bone metabolism. Results provide insight into the role of monocytes in osteoporosis. || We identify osteoporosis genes by microarray analyses of monocytes in high vs. low hip BMD (bone mineral density) subjects.
+  title (73 distinct of 73): Monocytes from a postmenopausal high BMD woman (DS09 PostH.CEL) || Monocytes from a postmenopausal high BMD woman (DS117 PostH.CEL) || Monocytes from a postmenopausal high BMD woman (DS13 PostH.CEL)
+  source_name_ch1 (1 distinct of 73): monocytes
+  characteristics_ch1 (1 distinct of 73): gender: Female
+  characteristics_ch1 (2 distinct of 73): bone mineral density: high BMD || bone mineral density: low BMD
+  characteristics_ch1 (2 distinct of 73): state: postmenopausal || state: premenopausal
+  characteristics_ch1 (1 distinct of 73): cell type: monocytes
+
+  GSE56815
+  title: Gene expression study of blood monocytes in pre- and postmenopausal females with low or high bone mineral density (HG-U133A)
+  relation: SubSeries of: GSE56816 || BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA244674
+  overall_design: Microarray analyses of monocytes were performed using Affymetrix HG-133A arrays in 80 Caucasian females, including 40 high (20 pre- and 20 postmanopausal) and 40 low hip BMD (20 pre- and 20 postmanopausal) subjects
+  summary: Comparison of circulating monocytes from pre- and postmanopausal females with low or high bone mineral density (BMD). Circulating monocytes are progenitors of osteoclasts, and produce factors important to bone metabolism. Results provide insight into the role of monocytes in osteoporosis. || We identify osteoporosis genes by microarray analyses of monocytes in high vs. low hip BMD (bone mineral density) subjects.
+  title (80 distinct of 80): Monocytes from a postmonopausal high BMD woman (H-GE-01M.CEL) || Monocytes from a postmonopausal high BMD woman (H-GE-04M.CEL) || Monocytes from a postmonopausal high BMD woman (H-GE-06M.CEL)
+  source_name_ch1 (1 distinct of 80): monocytes
+  characteristics_ch1 (1 distinct of 80): gender: Female
+  characteristics_ch1 (2 distinct of 80): bone mineral density: high BMD || bone mineral density: low BMD
+  characteristics_ch1 (2 distinct of 80): state: postmenopausal || state: premenopausal
+  characteristics_ch1 (1 distinct of 80): cell type: monocytes
+
+  GSE56814 against GSE56815: characteristics per sample: 4 distinct combinations in 73 samples, and 4 in 80; combinations present in both: 4
+  identical sample titles in both: 0 of 73 and 80
+
+  GSE34248
+  title: Gene expression profiling in psoriatic lesional and non-lesional skin [Set 1]
+  relation: SubSeries of: GSE41664 || BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA149759
+  overall_design: We extracted total RNA from 5mm punch biopsies taken from 14 psoriatic patients. From each patient, we obtained two biopsies, one from a lesion and the other from non-lesional skin in the same general body geography. A total of 28 samples were run on Affymetrix HU133 Plus 2.0 microarrays.
+  summary: To explore the psoriasis phenotype, we characterize gene expression in lesional and non-lesional skin from psoriasis patients.
+  title (28 distinct of 28): Skin-Psoriasis-42949-LS || Skin-Psoriasis-42949-NL || Skin-Psoriasis-43616-LS
+  source_name_ch1 (2 distinct of 28): Lesional skin biopsy from psoriasis patient || Non-lesional skin biopsy from psoriasis patient
+  characteristics_ch1 (2 distinct of 28): tissue type: Lesional skin || tissue type: Non-lesional skin
+  characteristics_ch1 (2 distinct of 28): gender: Male || gender: Female
+
+  GSE41662
+  title: Gene expression profiling in psoriatic lesional and non-lesional skin [Set 2]
+  relation: SubSeries of: GSE41664 || BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA177849
+  overall_design: From each of the 24 psoriasis patients, we obtained two biopsies, one from a lesion and the other from non-lesional skin in the same general body geography. Total RNA was extracted from 6mm punch biopsies that were split in half. A total of 48 samples were run on Affymetrix HU133 Plus 2.0 microarrays.
+  summary: To explore the psoriasis phenotype and pathways involved in psoriasis, we characterized gene expression in lesional and non-lesional skin from psoriasis patients.
+  title (48 distinct of 48): 1134 lesional || 1134 non-lesional || 1135 lesional
+  source_name_ch1 (2 distinct of 48): Lesional skin biopsy from psoriasis patient || Non-lesional skin biopsy from psoriasis patient
+  characteristics_ch1 (2 distinct of 48): tissue type: Lesional skin || tissue type: Non-lesional skin
+  relation (48 distinct of 48): Reanalyzed by: GSM1296074 || Reanalyzed by: GSM1296075 || Reanalyzed by: GSM1296076
+
+  GSE34248 against GSE41662: characteristics per sample: 4 distinct combinations in 28 samples, and 2 in 48; combinations present in both: 0
+  identical sample titles in both: 0 of 28 and 48
